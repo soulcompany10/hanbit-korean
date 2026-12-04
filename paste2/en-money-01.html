@@ -1,0 +1,237 @@
+<!doctype html><meta charset="utf-8"><title>copy en-money-01</title><body style="margin:0"><textarea style="width:100%;height:100vh;box-sizing:border-box;font:12px monospace" spellcheck="false">&lt;style&gt;
+.klg.klg{
+  --ink:#1c2430; --muted:#5c6b7a; --line:#e3e8ee; --bg:#ffffff;
+  --accent:#0f6b4f; --accent-soft:#edf7f2; --warm:#a8410f; --warm-soft:#fdf3ec;
+}
+.klg.klg *{box-sizing:border-box}
+.klg.klg{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.85;
+  letter-spacing:.005em;overflow-wrap:break-word}
+.klg.klg .wrap{max-width:780px;margin:0 auto;padding:0 22px 72px}
+.klg.klg header.site{border-bottom:1px solid var(--line);margin-bottom:34px;padding:22px 0 18px}
+.klg.klg header.site .brand{font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.klg.klg header.site .brand span{color:var(--muted);font-weight:500;letter-spacing:.04em;text-transform:none;margin-inline-start:10px}
+.klg.klg h1{font-size:2.05em;line-height:1.28;margin:.1em 0 .5em;letter-spacing:-.01em}
+.klg.klg .meta{color:var(--muted);font-size:14.5px;margin:0 0 6px}
+.klg.klg .disclaimer{color:var(--muted);font-size:14px;border-inline-start:3px solid var(--line);padding-inline-start:12px;margin:18px 0 30px}
+.klg.klg h2{font-size:1.42em;line-height:1.35;margin:2.4em 0 .7em;padding-top:.2em;border-top:1px solid var(--line)}
+.klg.klg h3{font-size:1.12em;line-height:1.45;margin:1.9em 0 .55em;color:#243448}
+.klg.klg p{margin:1.05em 0}
+.klg.klg ul,
+.klg.klg ol{padding-inline-start:1.35em;margin:1.1em 0}
+.klg.klg li{margin:.45em 0}
+.klg.klg a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.klg.klg strong{font-weight:700}
+.klg.klg .quick{background:var(--accent-soft);border-radius:14px;padding:22px 24px;margin:28px 0 32px}
+.klg.klg .quick h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.klg.klg .quick ul{margin:.3em 0 0;padding-inline-start:1.2em}
+.klg.klg .quick li{margin:.55em 0}
+.klg.klg .toc{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:0 0 34px;background:#fcfdfe}
+.klg.klg .toc p{margin:0 0 .5em;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.klg.klg .toc ol{margin:0;padding-inline-start:1.2em;font-size:15.5px;line-height:1.7}
+.klg.klg .toc a{text-decoration:none}
+.klg.klg .tw{overflow-x:auto;margin:24px 0 10px;border:1px solid var(--line);border-radius:12px}
+.klg.klg table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.klg.klg th{background:#f5f8f9;text-align:start;font-weight:700;font-size:13.5px;letter-spacing:.03em;
+  padding:11px 13px;border-bottom:2px solid var(--line);white-space:nowrap}
+.klg.klg td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.klg.klg tr:last-child td{border-bottom:0}
+.klg.klg .tnote{font-size:14px;color:var(--muted);margin:.3em 0 1.4em}
+.klg.klg .callout{background:var(--warm-soft);border-inline-start:4px solid var(--warm);border-radius:0 12px 12px 0;
+  padding:16px 20px;margin:24px 0;font-size:16px}
+.klg.klg .letter{background:#f7f8fa;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14.5px;line-height:1.7;white-space:pre-wrap}
+.klg.klg .checklist{background:#fbfcfd;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:26px 0}
+.klg.klg .checklist li{list-style:none;position:relative;padding-inline-start:30px}
+.klg.klg .checklist li:before{content:"\2610";position:absolute;inset-inline-start:0;color:var(--accent);font-size:19px;line-height:1.4}
+.klg.klg .checklist ul{padding-inline-start:0}
+.klg.klg .faq dt{font-weight:700;margin-top:1.4em}
+.klg.klg .faq dd{margin:.45em 0 0;color:#2b3a4d}
+.klg.klg footer{border-top:1px solid var(--line);margin-top:52px;padding-top:20px;font-size:14px;color:var(--muted)}
+@media(max-width:640px){
+.klg.klg{font-size:16.5px}
+.klg.klg h1{font-size:1.62em}
+.klg.klg h2{font-size:1.28em}
+.klg.klg table{font-size:14px}
+.klg.klg th,
+.klg.klg td{padding:9px 10px}
+.klg.klg .wrap{padding:0 16px 60px}
+}
+&lt;/style&gt;
+&lt;div class="klg"&gt;&lt;div class="wrap"&gt;
+&lt;header class="site"&gt;&lt;div class="brand"&gt;Smart Money Habits &lt;span&gt;small habits, quieter bills&lt;/span&gt;&lt;/div&gt;&lt;/header&gt;
+
+&lt;p class="meta"&gt;Updated 3 December 2026 &amp;middot; 9 min read &amp;middot; Budgeting habits&lt;/p&gt;
+&lt;p class="disclaimer"&gt;Educational and informational content only. This is not financial, tax or investment advice, and it is not a recommendation of any product or service. Prices and plan details change; always check the current terms with each provider.&lt;/p&gt;
+
+&lt;div class="quick"&gt;
+&lt;h2&gt;The short version&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Subscriptions are hard to notice because each one is small and renews on its own.&lt;/li&gt;
+&lt;li&gt;Once a month, spend ten minutes listing every recurring charge, then keep only what passes a three-question test.&lt;/li&gt;
+&lt;li&gt;Cancel in the account settings; you rarely need to call. If you do, there is a template below.&lt;/li&gt;
+&lt;li&gt;Move the money the same day you free it. Money left in the same account gets spent.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;div class="toc"&gt;
+&lt;p&gt;In this guide&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;a href="#why"&gt;Why subscriptions are the easiest money to lose&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#audit"&gt;The ten-minute audit, minute by minute&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#test"&gt;The three-question keep-or-cut test&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#cancel"&gt;How to cancel without a phone call&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#downgrade"&gt;Downgrade before you cancel&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#money"&gt;What to do with the money you free up&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#traps"&gt;Six traps that undo the audit&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#checklist"&gt;One-page checklist&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#faq"&gt;FAQ&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+
+&lt;h2 id="why"&gt;Why subscriptions are the easiest money to lose&lt;/h2&gt;
+&lt;p&gt;A subscription is designed to be forgotten. You agree to it once, on a day when you wanted the thing, and then it renews quietly on a date that has nothing to do with your budget. There is no receipt in your hand, no shelf to look at, and no moment where you decide again.&lt;/p&gt;
+&lt;p&gt;Three things make this worse than ordinary spending:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The amount is small enough to ignore.&lt;/strong&gt; A few dollars a month never feels like a decision, which is exactly why several of them can add up to more than a utility bill.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Free trials turn into charges automatically.&lt;/strong&gt; The reminder email arrives while you are busy, and the first payment often lands before you notice.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bundles hide inside bundles.&lt;/strong&gt; A streaming plan that includes a music tier, a cloud plan that comes with a phone contract, an app store subscription that bills through the store rather than the service. When you cancel the service, the store keeps charging.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;None of this makes subscriptions bad. Renting software, storage or entertainment by the month is often the sensible choice. The problem is not the model; it is that nobody reviews it. A ten-minute review once a month is enough to keep the useful ones and drop the rest.&lt;/p&gt;
+
+&lt;h2 id="audit"&gt;The ten-minute audit, minute by minute&lt;/h2&gt;
+&lt;p&gt;Do this on the same day each month, ideally the day after your salary arrives, when you can see the month's charges clearly. Use your phone and one note. Do not open a spreadsheet the first time; the friction is what stops people.&lt;/p&gt;
+
+&lt;div class="tw"&gt;
+&lt;table&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Time&lt;/th&gt;&lt;th&gt;What you do&lt;/th&gt;&lt;th&gt;Where to look&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;0&amp;ndash;2 min&lt;/td&gt;&lt;td&gt;Search three months of transactions for repeating charges&lt;/td&gt;&lt;td&gt;Banking app, credit card app, PayPal, app store purchase history&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;2&amp;ndash;5 min&lt;/td&gt;&lt;td&gt;Write each one down: name, amount, renewal date, how it is billed&lt;/td&gt;&lt;td&gt;Your notes app&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;5&amp;ndash;8 min&lt;/td&gt;&lt;td&gt;Run the three-question test on each line and mark keep, downgrade or cancel&lt;/td&gt;&lt;td&gt;The same list&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;8&amp;ndash;10 min&lt;/td&gt;&lt;td&gt;Cancel or downgrade the marked ones and set one reminder for next month&lt;/td&gt;&lt;td&gt;Each service's account settings&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;p class="tnote"&gt;Three months is enough to catch quarterly and twice-yearly plans that a one-month look would miss. Annual plans show up as a single large charge, so search for those separately by scrolling the year's biggest payments.&lt;/p&gt;
+
+&lt;h3&gt;Step 1: find the charges, not the services&lt;/h3&gt;
+&lt;p&gt;Your bank statement is the only list that matters, because it shows what actually left your account. In most banking apps you can type a merchant name or filter by "recurring" or "subscription". Do it for each card you use, plus any wallet such as PayPal or a mobile payment app, and check your app store's subscription page &amp;mdash; on an iPhone that is Settings &amp;rarr; your name &amp;rarr; Subscriptions; on Android it is the Play Store &amp;rarr; Payments and subscriptions.&lt;/p&gt;
+&lt;p&gt;The app store matters because some services bill through it. Cancelling inside the service's own website does nothing if the charge comes from the store, and the reverse is also true.&lt;/p&gt;
+
+&lt;h3&gt;Step 2: write the list in one place&lt;/h3&gt;
+&lt;p&gt;Keep the same four columns every month so the list becomes comparable:&lt;/p&gt;
+&lt;div class="tw"&gt;
+&lt;table&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Service&lt;/th&gt;&lt;th&gt;Monthly cost&lt;/th&gt;&lt;th&gt;Renews on&lt;/th&gt;&lt;th&gt;Billed by&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Streaming video (example)&lt;/td&gt;&lt;td&gt;$15.99&lt;/td&gt;&lt;td&gt;14th&lt;/td&gt;&lt;td&gt;App store&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Cloud storage (example)&lt;/td&gt;&lt;td&gt;$2.99&lt;/td&gt;&lt;td&gt;2nd&lt;/td&gt;&lt;td&gt;Card&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Fitness app (example)&lt;/td&gt;&lt;td&gt;$9.99&lt;/td&gt;&lt;td&gt;28th&lt;/td&gt;&lt;td&gt;PayPal&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;p class="tnote"&gt;These are illustrative amounts, not current prices. Your own statement is the source.&lt;/p&gt;
+&lt;p&gt;Add a fifth column for annual plans with the month they renew. Annual plans are where the largest single surprises hide, and they are also where a small monthly saving is easiest to make: switching one annual plan to monthly for a few months tells you honestly whether you miss it.&lt;/p&gt;
+
+&lt;h2 id="test"&gt;The three-question keep-or-cut test&lt;/h2&gt;
+&lt;p&gt;Do not ask "is this worth it?" That question has no answer. Ask these three instead, in this order, and stop at the first no.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Did I use it in the last 30 days?&lt;/strong&gt; Not "would I like to". Used. If the honest answer is no, it goes on the cancel list &amp;mdash; even if you plan to come back later. You can resubscribe in ten seconds whenever you actually want it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Would I buy it again today, at this price, with my own money?&lt;/strong&gt; If the price has risen since you subscribed and you would not sign up at the new price, you have your answer. This is the question that catches "I have had it for years" subscriptions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Does it replace something else I pay for?&lt;/strong&gt; Two services that do the same job are one subscription and one leak. Pick the one you reach for first.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Three answers of yes means keep it without guilt. That is the point of the test: it protects the subscriptions you genuinely use, so you can cut the rest quickly instead of negotiating with yourself.&lt;/p&gt;
+
+&lt;div class="tw"&gt;
+&lt;table&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Typical case&lt;/th&gt;&lt;th&gt;Usual verdict&lt;/th&gt;&lt;th&gt;Why&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Video service you watch weekly&lt;/td&gt;&lt;td&gt;Keep&lt;/td&gt;&lt;td&gt;It is used and it is cheaper than the alternative nights out&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Second video service, rarely opened&lt;/td&gt;&lt;td&gt;Cancel, rotate later&lt;/td&gt;&lt;td&gt;Subscribe for one month when a specific series comes back&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Cloud storage you have outgrown but still need&lt;/td&gt;&lt;td&gt;Downgrade&lt;/td&gt;&lt;td&gt;Clear duplicates, then drop one tier&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Gym or class pass used twice&lt;/td&gt;&lt;td&gt;Cancel&lt;/td&gt;&lt;td&gt;Pay per visit until the habit is real&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;App with a free tier that covers you&lt;/td&gt;&lt;td&gt;Downgrade&lt;/td&gt;&lt;td&gt;Keep the account, lose the bill&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Annual plan you forgot you had&lt;/td&gt;&lt;td&gt;Cancel and set a reminder&lt;/td&gt;&lt;td&gt;Renew manually next year after a real decision&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+
+&lt;h2 id="cancel"&gt;How to cancel without a phone call&lt;/h2&gt;
+&lt;p&gt;Most services put cancellation in the account settings, under Membership, Billing or Plan. Look for the word "cancel", not "pause" &amp;mdash; a pause usually restarts the charge on a date you will not remember.&lt;/p&gt;
+&lt;p&gt;Some services ask you to chat with support or send an email. Keep it short and factual; you do not need to explain yourself.&lt;/p&gt;
+&lt;div class="letter"&gt;Subject: Cancellation request &amp;mdash; [account email]
+
+Hello,
+
+Please cancel my subscription for [service name] on the [plan name] plan, effective immediately, and confirm the cancellation and the final charge date by email.
+
+Account email: [email]
+Name on the account: [name]
+
+Thank you,
+[name]&lt;/div&gt;
+&lt;p&gt;Save the confirmation. If a charge appears after the cancellation date, a copy of that email is usually all a card issuer needs to reverse it. This is also why it is worth cancelling at least two business days before the renewal date rather than the night before.&lt;/p&gt;
+&lt;p&gt;One more habit: after cancelling, delete the saved card from the service's account if the option exists. A cancelled subscription with a live card on file is one accidental click away from coming back.&lt;/p&gt;
+
+&lt;h2 id="downgrade"&gt;Downgrade before you cancel&lt;/h2&gt;
+&lt;p&gt;Cancelling is not the only way to cut. Before you drop something you like, check whether a cheaper version of the same thing exists:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Monthly instead of annual&lt;/strong&gt; when you are not sure you will keep it. You pay a little more per month for the freedom to leave.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ad-supported or basic tier&lt;/strong&gt; instead of the top plan. Most people never use the features they are paying extra for.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;One shared plan&lt;/strong&gt; instead of two individual ones, where the provider's terms allow household sharing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pay-per-use&lt;/strong&gt; instead of a pass, for anything you use less than weekly.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A downgrade is often worth more than a cancellation, because it keeps the thing you actually use while removing the part you were paying for out of habit.&lt;/p&gt;
+
+&lt;h2 id="money"&gt;What to do with the money you free up&lt;/h2&gt;
+&lt;p&gt;The money only counts if it leaves the spending account. On the same day, move the amount you freed to a separate savings account, or to whatever goal you are funding. If you do nothing, it is absorbed into ordinary spending within a week and the audit feels pointless.&lt;/p&gt;
+&lt;p&gt;Two simple ways to make it stick:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Name the goal.&lt;/strong&gt; "Subscription savings &amp;mdash; winter trip" is easier to protect than "savings".&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Make it automatic.&lt;/strong&gt; Set a transfer for the day after each payday for the amount you freed, and cancel the transfer if a subscription comes back.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you carry high-interest credit card balances, many people choose to put freed money there first, because the interest saved is usually larger than anything a savings account pays. That is a general observation, not advice for your situation &amp;mdash; the right order depends on your own accounts, rates and obligations.&lt;/p&gt;
+
+&lt;h2 id="traps"&gt;Six traps that undo the audit&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Trusting the trial reminder.&lt;/strong&gt; Set your own reminder two days before the trial ends; the provider's email often arrives on the day of the charge.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cancelling in the wrong place.&lt;/strong&gt; Check whether the charge comes from the service or the app store before you cancel.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Forgetting family sharing.&lt;/strong&gt; One person's plan may be paying for four people's access. Cancel it and everyone notices at once.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Skipping annual plans.&lt;/strong&gt; A yearly charge does not appear in a one-month search. Scan the whole year.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accepting a "pause".&lt;/strong&gt; Pauses restart automatically. If you want it gone, cancel it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Doing it once.&lt;/strong&gt; The audit works as a monthly habit, not a one-time cleanup. Ten minutes a month is the whole cost.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id="checklist"&gt;One-page checklist&lt;/h2&gt;
+&lt;div class="checklist"&gt;
+&lt;ul&gt;
+&lt;li&gt;Three months of transactions checked on every card and wallet&lt;/li&gt;
+&lt;li&gt;App store subscriptions checked separately&lt;/li&gt;
+&lt;li&gt;Every recurring charge written down with amount, date and billing source&lt;/li&gt;
+&lt;li&gt;Three-question test run on each line&lt;/li&gt;
+&lt;li&gt;Cancel list actioned, confirmations saved&lt;/li&gt;
+&lt;li&gt;Downgrade options checked for the keep list&lt;/li&gt;
+&lt;li&gt;Freed amount moved to savings the same day&lt;/li&gt;
+&lt;li&gt;One reminder set for next month&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+
+&lt;h2 id="faq"&gt;FAQ&lt;/h2&gt;
+&lt;dl class="faq"&gt;
+&lt;dt&gt;How much can a ten-minute audit actually save?&lt;/dt&gt;
+&lt;dd&gt;It depends on how many forgotten charges you have. The realistic outcome is one or two subscriptions you no longer use, plus one downgrade. At $10 to $20 each, that is $20 to $50 a month, or $240 to $600 a year. Some months you will find nothing, and that is a good result too: it means the previous audits worked.&lt;/dd&gt;
+&lt;dt&gt;Should I cancel everything and resubscribe when I need it?&lt;/dt&gt;
+&lt;dd&gt;For entertainment and software, rotating is usually cheaper than keeping everything live. Rotate one service at a time so you always have something to watch or use, and cancel before the renewal date rather than after.&lt;/dd&gt;
+&lt;dt&gt;What if the service makes cancellation difficult?&lt;/dt&gt;
+&lt;dd&gt;Use the email template above and keep the confirmation. If a charge still appears, contact your card issuer with the cancellation email. Many card issuers also offer virtual card numbers for exactly this kind of recurring charge.&lt;/dd&gt;
+&lt;dt&gt;Is it worth cancelling a subscription I share with family?&lt;/dt&gt;
+&lt;dd&gt;Only after checking who uses it. Shared plans are the most common reason people keep paying for something they personally never open &amp;mdash; and the most common reason a cancellation causes an argument. Ask first, then decide together.&lt;/dd&gt;
+&lt;dt&gt;How do I stop subscriptions from creeping back?&lt;/dt&gt;
+&lt;dd&gt;Two rules help: never start a free trial without a calendar reminder two days before it ends, and pay for new subscriptions with a separate card or virtual number so every recurring charge is visible in one place.&lt;/dd&gt;
+&lt;/dl&gt;
+
+&lt;footer&gt;
+&lt;p&gt;Written for Smart Money Habits. This article is original and contains no affiliate links. It describes general budgeting habits only and is not financial, tax or investment advice. Plan names, prices and cancellation rules are set by each provider and change over time.&lt;/p&gt;
+&lt;/footer&gt;
+&lt;/div&gt;&lt;/div&gt;
+</textarea>
