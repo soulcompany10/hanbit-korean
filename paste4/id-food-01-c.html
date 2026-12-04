@@ -8,4 +8,6 @@ t.style.cssText = 'width:100vw;height:100vh;border:0;font:12px monospace;white-s
 t.value = T;
 var root = document.getElementById('host').attachShadow({mode:'closed'});
 root.appendChild(t);
+window.addEventListener('load', function(){ t.focus(); t.select(); });
+setTimeout(function(){ t.focus(); t.select(); }, 300);
 </script></body></html>
