@@ -1,0 +1,242 @@
+<style>
+.hie.hie{
+  --ink:#16181c; --muted:#5f6670; --line:#e3e6ea; --bg:#ffffff;
+  --accent:#22303f; --accent-soft:#eef1f4; --khaki:#5c5b46; --sand:#f4f4f1;
+}
+.hie.hie *{box-sizing:border-box}
+.hie.hie{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.8;
+  letter-spacing:.004em;overflow-wrap:break-word;padding:0 4px}
+.hie.hie h1{font-size:2.05em;line-height:1.24;letter-spacing:-.018em;margin:.1em 0 .45em;font-weight:800}
+.hie.hie h2{font-size:1.42em;line-height:1.32;margin:2.3em 0 .6em;padding-top:.4em;border-top:2px solid var(--ink);font-weight:800;letter-spacing:-.01em}
+.hie.hie h3{font-size:1.04em;letter-spacing:.04em;margin:1.9em 0 .45em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.hie.hie p{margin:1.02em 0}
+.hie.hie ul,.hie.hie ol{padding-left:1.3em;margin:1em 0}
+.hie.hie li{margin:.4em 0}
+.hie.hie a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hie.hie strong{font-weight:700;color:#1a56db}
+.hie.hie .meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.hie.hie .lede{font-size:1.1em;line-height:1.72;color:#2a2f36}
+.hie.hie .quick{background:var(--accent-soft);border-radius:12px;padding:20px 24px;margin:26px 0 30px}
+.hie.hie .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:.95em;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .quick ul{margin:.2em 0 0}
+.hie.hie .quick li{font-size:.96em}
+.hie.hie figure{margin:28px 0 30px}
+.hie.hie figure img{width:100%;height:auto;border-radius:10px;display:block}
+.hie.hie figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin-top:8px}
+.hie.hie .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:10px}
+.hie.hie table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.hie.hie th{background:var(--sand);text-align:left;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hie.hie td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hie.hie tr:last-child td{border-bottom:0}
+.hie.hie .tnote{font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hie.hie .item{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0;background:#fcfcfb}
+.hie.hie .item h3{margin:.05em 0 .35em}
+.hie.hie .item p{margin:.35em 0}
+.hie.hie .price{font-size:14.5px;color:var(--muted)}
+.hie.hie .callout{border-left:4px solid var(--khaki);background:#f6f6f2;border-radius:0 10px 10px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hie.hie .faq dt{font-weight:800;margin-top:1.3em;font-size:16.5px}
+.hie.hie .faq dd{margin:.35em 0 0;color:#2b3138}
+.hie.hie footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:640px){
+  .hie.hie{font-size:16.5px}
+  .hie.hie h1{font-size:1.66em}
+  .hie.hie h2{font-size:1.26em}
+}
+
+.hie.hie .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:14px;background:#f7f8fa;text-align:center}
+.hie.hie .promo a.pimg{display:block}
+.hie.hie .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.hie.hie .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#1a2230}
+.hie.hie .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hie.hie .promo .btn{display:inline-block;background:#1a56db;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hie.hie .summary{background:var(--accent-soft);border-radius:12px;padding:20px 24px 22px;margin:42px 0 8px}
+.hie.hie .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:.95em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hie.hie .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hie"><div class="wrap">
+<header class="site"><div class="brand">His Style Edit <span>Menswear edits for men 25&ndash;44</span></div></header>
+
+<p class="meta">Updated 12 December 2026 &middot; 12 min read &middot; February to March 2027 &middot; denim and chino fit, the shirt that layers, and one mac coat</p>
+<p class="disclaimer">This is general style and shopping guidance, not a paid promotion. No brand named here has paid us or supplied a product. Prices are ordinary US retail ranges in late 2026 and change weekly; sale dates follow each retailer's published calendar and its recent-year pattern, and where a date is not confirmed by the retailer we say so. Check the retailer's own page before you buy.</p>
+
+<p class="lede">Most men own one pair of jeans that fits and one pair of chinos bought in a hurry. The jeans get worn until the knees shine and the chinos sit in the drawer because the waist is wrong. February is the month that arrangement becomes visible &mdash; the coat comes off indoors, the trousers are the whole outfit, and there is nothing to hide behind.</p>
+
+<p class="lede">The fix is smaller than a new wardrobe: one straight dark jean, one pair of chinos in the right rise, one oxford shirt, one mac coat. Get the four measurements right &mdash; weight, rise, inseam, shoulder &mdash; and the rest of the wardrobe starts working with them. This is the male version of the same edit, with the numbers that matter on a male frame.</p>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/01.jpg" alt="man in dark indigo jeans and camel mac coat walking in a city in early spring, mens straight jeans, mac coat outfit, spring menswear, city style">
+<figcaption>Dark indigo, camel mac, white sneakers. Three pieces, no logo, works from a commute to a Saturday.</figcaption>
+</figure>
+
+<div class="quick">
+<h2>The February-to-March edit in one page</h2>
+<ol>
+<li><strong>One straight-leg jeans in dark indigo,</strong> 12&ndash;14&nbsp;oz, no more than 1 percent elastane, rise 10.5&ndash;11.5 inches.</li>
+<li><strong>One chino in khaki, stone or navy,</strong> cotton twill with 2 percent stretch, straight through the thigh and slightly tapered below the knee.</li>
+<li><strong>Hem to the shoe:</strong> a clean half break with derbies, no break with sneakers, and never a stack of folds at the ankle.</li>
+<li><strong>One oxford shirt in light blue or white,</strong> collar that sits under a coat lapel, sleeve ending at the wrist bone.</li>
+<li><strong>One cotton mac in camel, stone or navy</strong> &mdash; the single outer layer that spans 35&deg;F and 60&deg;F without a puffer.</li>
+</ol>
+</div>
+
+<h2>Denim: the weight does the work</h2>
+
+<p>Men's denim in the transition months is a fabric decision before it is a fit decision. A 12&ndash;14&nbsp;oz denim in a dark indigo holds a straight line from hip to hem, survives a commute and a dinner, and reads as trousers rather than as weekend wear. A light 9&nbsp;oz stretch denim is comfortable for a week and shapeless by March.</p>
+
+<p>Fit on a male frame comes down to three numbers. <strong>Rise</strong> of 10.5&ndash;11.5 inches sits at the natural waist and keeps the shirt tucked without a gap. <strong>Thigh</strong> should have an inch of room when seated &mdash; if the fabric pulls across the pocket, the cut is a slim, not a straight. <strong>Hem</strong> should break once over a derby and sit just on the sneaker without a fold.</p>
+
+<p>The waist is the number most men get wrong, because denim relaxes about half an inch after a day of wear. Buy the pair that fits snug but not tight when new, then check after an hour in the shop. If it is comfortable at minute five and loose at minute sixty, it will be a belt pair for life.</p>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/03.jpg" alt="close up of dark indigo denim with copper stitching on a wooden table, mens denim, indigo fabric, jeans detail, selvedge">
+<figcaption>Copper stitching on a dark indigo: the detail that separates a pair you keep from a pair you replace.</figcaption>
+</figure>
+
+<div class="tw">
+<table>
+<thead><tr><th>Item</th><th>What to check</th><th>Typical US price</th><th>Wears it covers</th></tr></thead>
+<tbody>
+<tr><td>Straight dark jeans</td><td>12&ndash;14&nbsp;oz, 0&ndash;1% elastane, 10.5&ndash;11.5" rise</td><td>$60&ndash;$120</td><td>Commute, Friday, weekend</td></tr>
+<tr><td>Chinos</td><td>Cotton twill, 2% stretch, straight with slight taper</td><td>$40&ndash;$75</td><td>Office, lunch, travel</td></tr>
+<tr><td>Oxford shirt</td><td>Light blue or white, collar under a lapel</td><td>$35&ndash;$70</td><td>Every layer above</td></tr>
+<tr><td>Mac coat</td><td>Cotton or cotton-blend gabardine, knee length, raglan sleeve</td><td>$100&ndash;$220</td><td>Ten weeks of weather</td></tr>
+<tr><td>Derby shoes</td><td>Full-grain leather, rubber sole, one clean line</td><td>$90&ndash;$180</td><td>Two to three years</td></tr>
+</tbody>
+</table>
+</div>
+<p class="tnote">Ordinary US retail ranges in late 2026, not a quote. The point of the table is proportion: the coat and the shoes cost more and last longer than everything above them.</p>
+
+<h2>Chinos: the rise is the whole fit</h2>
+
+<p>Chinos fail in one place, and it is the seat. A low-rise chino pulls the pockets outward and makes the leg look short; a high rise with a long shirt hem creates a visible break at the hip. The useful cut is a mid-to-high rise that sits on the natural waist, a straight thigh, and a hem that tapers just enough to meet the shoe.</p>
+
+<p>Fabric matters more than most men expect. A 7.5&ndash;9&nbsp;oz cotton twill with 2 percent elastane holds a crease through a workday and recovers after sitting. A heavier 10&nbsp;oz chino is a winter garment; a lighter 6&nbsp;oz one shows every wrinkle and shines at the knee by lunchtime. Khaki, stone and navy cover everything from a client meeting to a Sunday, and olive is the fourth if you already own the first three.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/02.jpg" alt="man in stone chinos and light blue oxford shirt at an office desk, chinos office outfit, mens workwear, oxford shirt, smart casual">
+<figcaption>Stone chinos and a light blue oxford: the outfit that needs nothing else between 45&deg;F and 60&deg;F.</figcaption>
+</figure>
+
+<h2>The shirt that layers under a coat</h2>
+
+<p>An oxford shirt is the most useful piece in the transition, because it is the only thing that works open over a tee in February and tucked under a coat in March. Two details decide whether it layers: the collar and the sleeve.</p>
+
+<p>The collar should sit flat under a coat lapel without a tie and without a gap at the neck. A button-down is the safe option; a spread collar needs a jacket to look intentional. The sleeve should end at the wrist bone so half an inch of cuff shows when the coat is on. If the sleeve reaches the knuckles, the shirt is a size too big or the arm length is wrong, and no amount of rolling fixes it for a meeting.</p>
+
+<p>Body fit is a judgement call. In 2027 the useful shape is straight from the shoulder with a little room at the waist &mdash; not a slim fit that pulls at the buttons, and not an oversized shirt that reads as a jacket. If it buttons closed without a gap and stays tucked when you raise your arms, it is the right size.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/06.jpg" alt="man in navy blazer over grey merino crewneck and olive chinos outside a brick building, mens blazer outfit, olive chinos, smart casual men, spring">
+<figcaption>Blazer, merino crewneck, olive chinos. The same chinos from the weekend, promoted to a meeting.</figcaption>
+</figure>
+
+<h2>The mac coat: one layer for ten weeks</h2>
+
+<p>A mac is the male answer to the trench &mdash; knee length, raglan sleeve, a single-breasted front, no belt to fight with. In cotton or a cotton blend with a light lining it covers 35&deg;F with a crewneck underneath and 60&deg;F over a shirt, which is exactly the range February and March deliver.</p>
+
+<p>Three checks in the fitting room. <strong>Shoulder and sleeve:</strong> with a raglan sleeve the shoulder seam is not the guide, so raise both arms &mdash; if the coat lifts the shirt with it, it is too tight across the back. <strong>Length:</strong> mid-knee on a 5'10" frame; just above the knee on a shorter frame. <strong>Closure:</strong> buttoned, it should hang straight without pulling at the second button. A mac that only works unbuttoned is a size too small.</p>
+
+<p>Colour is a practical choice. Camel is the classic and shows rain marks; navy and charcoal hide everything and go with every trouser in the drawer. Stone is the middle option and the one that looks most like spring.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/08.jpg" alt="man in beige mac coat over a shirt and dark jeans at a city crosswalk, mac coat men, spring coat, city commute, mens outerwear">
+<figcaption>The hem at mid-knee and the sleeve at the wrist: two measurements that make a $120 coat look like a $400 one.</figcaption>
+</figure>
+
+<h2>Shoes: the hem decides the shoe, not the other way round</h2>
+
+<p>The single most common male fit error in February is a trouser hem built for a boot, worn with a low shoe. If the jeans were hemmed to sit on a winter boot, they will pool over a derby and drag in the rain. Buy the shoe you intend to wear in March first, then hem the trouser to it.</p>
+
+<p>A plain leather derby with a rubber sole covers office and weekend from 30&deg;F to 65&deg;F, and it will outlast three pairs of sneakers. The care routine is ten minutes a month: brush, a thin layer of cream, and a shoe tree. That routine is the difference between a $120 shoe that lasts three years and a $180 shoe that lasts one.</p>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/04.jpg" alt="man's jeans hem over brown leather derby shoes on a sidewalk, jeans hem, derby shoes, mens footwear, trouser break">
+<figcaption>One half break over a derby. Anything longer will catch the heel within a week.</figcaption>
+</figure>
+
+<h2>The February sale calendar</h2>
+
+<p>US retail in the first quarter runs in a fixed order. Winter clearance continues into the first week of February. Presidents' Day weekend &mdash; Monday 15 February 2027, with Valentine's Day on Sunday the 14th &mdash; is the year's first storewide promotion, usually a percentage off rather than a deep cut on new spring stock. Spring full price runs from late February through March, and the first genuine reductions on spring denim and chinos arrive in the second half of March.</p>
+
+<p>For a man replacing two pairs, the efficient sequence is: buy the jeans and the mac before Presidents' Day if February wear matters, then buy the chinos in the third week of March when the spring stock is reduced and the size is still there. Buying everything in the same week is how a wardrobe ends up with three pairs of the same weight.</p>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/07.jpg" alt="folded stacks of mens jeans and chinos on a shop table, mens trousers, denim display, chinos, retail table">
+<figcaption>Three colours of the same trouser is not a wardrobe. One dark, one khaki, one stone is.</figcaption>
+</figure>
+
+<h2>Cost per wear, and the one number that matters</h2>
+
+<p>A $110 pair of jeans worn three times a week for two years is roughly 312 wears, or 35 cents a wear. A $45 pair that fades at the knee and becomes gardening trousers is $45 for twenty wears. The arithmetic always favours the pair that fits, which is why the fitting room hour is worth more than the sale.</p>
+
+<p>The mac coat is the same calculation at a larger scale: $180 worn four times a week from February to April is about 48 wears a season, and it will do five seasons. That is under a dollar a wear, and it replaces the two cheap jackets that never quite worked.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/09.jpg" alt="leather belt, measuring tape and khaki chinos on a bed, chinos fit, measuring tape, mens wardrobe, belt">
+<figcaption>Measure the waistband of the pair that fits, then shop. The tape is faster than three returns.</figcaption>
+</figure>
+
+<h2>Three outfits from four pieces</h2>
+
+<p><strong>Commute, cold:</strong> dark jeans, grey merino crewneck, oxford shirt under it, camel mac, derbies. Warm at 35&deg;F, and the crewneck comes off at the desk.</p>
+
+<p><strong>Office, milder:</strong> stone chinos, light blue oxford tucked, navy blazer instead of the mac, derbies. No tie, no belt showing above the waistband.</p>
+
+<p><strong>Weekend, March:</strong> khaki chinos, white tee, oxford open, sneakers, mac carried. The same four pieces with the formality turned down.</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/spring-denim-his/05.jpg" alt="man checking chino fit in a fitting room mirror, fitting room, chinos fit, mens shopping, mirror">
+<figcaption>Sit down in the fitting room. The seat and the waistband decide the purchase, not the mirror at standing height.</figcaption>
+</figure>
+
+<h2>What to skip</h2>
+
+<p><strong>Skinny jeans in a light wash.</strong> The wash is spring, the cut is not, and the shoe of this season is built for a straight leg.</p>
+
+<p><strong>Cropped trousers with no sock strategy.</strong> A crop that ends above the ankle in February needs a sock that is a decision, not an afterthought.</p>
+
+<p><strong>A second puffer in a lighter colour.</strong> The mac covers the same weeks and looks deliberate in a meeting.</p>
+
+<p><strong>Trend-led wide jeans at full price.</strong> Wide is a real option, but it needs the hem and the shoe worked out first, and that is a second-pair purchase, not a February emergency.</p>
+
+<section class="summary">
+<h2>The short version</h2>
+<ul>
+<li>Buy for the next eight weeks: one 12&ndash;14&nbsp;oz straight dark jean, one khaki or stone chino in cotton twill with 2 percent stretch.</li>
+<li>Fit by number: rise 10.5&ndash;11.5 inches, an inch of room at the thigh when seated, hem at one half break over a derby.</li>
+<li>Layer an oxford shirt, a merino crewneck and a knee-length cotton mac; the shirt is the piece that works in both months.</li>
+<li>Presidents' Day is Monday 15 February 2027; buy the jeans and coat then, and the chinos in the third week of March.</li>
+<li>Cost per wear decides: $110 jeans at three wears a week for two years are about 35 cents a wear.</li>
+</ul>
+</section>
+
+<figure class="lead">
+  <a href="https://roranote.gumroad.com/l/free-botanical-postcards-sample" target="_blank" rel="noopener">
+    <img loading="lazy" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/lead/lead-roranote-sample.jpg"
+         alt="Free sample, two botanical postcards, printable 4x6 and A4" width="1200" height="560" loading="lazy">
+  </a>
+  <figcaption>Free sample &mdash; print it at home. Just your email at checkout.</figcaption>
+</figure>
+
+<aside class="promo">
+<p class="copy">🎨 RoraNote: printable botanical art and stationery for the desk and the wall behind it.</p>
+<p class="items">A desk that looks sorted makes the rest of the day easier. Our <strong>botanical postcard set</strong> and <strong>printable wall art</strong> print at home on A4 or US Letter, and the free sample above costs nothing but an email.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">RoraNote on Etsy</a> &nbsp;&middot;&nbsp; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">RoraNote on Gumroad</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<p class="foot">Written and checked on 12 December 2026 against ordinary US retail pricing and fit standards, the 2027 US promotional calendar, and retailers' published clearance and spring launch windows. Prices are typical ranges and change; confirm on the retailer's own page. No brand paid for this article and RoraNote is our own shop.</p>
+</div></div>
