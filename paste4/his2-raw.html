@@ -1,0 +1,293 @@
+<style>
+.hie.hie{
+  --ink:#16181c; --muted:#5f6670; --line:#e3e6ea; --bg:#ffffff;
+  --accent:#22303f; --accent-soft:#eef1f4; --khaki:#5c5b46; --sand:#f4f4f1;
+}
+.hie.hie *{box-sizing:border-box}
+.hie.hie{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.8;
+  letter-spacing:.004em;overflow-wrap:break-word;padding:0 4px}
+.hie.hie h1{font-size:2.05em;line-height:1.24;letter-spacing:-.018em;margin:.1em 0 .45em;font-weight:800}
+.hie.hie h2{font-size:1.42em;line-height:1.32;margin:2.3em 0 .6em;padding-top:.4em;border-top:2px solid var(--ink);font-weight:800;letter-spacing:-.01em}
+.hie.hie h3{font-size:1.04em;letter-spacing:.04em;margin:1.9em 0 .45em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.hie.hie p{margin:1.02em 0}
+.hie.hie ul,.hie.hie ol{padding-left:1.3em;margin:1em 0}
+.hie.hie li{margin:.4em 0}
+.hie.hie a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hie.hie strong{font-weight:700;color:#1a56db}
+.hie.hie .meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.hie.hie .lede{font-size:1.1em;line-height:1.72;color:#2a2f36}
+.hie.hie .quick{background:var(--accent-soft);border-radius:12px;padding:20px 24px;margin:26px 0 30px}
+.hie.hie .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:.95em;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .quick ul{margin:.2em 0 0}
+.hie.hie .quick li{font-size:.96em}
+.hie.hie figure{margin:28px 0 30px}
+.hie.hie figure img{width:100%;height:auto;border-radius:10px;display:block}
+.hie.hie figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin-top:8px}
+.hie.hie .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:10px}
+.hie.hie table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.hie.hie th{background:var(--sand);text-align:left;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hie.hie td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hie.hie tr:last-child td{border-bottom:0}
+.hie.hie .tnote{font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hie.hie .item{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0;background:#fcfcfb}
+.hie.hie .item h3{margin:.05em 0 .35em}
+.hie.hie .item p{margin:.35em 0}
+.hie.hie .price{font-size:14.5px;color:var(--muted)}
+.hie.hie .callout{border-left:4px solid var(--khaki);background:#f6f6f2;border-radius:0 10px 10px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hie.hie .faq dt{font-weight:800;margin-top:1.3em;font-size:16.5px}
+.hie.hie .faq dd{margin:.35em 0 0;color:#2b3138}
+.hie.hie footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:640px){
+  .hie.hie{font-size:16.5px}
+  .hie.hie h1{font-size:1.66em}
+  .hie.hie h2{font-size:1.26em}
+}
+
+.hie.hie .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:14px;background:#f7f8fa;text-align:center}
+.hie.hie .promo a.pimg{display:block}
+.hie.hie .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.hie.hie .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#1a2230}
+.hie.hie .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hie.hie .promo .btn{display:inline-block;background:#1a56db;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hie.hie .summary{background:var(--accent-soft);border-radius:12px;padding:20px 24px 22px;margin:42px 0 8px}
+.hie.hie .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:.95em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hie.hie .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hie"><div class="wrap">
+<header class="site"><div class="brand">His Style Edit <span>Wardrobe edits for men 25&ndash;44</span></div></header>
+
+<p class="meta">Updated 12 December 2026 &middot; 12 min read &middot; February to March 2027 &middot; leather sneakers, one commute backpack &middot; fit numbers, price ladder and cost per wear</p>
+<p class="disclaimer">This is general style and shopping guidance, not a paid promotion. No brand named here has paid us or supplied a product. Prices are ordinary US retail figures checked in December 2026 and change with stock and colour; sale dates follow each retailer's published calendar and its recent-year pattern, and where a date is not confirmed we say so. Fit varies by last and by foot &mdash; try before you keep, and check the retailer's own page before you buy.</p>
+
+<p class="lede">Late February is the month the commute stops working. The overcoat is still the right coat, the trousers are still the right trousers, and the boots that made sense in January now look like they are waiting for snow that is not coming. Meanwhile the walk from the station is longer than it was in December, because the shortcut through the park is a puddle.</p>
+
+<p class="lede">Two purchases solve that better than a new jacket: a pair of leather sneakers that can take salt and still look like a decision, and one backpack that carries a 16-inch laptop, a folded umbrella and a change of shirt without looking like sports equipment. Both get worn four or five days a week, which makes them the cheapest items per wear you own &mdash; and the ones where a small saving at the wrong moment is most expensive. Here is the measurement standard for each, the price ladder from $75 to $145, and the arithmetic that decides which rung you should stand on.</p>
+
+<figure>
+<img width="1120" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/01.jpg" alt="man walking a city sidewalk in late winter wearing white leather sneakers and navy chinos, men's leather sneakers, spring transition outfit, men's fashion, white sneakers men">
+<figcaption>White leather, navy chinos, short coat. The same outfit works with an overcoat in February and a shirt in April.</figcaption>
+</figure>
+
+<div class="quick">
+<h2>The February-to-March edit in one page</h2>
+<ul>
+<li><strong>Buy the leather sneaker, not the runner.</strong> A cupsole, a firm heel counter, leather lining and a removable insole &mdash; and half a size up if you wear thick socks.</li>
+<li><strong>One backpack, measured:</strong> 20&ndash;27 litres, a padded 16-inch laptop sleeve, under 1.6 lb empty, and a luggage pass-through if you fly.</li>
+<li><strong>Cost per wear decides the price:</strong> at four wears a week, a $100 sneaker is 24 cents a wear over two years. The pair that hurts is the expensive one.</li>
+<li><strong>Colour that reads spring:</strong> white or off-white leather, a gum or white sole, and a backpack in black, navy or olive &mdash; not a logo.</li>
+<li><strong>Wait for the third week of February.</strong> Presidents' Day weekend (15 February 2027) is the deepest markdown before spring full price takes over.</li>
+</ul>
+</div>
+
+<h2>Why these two items, and not a new coat</h2>
+
+<p>The coat is the expensive, low-frequency purchase: worn daily for four months, then stored for eight. Sneakers and a backpack are worn every working day of the year, which changes the arithmetic completely. A $100 pair worn four times a week costs about a quarter a wear over two years; a $260 coat worn 120 times a year costs about a dollar a wear over two and a half years. The cheap item is the one you replace twice a year because it fell apart.</p>
+
+<p>There is also a fit problem specific to late winter. Boots with a leather sole are dangerous on wet pavement, and heavy boots with a coat and a backpack make the walk to the office feel like a hike. A leather sneaker with a cupsole solves both: grip on wet ground, and enough cushioning for a 20-minute walk each way without looking like you are on your way to a gym.</p>
+
+<h2>The leather sneaker: four checks before the price</h2>
+
+<div class="tw">
+<table>
+<thead><tr><th>Check</th><th>What good looks like</th><th>Why it matters in February</th></tr></thead>
+<tbody>
+<tr><td>Upper</td><td>Smooth leather with suede panels; coated leather at the toe if you walk in slush</td><td>Leather wipes clean; canvas and mesh absorb salt and stay grey</td></tr>
+<tr><td>Sole</td><td>Cupsole, 20&ndash;30 mm, stitched or vulcanised, with a rubber that grips wet stone</td><td>Leather soles and thin vulcanised soles slip on wet pavement</td></tr>
+<tr><td>Lining and insole</td><td>Leather or textile lining, removable insole with foam at the heel</td><td>Removable insoles can be replaced, and the shoe can be dried properly</td></tr>
+<tr><td>Last and width</td><td>Room at the little toe; half sizes available; no pressure across the instep</td><td>Leather with a cupsole does not stretch across the toe the way canvas does</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>One rule that saves money: do not buy a sneaker that needs a week to become comfortable. Leather with a cupsole breaks in, but it breaks in at the crease, not at the toe &mdash; if the toe box pinches in the shop, it will pinch in April. The pairs below are listed by what they are actually good for, not by how they photograph.</p>
+
+<div class="tw">
+<table>
+<thead><tr><th>Pair</th><th>US retail, late 2026</th><th>What you are paying for</th></tr></thead>
+<tbody>
+<tr><td>Nike Court Vision Low</td><td>$75</td><td>The AF1 shape in a simpler build; the cheapest way to get the silhouette</td></tr>
+<tr><td>Reebok Club C 85</td><td>$80</td><td>Soft leather, wide fit, comfortable from the first wear</td></tr>
+<tr><td>Nike Killshot 2 Leather</td><td>$100 list, frequently $76&ndash;90</td><td>Low-profile court shoe, suede and leather mix, gum sole &mdash; the safest under a coat</td></tr>
+<tr><td>Adidas Samba OG / Stan Smith</td><td>$100</td><td>Slim, low, no break-in; the Samba has less grip on wet stone</td></tr>
+<tr><td>New Balance 550</td><td>$110&ndash;119</td><td>Wider toe box and real cushioning; reads chunkier with tailoring</td></tr>
+<tr><td>Veja Esplar</td><td>$142&ndash;155</td><td>Thicker leather and a published supply chain; a two-week break-in</td></tr>
+<tr><td>Common Projects Achilles</td><td>$465</td><td>Italian leather, gold serial; a different purchase altogether</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="tnote">Prices are brand and major-retailer list prices checked in December 2026; end-of-season colours are routinely 20&ndash;40% below these figures, and the best time to buy last season's is late January to mid-February.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/04.jpg" alt="flat lay of white leather sneakers with a leather belt, wallet and overshirt, men's leather sneakers, spring capsule, men's accessories, white sneakers">
+<figcaption>White leather, brown belt, dark wallet. One leather tone across the three, and the sneakers do the rest of the work.</figcaption>
+</figure>
+
+<h2>The commute backpack: the numbers that matter</h2>
+
+<p>A commute bag fails for one of four reasons: it is too big, it is too heavy empty, the laptop sleeve is not padded, or the straps are thin where they meet the bag. All four are measurable before you pay.</p>
+
+<ul>
+<li><strong>Volume 20&ndash;27 litres.</strong> Under 20 does not hold a laptop, a lunch and a shirt; over 30 is a travel pack that looks like luggage on a train.</li>
+<li><strong>Padded sleeve for a 16-inch laptop</strong>, suspended off the base so the corner of the laptop does not take the drop when you set the bag down.</li>
+<li><strong>Under 1.6 lb empty.</strong> A well-made 20-litre pack weighs about 1.5 lb; anything over 3 lb is carrying its own hardware.</li>
+<li><strong>Straps that are padded to the attachment point</strong>, not just at the shoulder, and a back panel with a channel so the shirt underneath does not soak.</li>
+<li><strong>Water resistance you can trust</strong> &mdash; a coated fabric or a DWR finish. In February the bag will be rained on at least once a week.</li>
+</ul>
+
+<p>Then the two features that decide the shape. A <strong>top-loading</strong> pack is faster to pack and slower to search; a <strong>panel-opening</strong> pack lays flat like a suitcase and is better if you commute with a laptop and a change of clothes. A <strong>drop-down front panel</strong> is the useful compromise: you get to the bottom of the bag without unpacking it on the platform.</p>
+
+<div class="tw">
+<table>
+<thead><tr><th>Bag</th><th>Price, late 2026</th><th>Honest note</th></tr></thead>
+<tbody>
+<tr><td>Everlane ReNew Transit</td><td>$118 list, often $98</td><td>27 litres, 15-inch sleeve, 1.6 lb, machine washable &mdash; the value pick</td></tr>
+<tr><td>Patagonia Refugio 26L</td><td>$115</td><td>Better organisation and a hydration sleeve; a sportier look</td></tr>
+<tr><td>Bellroy Classic Backpack</td><td>$145</td><td>20 litres, 16-inch sleeve, 1.5 lb, six-year warranty &mdash; the quiet office option</td></tr>
+<tr><td>Fj&auml;llr&auml;ven R&auml;ven 28</td><td>around $120</td><td>Grows into a weekend bag; heavier and more heritage than minimal</td></tr>
+<tr><td>Peak Design Everyday Totepack</td><td>$180&ndash;220</td><td>Tote handles plus straps and a camera-style interior; expensive and excellent if you carry gear</td></tr>
+</tbody>
+</table>
+</div>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/02.jpg" alt="man commuting with a leather trimmed backpack and a dark coat, men's backpack, commute bag, men's bag, city commute">
+<figcaption>Black pack, dark coat, white sneakers. The bag disappears when it is the same value as the coat, not a lighter grey.</figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/03.jpg" alt="open backpack showing a padded laptop sleeve and folded umbrella, backpack laptop sleeve, work backpack interior, men's bag, daily carry">
+<figcaption>The sleeve should hold the laptop off the base. Set the bag down hard once and you will understand why.</figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/06.jpg" alt="close-up of a backpack front pocket and metal zipper, backpack zipper detail, men's bag quality, commute backpack, fabric detail">
+<figcaption>Look at the zip and the pull. A metal zip on a coated fabric is the part that survives year three.</figcaption>
+</figure>
+
+<h2>Making sneakers work with a blazer</h2>
+
+<p>The office version of this edit is not complicated, but it has three rules. <strong>The trouser break does nothing.</strong> A hem that sits exactly on the shoe with a slight break reads tailored; a pool of fabric on a sneaker reads borrowed. <strong>The sock is the join.</strong> A dark sock between a navy trouser and a white sneaker is the fastest way to make it look deliberate; a white sports sock makes it look like a mistake. <strong>The sole stays clean.</strong> A grey sole edge is the only part of a sneaker anyone sees in a meeting room.</p>
+
+<p>Above the waist, keep the layer soft: an unstructured blazer, an overshirt or a merino crewneck under a coat. A structured suit jacket with a chunky sneaker is a stylist's trick that works on a runway and looks like a mistake in a lift.</p>
+
+<figure>
+<img width="1400" height="931" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/07.jpg" alt="man in a soft blazer and white sneakers walking through an office lobby, blazer with sneakers, men's office outfit, smart casual men, sneakers at work">
+<figcaption>Blazer, chinos, clean white sneakers. The trouser hem sits on the shoe; nothing pools.</figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/05.jpg" alt="man with a backpack waiting on a subway platform with a blurred train behind, commuting with a backpack, men's commute, subway platform, city morning">
+<figcaption>On a platform, the jacket is the layer that matters: a pack over a coat is warmer than a pack over a shirt, and it keeps the shirt dry.</figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/09.jpg" alt="man packing a backpack at a desk in the morning with a laptop and thermos, packing a work backpack, morning routine, men's daily carry, commute prep">
+<figcaption>Pack the night before and the bag earns its price. A 20-litre pack holds a laptop, a shirt, lunch and an umbrella if nothing else is loose.</figcaption>
+</figure>
+
+<h2>Colour, in three decisions</h2>
+
+<p><strong>The sneaker:</strong> white or off-white leather with a white or gum sole. Black leather sneakers are harder to keep looking sharp and are the pair that reads "staff" with a dark suit. <strong>The bag:</strong> black, navy or olive, in a matte fabric rather than a shiny one, and with no visible logo. The bag should be the same value as the coat &mdash; a light grey pack against a navy coat is the one combination that always looks accidental. <strong>The belt and shoes:</strong> if the belt is brown, let the sneakers be the only white thing in the outfit; if the belt is black, the sneakers can be white with a black heel tab and nothing breaks.</p>
+
+<h2>The arithmetic: cost per wear</h2>
+
+<div class="tw">
+<table>
+<thead><tr><th>Item</th><th>Price</th><th>Wears assumed</th><th>Cost per wear</th></tr></thead>
+<tbody>
+<tr><td>Nike Court Vision Low</td><td>$75</td><td>4 a week, 18 months (312)</td><td>$0.24</td></tr>
+<tr><td>Nike Killshot 2</td><td>$100</td><td>4 a week, 2 years (416)</td><td>$0.24</td></tr>
+<tr><td>Veja Esplar</td><td>$150</td><td>4 a week, 2 years (416)</td><td>$0.36</td></tr>
+<tr><td>Common Projects Achilles</td><td>$465</td><td>3 a week, 4 years (624)</td><td>$0.75</td></tr>
+<tr><td>Everlane ReNew Transit</td><td>$98</td><td>5 a week, 2 years (520)</td><td>$0.19</td></tr>
+<tr><td>Bellroy Classic</td><td>$145</td><td>5 a week, 4 years (1,040)</td><td>$0.14</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The lesson is in the second column, not the first. A $40 bag that loses a strap in month five, or a $60 sneaker that soaks through in February, costs more per wear than anything on this table &mdash; and gets thrown away rather than repaired.</p>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-kit/08.jpg" alt="shoe care items with a horsehair brush and polish beside white leather sneakers, shoe care, leather sneaker cleaning, men's shoe maintenance, polish">
+<figcaption>Brush, cream, ten minutes. Leather sneakers that are wiped weekly outlast leather sneakers that are replaced yearly.</figcaption>
+</figure>
+
+<h2>Care through the salt weeks</h2>
+
+<ul>
+<li><strong>Salt is a crystal, not dirt.</strong> One part white vinegar to one part water, dab, dry away from heat, then condition the leather &mdash; vinegar strips oils.</li>
+<li><strong>Protect before the first wear.</strong> A protector spray on new leather and suede buys a month of grace in February.</li>
+<li><strong>Rotate by 24 hours</strong> with cedar trees inside; the tree pulls moisture out of the lining and keeps the shape.</li>
+<li><strong>Wash a fabric pack twice a year,</strong> by hand, with the hardware taped; and rub a candle stub or zip wax along the zip once a season.</li>
+<li><strong>Watch the strap attachments.</strong> The first fray at the webbing is the moment to have it re-stitched, not the day it tears on a train.</li>
+</ul>
+
+<h2>When to buy</h2>
+
+<p>US retail has a seam in February. Winter stock is at its cheapest from the second week of January to about the third week of February, with <strong>Presidents' Day weekend &mdash; Monday 15 February 2027 &mdash; the deepest general markdown</strong> before spring full price arrives. Spring new arrivals sit at full price from late January through March, with the first small promotions around mid-March and real markdowns only in April.</p>
+
+<p>For this edit: buy last season's leather sneakers and the pack in the Presidents' Day window, in a colour that is not this spring's headline, and buy nothing at full price in the first three weeks of March. The exception is size &mdash; if you take a half size in a shoe that sells out, waiting costs you the pair.</p>
+
+<h2>What to skip</h2>
+
+<p><strong>Running shoes with a blazer.</strong> The mesh and the colours fight the tailoring. <strong>White canvas in February.</strong> One wet morning and it is finished. <strong>Tactical webbing and MOLLE on a commute bag.</strong> It is a costume, and it catches on everything. <strong>A 35-litre pack for a laptop.</strong> You will fill it. <strong>A new briefcase if you already own one.</strong> The pack is for the days you carry a change of clothes, not a replacement for the bag you already have.</p>
+
+<figure class="lead">
+  <a href="https://roranote.gumroad.com/l/free-botanical-postcards-sample" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/lead/lead-roranote-sample.jpg"
+         alt="Free sample, two botanical postcards, printable 4x6 and A4" width="1200" height="560" loading="lazy">
+  </a>
+  <figcaption>Free sample &mdash; print it at home. Just your email at checkout.</figcaption>
+</figure>
+
+<aside class="promo">
+<p class="copy">🗂️ A daily-carry sheet that fits in the front pocket.</p>
+<p class="items">At <strong>RoraNote</strong> we print the part of getting dressed that nobody enjoys: a capsule checklist, a cost-per-wear log and a packing card for the 20-litre bag, on A4 or 4&times;6 at home. Write the price, the wears, and the number that decides whether the pair stays.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<h2>Questions readers ask</h2>
+<dl class="faq">
+<dt>Can I wear leather sneakers with a suit?</dt>
+<dd>With an unstructured jacket yes; with a structured suit and a tie no. The cleaner the sneaker and the softer the jacket, the better it works. Black sneakers with a dark suit read as uniform.</dd>
+<dt>Is a 20-litre pack enough for a commute?</dt>
+<dd>For a laptop, a lunch, an umbrella and a folded shirt, yes &mdash; if everything is in pouches. If you carry shoes and a gym kit, go to 27 litres and accept the size.</dd>
+<dt>Do I need a luggage pass-through?</dt>
+<dd>Only if you fly or take trains with a case. It is the one feature you cannot add later, so if you travel monthly, make it a requirement.</dd>
+<dt>How often should leather sneakers be replaced?</dt>
+<dd>When the heel counter has gone soft or the sole is worn through at the outer heel &mdash; usually 18 months to two years at four wears a week. A resole is worth it only on the more expensive pairs.</dd>
+</dl>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li>Two pieces close the February gap: white leather sneakers with a cupsole, and one 20&ndash;27 litre pack with a padded 16-inch sleeve.</li>
+<li>The price ladder runs $75&ndash;$465 for shoes and $98&ndash;$220 for bags, but cost per wear runs from 14 cents to 75 cents &mdash; the unworn pair is the expensive one.</li>
+<li>White or off-white leather plus a black, navy or olive pack covers the whole transition; canvas and mesh do not survive the salt.</li>
+<li>With a blazer: a clean hem, a dark sock and a clean sole edge &mdash; that is the whole rule.</li>
+<li>Buy in the Presidents' Day window (15 February 2027), and buy nothing at full price in the first three weeks of March.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 12 December 2026. Retail prices are brand and major-retailer figures from December 2026 and move with stock and colour; sale timing follows each retailer's published calendar and its pattern in recent years, and is not a guarantee. No brand named here paid for placement. The printable shop linked above is our own.</footer>
+</div></div>
