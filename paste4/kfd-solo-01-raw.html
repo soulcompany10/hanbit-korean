@@ -1,0 +1,275 @@
+<style>
+.kfd{--ink:#261f1a;--muted:#6f6357;--line:#eadfce;--accent:#c8531f;--accent2:#8a2f18;--soft:#fff4e6;
+ background:#fffaf3;color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ line-height:1.74;font-size:18px}
+.kfd .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.kfd header.site{border-bottom:3px solid var(--accent);padding:14px 0 12px;margin-bottom:22px}
+.kfd .brand{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:18px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+.kfd .brand span{display:block;font-weight:500;font-size:12px;letter-spacing:.1em;color:var(--muted);margin-top:6px;text-transform:none}
+.kfd p{margin:0 0 1.05em}
+.kfd .meta{font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.04em;color:var(--muted);margin-bottom:16px}
+.kfd .disclaimer{font-size:14.5px;line-height:1.65;color:#5b5147;background:#fdf0df;border-left:3px solid var(--line);padding:14px 16px;margin:0 0 30px}
+.kfd h2{font-size:27px;line-height:1.28;margin:46px 0 14px;font-weight:700;color:#1f1811}
+.kfd h3{font-size:20px;margin:30px 0 10px;font-weight:700;color:var(--accent2)}
+.kfd a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.kfd strong{font-weight:700;color:#1b1510}
+.kfd em{font-style:italic;color:#3f362d}
+.kfd .quick{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:0 0 34px;border:1px solid #f0dfc6}
+.kfd .quick h2{margin:0 0 .5em;font-size:22px;color:var(--accent2)}
+.kfd .quick ul{margin:0;padding-left:1.15em}
+.kfd .quick li{margin:.5em 0;font-size:17px}
+.kfd figure{margin:28px 0 34px}
+.kfd figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(38,31,26,.12)}
+.kfd figcaption{font-size:14px;line-height:1.6;color:var(--muted);margin-top:9px}
+.kfd .tw{overflow-x:auto;margin:24px 0 12px}
+.kfd table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.kfd th{background:var(--accent2);color:#fff;text-align:left;padding:10px 11px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.kfd td{border-bottom:1px solid var(--line);padding:10px 11px;vertical-align:top}
+.kfd tr:nth-child(even) td{background:#fdf6ec}
+.kfd td .ro{display:block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;color:var(--muted);margin-top:2px;font-style:normal}
+.kfd .tnote{font-size:13.5px;color:var(--muted);line-height:1.6;margin:6px 0 26px}
+.kfd .phrase{border-left:4px solid var(--accent);background:#fff;padding:15px 20px 13px;margin:22px 0 26px;border-radius:0 10px 10px 0}
+.kfd .phrase .kr{font-size:22px;font-weight:700;line-height:1.35}
+.kfd .phrase .ro{font-family:"Helvetica Neue",Arial,sans-serif;font-size:14.5px;color:var(--accent2);margin-top:4px}
+.kfd .phrase .en{font-size:15.5px;line-height:1.6;color:#4a4137;margin-top:8px}
+.kfd .steps{padding-left:1.25em;margin:20px 0 26px}
+.kfd .steps li{margin:.6em 0}
+.kfd .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#fff6eb;text-align:center}
+.kfd .promo a.pimg{display:block}
+.kfd .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.kfd .promo .copy{font-family:"Helvetica Neue",Arial,sans-serif;font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:700;color:#4a2617}
+.kfd .promo .items{font-size:14.5px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.kfd .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;font-family:'Helvetica Neue',Arial,sans-serif}
+.kfd .promo .links a{color:var(--accent2);text-decoration:underline}
+.kfd .promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;padding:12px 26px;border-radius:999px;font-size:15px}
+.kfd .faq p{border-top:1px solid var(--line);padding-top:14px}
+.kfd .summary{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px;border:1px solid #f0dfc6}
+.kfd .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:21px;color:var(--accent2)}
+.kfd .summary ul{margin:0;padding-left:1.15em;font-size:16.5px}
+.kfd .summary li{margin:.4em 0}
+.kfd .foot{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.kfd{font-size:17px}.kfd h2{font-size:23px}.kfd table{font-size:13.5px}}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="kfd"><div class="wrap">
+<header class="site"><div class="brand">Korean Food &amp; Dining Guide <span>What a solo lunch costs, and how to order it</span></div></header>
+
+<p class="meta">Updated 13 December 2026 &middot; 11 min read &middot; Solo dining in Seoul &middot; gukbap, jjigae, naengmyeon, kalguksu &middot; prices from the September 2026 survey</p>
+<p class="disclaimer">This is an independent guide. No restaurant named or described here paid us, and we do not write reviews of meals we did not eat: what follows is published price data, menu structure and ordering practice, not a taste verdict. Restaurant prices come from the Korea Consumer Agency's price portal survey of Seoul in September 2026 and from the published price data of the same period; they are averages and change, so read the menu board at the door. Menu names, portions and side dishes vary by shop and by region.</p>
+
+<p class="lede">Korea is a country that eats out constantly and, until recently, almost never alone. The grill restaurant wants two portions, the stew house serves a table, the side dishes arrive for four. Then the last five years happened: single-person households passed a third of all households, lunch counters filled with office workers eating in twenty minutes, and the word <strong>혼밥</strong> (hon-bap, &ldquo;alone rice&rdquo;) stopped being an apology.</p>
+
+<p class="lede">For a visitor this is good news, because the meals that work alone are also the cheapest and the fastest. Four bowls cover almost every solo lunch in Seoul: a pork soup with rice, a stew set with a dozen side dishes, a cold noodle bowl, and a knife-cut noodle soup. Here is what each one costs in 2026, what arrives with it without asking, and the eight sentences that replace a conversation.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/01.jpg" alt="one person eating alone at a counter in a Korean soup restaurant, solo dining Seoul, Korean gukbap restaurant, eating alone in Korea, lunch counter">
+<figcaption>The counter seat is the best seat in a Korean soup house: you watch the bowls come out, and nobody waits for you to finish.</figcaption>
+</figure>
+
+<div class="quick">
+<h2>Solo lunch in one page</h2>
+<ul>
+<li><strong>Cheapest full meal:</strong> a kimchi stew set at 8,846 won average in Seoul &mdash; stew, rice and four or five side dishes.</li>
+<li><strong>Fastest:</strong> pork soup with rice, 9,000&ndash;11,000 won on a Seoul menu board, under ten minutes from order to table.</li>
+<li><strong>Most expensive of the four:</strong> cold buckwheat noodles at 12,692 won average, and the smallest portion of the four.</li>
+<li><strong>No tipping, no table charge,</strong> VAT included in the menu price, and side dishes are refilled free.</li>
+<li><strong>Ask before you sit:</strong> 1인분 돼요? &mdash; &ldquo;is one portion possible?&rdquo; Grills, stews for sharing and braised dishes usually say no.</li>
+</ul>
+</div>
+
+<h2>What a solo lunch actually costs in Seoul</h2>
+
+<p>The Korea Consumer Agency surveys the same eight dishes every month in each province, and the September 2026 figures for Seoul are the ones to carry in your head. They rose 2.5% on average from December 2025, and the one that made the news was knife-cut noodles: at 10,038 won, <strong>칼국수 passed 10,000 won for the first time</strong>. Only three of the eight dishes are still under 10,000 won in Seoul.</p>
+
+<div class="tw">
+<table>
+<thead><tr><th>Dish</th><th>Seoul average, Sept 2026</th><th>Change since Dec 2025</th></tr></thead>
+<tbody>
+<tr><td>Gimbap, one roll (김밥)</td><td>3,923 won</td><td>+5.4%</td></tr>
+<tr><td>Jajangmyeon (짜장면)</td><td>7,808 won</td><td>+2.0%</td></tr>
+<tr><td>Kimchi stew set (김치찌개 백반)</td><td>8,846 won</td><td>+2.2%</td></tr>
+<tr><td>Knife-cut noodles (칼국수)</td><td>10,038 won</td><td>+1.2%</td></tr>
+<tr><td>Bibimbap (비빔밥)</td><td>12,000 won</td><td>+3.7%</td></tr>
+<tr><td>Cold buckwheat noodles (냉면)</td><td>12,692 won</td><td>+1.5%</td></tr>
+<tr><td>Samgyeopsal, 200 g (삼겹살)</td><td>21,321 won</td><td>+2.3%</td></tr>
+<tr><td>Ginseng chicken soup (삼계탕)</td><td>18,269 won</td><td>+1.5%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="tnote">Published averages for the eight surveyed dishes, in Seoul, September 2026. They are averages across surveyed restaurants, not the price at any specific shop, and the survey is provisional.</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/02.jpg" alt="Korean pork soup with rice, sliced pork and chilli paste in a bowl, Korean gukbap, pork soup rice, Korean soup dish, solo lunch Korea">
+<figcaption>Pork soup with rice: broth, pork, a spoon of chilli paste and a bowl of rice that arrives already in it or beside it, depending on the house.</figcaption>
+</figure>
+
+<h2>Bowls one: the soup with rice in it</h2>
+
+<p><strong>국밥</strong> (guk-bap) literally means soup-rice, and it is the most reliable solo meal in the country. The bowl arrives with the rice already in it or beside it, the side dishes are two or three, and there is no ceremony. Pork soup and blood sausage soup are the two you will meet most; ox bone soup, beef head soup and hangover soup are the same idea with a different animal.</p>
+
+<p>The published price data for budget restaurants in September 2026 put the median pork soup at <strong>8,000 won</strong> and blood sausage soup at the same, beef bone soup and spicy beef soup at <strong>9,000 won</strong>, bean sprout soup at <strong>6,000 won</strong> and short rib soup at <strong>10,000 won</strong>. In central Seoul the menu board usually reads 9,000&ndash;12,000 won, and delivery listings average about 11,400 won because of the fees built into them. Pay at the counter on the way out, no tip.</p>
+
+<div class="tw">
+<table>
+<thead><tr><th>Bowl</th><th>Typical Seoul price</th><th>What arrives with it</th></tr></thead>
+<tbody>
+<tr><td>Pork soup with rice (돼지국밥)</td><td>9,000&ndash;11,000 won</td><td>Rice, salted shrimp or chilli paste, radish kimchi, onion</td></tr>
+<tr><td>Blood sausage soup (순대국밥)</td><td>9,000&ndash;11,000 won</td><td>Rice, perilla powder, salted shrimp, kimchi</td></tr>
+<tr><td>Bean sprout soup with rice (콩나물국밥)</td><td>6,000&ndash;8,000 won</td><td>Rice in the broth, egg on request, kimchi</td></tr>
+<tr><td>Hangover soup (뼈해장국)</td><td>9,000&ndash;11,000 won</td><td>Rice, radish, chilli powder to add yourself</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Bowls two: the stew set, and why it is the best value</h2>
+
+<p><strong>백반</strong> (baek-ban) means a set meal, and <strong>김치찌개 백반</strong> is the archetype: a small stone pot of kimchi stew, a bowl of rice, and four to six side dishes that vary by the day, the season and the owner's mood. At an average of <strong>8,846 won</strong> it is the cheapest complete meal in the survey &mdash; cheaper than a bowl of cold noodles &mdash; and it is the meal that shows you what a Korean kitchen actually cooks.</p>
+
+<p>Two things are true of every stew set. The side dishes are refilled free &mdash; point at an empty plate and say 하나 더 주세요 (ha-na deo ju-se-yo, &ldquo;one more, please&rdquo;). And the stew arrives boiling, in a stone or cast-iron pot, which is why the rice comes in a separate metal bowl and why nobody starts with the stew.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/03.jpg" alt="Korean kimchi stew set meal on a metal tray with rice and side dishes, kimchi jjigae baekban, Korean set meal, solo Korean lunch, stew set">
+<figcaption>A stew set on a tray: pot, rice, four side dishes, a metal cup of water. Under 9,000 won on average in Seoul.</figcaption>
+</figure>
+
+<h2>Bowls three and four: the cold bowl and the noodle soup</h2>
+
+<p><strong>냉면</strong> is the most expensive of the four and the smallest portion, at <strong>12,692 won</strong> average. It comes in two forms, a dark chilled beef broth or a red chilli sauce, and the scissors that arrive with it are not a joke: the noodles are long and chewy and you are meant to cut them. The mustard and vinegar on the table go in before the first bite, not after.</p>
+
+<p><strong>칼국수</strong> is the opposite: a hot, thick, cheap bowl of hand-cut noodles in a broth that is often made with clams or anchovy, with potato and zucchini cooked in it. At <strong>10,038 won</strong> average it is now just over the 10,000-won line, and it is the dish that has been the cheapest hot lunch in the country for thirty years. It comes with kimchi, and in many shops a bowl of rice is free if you ask.</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/04.jpg" alt="Korean cold buckwheat noodles in a stainless bowl with egg and pear, Korean naengmyeon, cold noodle soup, buckwheat noodles, summer Korean food">
+<figcaption>Cold noodles arrive with scissors. Cut twice across the bowl, add mustard and vinegar, then eat.</figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/05.jpg" alt="Korean knife-cut noodle soup with clam broth and vegetables in a bowl, Korean kalguksu, hand-cut noodles, Korean noodle soup, Seoul lunch">
+<figcaption>Knife-cut noodles: the cheapest hot bowl in Seoul for decades, and now just over 10,000 won on average.</figcaption>
+</figure>
+
+<h2>How to order without a conversation</h2>
+
+<p>Three kinds of restaurant, three ways in. A <strong>counter shop</strong> (국밥집, 백반집) seats you and takes your order at the table; you say the dish and the number of people. A <strong>kiosk shop</strong> (many franchises and noodle chains) has a screen at the door: choose the dish, pay by card, take the number, sit down. A <strong>market stall</strong> wants you to point and sit; payment is often cash or a transfer, and the price is on a board above the counter.</p>
+
+<div class="tw">
+<table>
+<thead><tr><th>You want to say</th><th>Korean</th><th>Romanisation</th></tr></thead>
+<tbody>
+<tr><td>One person</td><td>한 명이요</td><td>Han myeong-i-yo</td></tr>
+<tr><td>This one, please</td><td>이거 하나 주세요</td><td>I-geo ha-na ju-se-yo</td></tr>
+<tr><td>Is one portion possible?</td><td>1인분 돼요?</td><td>Il-in-bun dwae-yo?</td></tr>
+<tr><td>Less spicy, please</td><td>덜 맵게 해 주세요</td><td>Deol maep-ge hae ju-se-yo</td></tr>
+<tr><td>A little broth, please</td><td>국물 조금만 주세요</td><td>Guk-mul jo-geum-man ju-se-yo</td></tr>
+<tr><td>More rice, please</td><td>밥 더 주세요</td><td>Bap deo ju-se-yo</td></tr>
+<tr><td>Is a refill possible?</td><td>리필 돼요?</td><td>Ri-pil dwae-yo?</td></tr>
+<tr><td>Where do I pay?</td><td>계산은 어디서 해요?</td><td>Gye-san-eun eo-di-seo hae-yo?</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The kiosk deserves a note. It is the single best thing that has happened to solo diners in Korea: the screen is in Korean and usually English or Chinese, the payment is the same card you use everywhere, and it removes the one moment where a beginner freezes &mdash; the order. If the screen is Korean-only, the numbers next to the dish photos are enough: press the dish, press 결제 (gyeol-je, pay), tap the card.</p>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/07.jpg" alt="self-order kiosk touchscreen in a Korean restaurant with a hand tapping, Korean restaurant kiosk, self ordering, solo dining Korea, order screen">
+<figcaption>The kiosk removes the conversation. Choose the photo, tap pay, take the receipt with the order number.</figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/06.jpg" alt="solo diner at a window seat in a small Korean noodle restaurant in winter, eating alone Korea, window seat restaurant, solo lunch, Korean winter">
+<figcaption>A window seat in a noodle shop in February. Nobody will ask why you are alone; half the room is.</figcaption>
+</figure>
+
+<h2>The side dish economy, and what is free</h2>
+
+<p>A Korean meal is priced as a bowl, not as a plate with extras, so a great deal arrives without being ordered or charged. Knowing what is free stops you from paying for it twice.</p>
+
+<ul>
+<li><strong>Side dishes (반찬):</strong> free and refillable. Kimchi, radish, seasoned vegetables, sometimes a small fish. Ask 하나 더 주세요, not &ldquo;can I have more of the second one&rdquo;.</li>
+<li><strong>Water and barley tea:</strong> free, usually from a dispenser or a kettle at the side of the room. The metal cups are stacked beside it.</li>
+<li><strong>Rice:</strong> included in a set, charged separately in a soup house, and free in some noodle shops if you ask. 밥 더 주세요 covers all three cases.</li>
+<li><strong>Soup broth:</strong> refilled free in a soup house. 국물 더 주세요 (guk-mul deo ju-se-yo) is a normal request, not a cheeky one.</li>
+<li><strong>The tip:</strong> there is none. The price on the menu is the price, VAT included, and the table charge does not exist.</li>
+</ul>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/08.jpg" alt="Korean restaurant water dispenser and side dish refill corner with metal cups, banchan refill, Korean restaurant self service, water dispenser, Korean dining">
+<figcaption>The refill corner: water, barley tea, metal cups, and often the tray of kimchi. It is self-service and it is free.</figcaption>
+</figure>
+
+<h2>When one person needs two portions</h2>
+
+<p>Not every Korean menu scales down. A grill restaurant prices pork belly by 200 g and expects at least two portions per person; a <strong>감자탕</strong>, a <strong>찜</strong> or a <strong>전골</strong> is a pot for two to four, and a single order is often refused with a polite 2인분부터 돼요 (&ldquo;from two portions&rdquo;). That is not unfriendliness; the pot is the portion.</p>
+
+<p>The way around it is the lunch menu. Many grill restaurants serve a <strong>된장찌개</strong> or a <strong>김치찌개</strong> set at lunch for one, and a 200 g order of pork belly with rice is not unknown. Ask 1인분 돼요? at the door before you take your coat off &mdash; it is a completely normal question, and the answer saves you from sitting down at a table you cannot order at.</p>
+
+<p>What does scale perfectly: <strong>gimbap</strong> at 3,923 won a roll, a bowl of <strong>tteokbokki</strong>, a <strong>toast</strong> at a snack shop, and any <strong>국밥</strong>. The cheapest lunch in Seoul is still a roll and a cup of water for under 4,000 won, and it is the one meal where the country's price inflation is easiest to feel: the same roll cost 3,723 won a year earlier.</p>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kfd-solo/09.jpg" alt="single stool and counter at a Korean market food stall with bowls and steam, Korean market food stall, eating alone at a market, Seoul street food, counter seat">
+<figcaption>A market counter is built for one. Sit, point, eat, pay &mdash; the whole transaction is under fifteen minutes.</figcaption>
+</figure>
+
+<h2>The timetable that saves twenty minutes</h2>
+
+<p>Seoul lunch runs from 11:30 to 13:00 and the queue at a good soup house is a real queue. Two windows work better: <strong>before 11:15</strong>, when the pots are already boiling and the room is empty, and <strong>after 13:30</strong>, when the office crowd has gone back and the side dishes are still being refilled. Soup houses often open at seven in the morning and some stay open all night, which makes them the answer to jet lag at either end of the day.</p>
+
+<p>Dinner is the harder meal alone: the grill is social and the stew is for sharing. The solo-friendly dinner is a noodle shop, a soup house, a <strong>분식</strong> counter, or the prepared-food floor of a department store basement, where every counter sells by the portion and the seating is a shared table.</p>
+
+<figure class="lead">
+  <a href="https://roranote.gumroad.com/l/free-botanical-postcards-sample" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/lead/lead-roranote-sample.jpg"
+         alt="Free sample, two botanical postcards, printable 4x6 and A4" width="1200" height="560" loading="lazy">
+  </a>
+  <figcaption>Free sample &mdash; print it at home. Just your email at checkout.</figcaption>
+</figure>
+
+<aside class="promo">
+<p class="copy">🍜 A price sheet you can fold into a wallet.</p>
+<p class="items">At <strong>RoraNote</strong> we print the boring part of a food trip: a menu log, a price sheet and a small card of the phrases above, on A4 or 4&times;6 at home. Write down what you paid, and next year's guide is your own.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<h2>Questions solo diners ask</h2>
+<div class="faq">
+<p><strong>Is it awkward to eat alone in Korea?</strong> In a soup house, a noodle shop or a market, no one looks. In a grill restaurant or a wine bar, you will be the only table of one, and the staff may genuinely be unsure what to do with you &mdash; which is why the lunch set exists.</p>
+<p><strong>Do I have to finish everything?</strong> No. Leaving rice is normal; leaving a pot of stew is not rude either. What is rude is taking the side dishes away with you.</p>
+<p><strong>How do I pay?</strong> Card almost everywhere, including market stalls in Seoul. Say 카드 돼요? (ka-deu dwae-yo?) if you are unsure; the answer is usually a card reader pushed toward you.</p>
+<p><strong>What if I cannot read the menu?</strong> Photograph it and use a translation app, or point at what the next table is eating &mdash; 저거 주세요 (jeo-geo ju-se-yo), &ldquo;that one, please&rdquo;, is a complete order.</p>
+<p><strong>Is the water really free?</strong> Yes, and it is usually self-service. The metal cup is in the stack beside the dispenser, and nobody will bring it to you.</p>
+</div>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li>A kimchi stew set is the best-value solo meal in Seoul at 8,846 won average &mdash; stew, rice and four or five free side dishes.</li>
+<li>Pork soup with rice costs 9,000&ndash;11,000 won on a Seoul menu board; cold noodles are the most expensive at 12,692 won and the smallest bowl.</li>
+<li>Knife-cut noodles passed 10,000 won for the first time in the September 2026 survey, at 10,038 won.</li>
+<li>Order with 한 명이요, 이거 하나 주세요 and 1인분 돼요? &mdash; and use the kiosk where there is one.</li>
+<li>No tip, VAT included, side dishes and water free and refillable; grills and shared pots need two portions, so ask at the door.</li>
+</ul>
+</section>
+
+<p class="foot">Written and checked on 13 December 2026. Prices are the Korea Consumer Agency price portal figures for Seoul in September 2026 (provisional) and published budget-restaurant medians from the same period; they are averages and move with each survey. Nothing here is a paid placement or a review of a specific restaurant. The printable shop linked above is our own.</p>
+</div></div>
