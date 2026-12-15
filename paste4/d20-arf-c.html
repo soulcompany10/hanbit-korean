@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>copy arf</title>
+<style>
+html,body{margin:0;height:100%;background:#fafafa;font-family:-apple-system,Segoe UI,Arial,sans-serif}
+#t{position:fixed;left:2px;top:2px;width:2px;height:2px;opacity:0.01;border:0;padding:0;font-size:1px}
+b{display:block;padding:28px;font-size:16px;color:#222;max-width:640px;line-height:1.5}
+</style></head>
+<body>
+<b id="msg">Preparing source&hellip;</b>
+<textarea id="t" aria-hidden="true" readonly>&lt;style&gt;
+.klg.klg{
+  --ink:#1e2a3a; --muted:#5b6b80; --line:#e2e8f0; --bg:#ffffff;
+  --accent:#0e6f63; --accent-soft:#eef7f5; --warm:#b4451f; --warm-soft:#fdf2ed;
+}
+.klg.klg *{box-sizing:border-box}
+.klg.klg{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Naskh Arabic','Geeza Pro','Segoe UI',Tahoma,sans-serif;font-size:17.5px;line-height:1.95;
+  letter-spacing:.01em;overflow-wrap:break-word}
+.klg.klg .wrap{max-width:780px;margin:0 auto;padding:0 22px 72px}
+.klg.klg header.site{border-bottom:1px solid var(--line);margin-bottom:34px;padding:22px 0 18px}
+.klg.klg header.site .brand{font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.klg.klg header.site .brand span{color:var(--muted);font-weight:500;letter-spacing:.04em;text-transform:none;margin-inline-start:10px}
+.klg.klg h1{font-size:2.05em;line-height:1.28;margin:.1em 0 .5em;letter-spacing:-.01em}
+.klg.klg .meta{color:var(--muted);font-size:14.5px;margin:0 0 6px}
+.klg.klg .disclaimer{color:var(--muted);font-size:14px;border-inline-start:3px solid var(--line);padding-inline-start:12px;margin:18px 0 30px}
+.klg.klg h2{font-size:1.42em;line-height:1.35;margin:2.4em 0 .7em;padding-top:.2em;border-top:1px solid var(--line)}
+.klg.klg h3{font-size:1.12em;line-height:1.45;margin:1.9em 0 .55em;color:#243448}
+.klg.klg p{margin:1.05em 0}
+.klg.klg ul,
+.klg.klg ol{padding-inline-start:1.35em;margin:1.1em 0}
+.klg.klg li{margin:.45em 0}
+.klg.klg a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.klg.klg strong{font-weight:700}
+.klg.klg .quick{background:var(--accent-soft);border-radius:14px;padding:22px 24px;margin:28px 0 32px}
+.klg.klg .quick h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.klg.klg .quick ul{margin:.3em 0 0;padding-inline-start:1.2em}
+.klg.klg .quick li{margin:.55em 0}
+.klg.klg .toc{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:0 0 34px;background:#fcfdfe}
+.klg.klg .toc p{margin:0 0 .5em;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.klg.klg .toc ol{margin:0;padding-inline-start:1.2em;font-size:15.5px;line-height:1.7}
+.klg.klg .toc a{text-decoration:none}
+.klg.klg .tw{overflow-x:auto;margin:24px 0 10px;border:1px solid var(--line);border-radius:12px}
+.klg.klg table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.klg.klg th{background:#f6f9fb;text-align:start;font-weight:700;font-size:13.5px;letter-spacing:.03em;
+  padding:11px 13px;border-bottom:2px solid var(--line);white-space:nowrap}
+.klg.klg td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.klg.klg tr:last-child td{border-bottom:0}
+.klg.klg .tnote{font-size:14px;color:var(--muted);margin:.3em 0 1.4em}
+.klg.klg .callout{background:var(--warm-soft);border-inline-start:4px solid var(--warm);border-radius:0 12px 12px 0;
+  padding:16px 20px;margin:24px 0;font-size:16px}
+.klg.klg .cta{background:linear-gradient(135deg,#0e3b36,#124f47);color:#f4fbf9;border-radius:18px;
+  padding:28px 28px 26px;margin:48px 0 34px}
+.klg.klg .cta h2{border:0;margin:0 0 .5em;padding:0;color:#8ff0dc;font-size:1.2em}
+.klg.klg .cta p{color:#dff3ee;font-size:16px}
+.klg.klg .cta a{color:#ffffff;font-weight:700;text-decoration:none;border-bottom:2px solid #7fe3cd;padding-bottom:2px}
+.klg.klg .faq dt{font-weight:700;margin-top:1.4em}
+.klg.klg .faq dd{margin:.45em 0 0;color:#2b3a4d}
+.klg.klg footer{border-top:1px solid var(--line);margin-top:52px;padding-top:20px;font-size:14px;color:var(--muted)}
+@media(max-width:640px){
+.klg.klg{font-size:16.5px}
+.klg.klg h1{font-size:1.62em}
+.klg.klg h2{font-size:1.28em}
+.klg.klg table{font-size:14px}
+.klg.klg th,
+.klg.klg td{padding:9px 10px}
+.klg.klg .wrap{padding:0 16px 60px}
+}
+.klg.klg[dir="rtl"]{text-align:right}
+.klg.klg[dir="rtl"] .callout{border-radius:12px 0 0 12px}
+.klg.klg[dir="rtl"] th{text-align:right}
+.klg.klg[dir="rtl"] .toc ol{padding-inline-start:1.2em}
+
+.klg.klg figure{margin:24px 0 30px}
+.klg.klg figure img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 6px 18px rgba(20,30,45,.08)}
+.klg.klg figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.55}
+.klg.klg .promo{margin:46px 0 32px;padding:20px 20px 22px;border:1px solid var(--line);border-radius:16px;background:#fcfaf6;text-align:center}
+.klg.klg .promo a.pimg{display:block}
+.klg.klg .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.klg.klg .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 6px;font-weight:600;color:#243448}
+.klg.klg .promo .items{font-size:14px;color:var(--muted);margin:0 0 14px}
+.klg.klg .promo .btn{display:inline-block;background:#b4451f;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.klg.klg .summary{background:var(--accent-soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px}
+.klg.klg .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.klg.klg .summary ul{margin:0;padding-inline-start:1.15em;font-size:16px}
+.klg.klg .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+&lt;/style&gt;
+&lt;div class="klg" dir="rtl" lang="ar"&gt;&lt;div class="wrap"&gt;
+&lt;header class="site"&gt;&lt;div class="brand"&gt;السفر إلى كوريا &lt;span&gt;إنشيون في الشتاء: ثلاثة أيام مع العائلة&lt;/span&gt;&lt;/div&gt;&lt;/header&gt;
+
+&lt;p class="meta"&gt;آخر تحديث: 15 ديسمبر 2026 &amp;middot; قراءة 12 دقيقة &amp;middot; يناير&amp;ndash;فبراير 2027 &amp;middot; إنشيون: سونغدو، الحي الصيني، وولمي دو &amp;middot; التذاكر، المساجد، المطاعم الحلال&lt;/p&gt;
+&lt;p class="disclaimer"&gt;هذا دليل تحريري مستقل، ولم تدفع أي جهة مقابل نشره. لا نروّج لفندق أو مطعم بعينه، والأسعار والمواعيد مأخوذة من صفحات المشغّلين وبلدية إنشيون كما راجعناها في ديسمبر 2026، وهي تتغيّر؛ والعطلة الرسمية قد تنقل يوم الإغلاق. تحقّق من المواعيد في موقع الجهة قبل السفر بأسبوع، ولا تعتمد على هذا المقال في تحديد موعد صلاة أو إفطار.&lt;/p&gt;
+
+&lt;p class="lede"&gt;إنشيون هي البوابة التي يمرّ منها معظم الزائرين إلى كوريا ثم يغادرونها من دون أن يروها. وهذا خطأ لطيف التصحيح: المدينة تجمع في ثلاثين كيلومتراً مطاراً دولياً، ومسجداً مركزياً، وحيّاً صينياً قديماً، ومنتزقاً مائياً في مدينة جديدة، وعدداً من أقدم مطاعم آسيا الوسطى في البلاد &amp;mdash; وكل ذلك بأسعار أقل من سيول، وبزحام أقل في يناير وفبراير.&lt;/p&gt;
+
+&lt;p class="lede"&gt;هذا مسار ثلاثة أيام لعائلة، بلا سيارة مستأجرة: المترو والباص يغطيان كل نقطة أدناه، والتنقّل لشخص بالغ يكلّف نحو &lt;strong&gt;15,000 وون&lt;/strong&gt; في اليوم، والمساجد وأماكن الصلاة محدّدة بالعنوان لا بالوصف.&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/01.jpg" alt="صالة مطار حديثة واسعة مع مسافرين بمعاطف شتوية، مطار إنشيون، السفر إلى كوريا، وصول إلى كوريا، رحلة عائلية"&gt;
+&lt;figcaption&gt;البداية من المطار: صلاتان في مبنى واحد، وباص واحد إلى سونغدو إن أردت توفير الوقت.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;div class="quick"&gt;
+&lt;h2&gt;إنشيون في ثلاثة أيام &amp;mdash; الصفحة كلها&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;من المطار:&lt;/strong&gt; القطار العام (AREX) من مطار إنشيون إلى محطة سيول بـ&lt;strong&gt;4,750 وون&lt;/strong&gt;، وإلى محطة إنشيون نفسها عبر تحويلَين؛ والباص &lt;strong&gt;6777&lt;/strong&gt; يصل سونغدو مباشرة بنحو &lt;strong&gt;8,000 وون&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;التنقّل:&lt;/strong&gt; المترو &lt;strong&gt;1,550 وون&lt;/strong&gt; للرحلة الأساسية، والباص 1,500&amp;ndash;1,700، والتحويل خلال 30 دقيقة يُحتسب بالفرق فقط.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;اليوم الأول&lt;/strong&gt; سونغدو: المنتزه المركزي والمسجد. &lt;strong&gt;اليوم الثاني&lt;/strong&gt; الحي الصيني وولمي دو. &lt;strong&gt;اليوم الثالث&lt;/strong&gt; المسجد المركزي وسوق شينبو.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;مجاناً ويستحق:&lt;/strong&gt; المنتزه المركزي، وواجهة وولمي دو، والمشي في حيّ هامباك، والصلاة في مساجد المجتمع.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;تجنّب الاثنين:&lt;/strong&gt; متاحف الحي الصيني وقطار وولمي البحري مغلقة، وكثير من المطاعم يرتاح.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;لماذا يناير وفبراير بالتحديد&lt;/h2&gt;
+
+&lt;p&gt;ثلاثة أسباب. الأول أن أسعار الفنادق في إنشيون تهبط بعد رأس السنة: ليست مدينة مصايف، لكن أسعار نهاية الأسبوع تنخفض مع انتهاء موسم الفعاليات. الثاني أن الزحام يختفي من المتاحف والقطار البحري، وهي أماكن تقف فيها العائلات في صفوف طويلة في الصيف. الثالث أن الشتاء هو فصل المطاعم الساخنة: شوربة لاغمان وأطباق الأرز المطهو على البخار في حيّ هامباك تُؤكل أفضل ما تُؤكل في يناير.&lt;/p&gt;
+
+&lt;p&gt;الجانب الآخر هو الطقس: نهار نحو &lt;strong&gt;5&amp;ndash;8 درجات&lt;/strong&gt; وليل قريب من الصفر، مع ريح بحرية تجعل الواجهة المائية أبرد مما تقوله الدرجة. لذلك رُتّب المسار بحيث تكون الفترات المفتوحة في منتصف النهار، ويبقى مكان دافئ على بعد عشر دقائق من كل محطة.&lt;/p&gt;
+
+&lt;p&gt;تنبيه تقويمي: &lt;strong&gt;رأس السنة القمرية 2027 يوافق 7 فبراير&lt;/strong&gt;، والعطلة من 6 إلى 8 فبراير مع يوم بديل في 9. تُحجز تذاكر القطار لتلك الأيام قبل أسابيع، وتغلق مطاعم كثيرة يومين. الأسبوع الذي يسبقها أو الذي يليها أفضل.&lt;/p&gt;
+
+&lt;h2&gt;كيف تصل: من المطار إلى المدينة&lt;/h2&gt;
+
+&lt;p&gt;مطار إنشيون ليس في إنشيون القديمة، بل على جزيرة يونغونغ، وهذه أول نقطة تُخطئ فيها معظم العائلات. القطار العام (AREX) يربط المطار بمحطة سيول: &lt;strong&gt;4,750 وون&lt;/strong&gt; إلى المبنى الأول و&lt;strong&gt;5,350 وون&lt;/strong&gt; إلى الثاني ببطاقة النقل، وزمن الرحلة نحو 59&amp;ndash;66 دقيقة. القطار السريع المباشر يكلّف &lt;strong&gt;13,000 وون&lt;/strong&gt; ويستغرق 43 دقيقة إلى المبنى الأول، وهو مريح لكنه يوصلك إلى سيول لا إلى إنشيون.&lt;/p&gt;
+
+&lt;p&gt;للوصول إلى &lt;strong&gt;سونغدو&lt;/strong&gt; خيارَان: الباص &lt;strong&gt;6777&lt;/strong&gt; من المبنى الأول أو الثاني إلى المنتزه المركزي مباشرة بنحو &lt;strong&gt;8,000 وون&lt;/strong&gt; للبالغ، لكن دورته متباعدة؛ أو القطار العام إلى محطة &lt;strong&gt;غي يانغ&lt;/strong&gt; (&lt;strong&gt;3,850 وون&lt;/strong&gt;) ثم الخط الأول لمترو إنشيون إلى محطة المنتزه المركزي. الخيار الثاني أرخص وأكثر تكراراً، والأول أسهل مع حقيبتين وطفلين.&lt;/p&gt;
+
+&lt;p&gt;أما &lt;strong&gt;الحي الصيني وولمي دو&lt;/strong&gt; فمنطقتهما محطة &lt;strong&gt;إنشيون&lt;/strong&gt;، نهاية الخط الأول ونهاية خط سوين-بوندانغ. من المطار: القطار العام إلى غي يانغ، ثم مترو إنشيون إلى &lt;strong&gt;بوبيونغ&lt;/strong&gt;، ثم الخط الأول إلى إنشيون &amp;mdash; تحويلان ونحو ساعة ونصف. ومن سيول: الخط الأول من محطة سيول إلى إنشيون مباشرة في نحو ساعة و10 دقائق بلا تحويل، وهو الأسهل مع العائلة.&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/09.jpg" alt="شارع مدينة كورية قديم بمدخل مترو حديث ومشاة بمعاطف شتوية، محطة إنشيون، التنقل في كوريا، شوارع إنشيون، السفر العائلي"&gt;
+&lt;figcaption&gt;محطة إنشيون: من هنا يبدأ الحي الصيني مشياً، وإليها يعود قطار وولمي في المساء.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2&gt;اليوم الأول: سونغدو، المدينة الجديدة&lt;/h2&gt;
+
+&lt;p&gt;سونغدو مدينة مبنية على أرض مستصلحة، وهذا يفسّر شكلها: شوارع عريضة، حدائق واسعة، ومبانٍ زجاجية. &lt;strong&gt;المنتزه المركزي&lt;/strong&gt; مجاني ومفتوح، ومساحته نحو 41 هكتاراً وفي وسطه قناة مائية بطول 1.8 كيلومتر يمكن ركوب القارب فيها؛ وتاكسي الماء يكلّف نحو &lt;strong&gt;7,000 وون&lt;/strong&gt; للبالغ بعد الزيادة في سبتمبر 2026، فتحقّق من الرصيف.&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/02.jpg" alt="منتزه مدينة بقناة مائية وأبراج زجاجية في الشتاء، منتزه سونغدو المركزي، سونغدو، سياحة إنشيون، حدائق كوريا"&gt;
+&lt;figcaption&gt;المنتزه المركزي في سونغدو: مساحة مفتوحة مجانية يمكن فيها للأطفال الجري ساعة كاملة بلا تكلفة.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;للصلاة في هذه المنطقة، أقرب المساجد المجتمعية في &lt;strong&gt;حي هامباك&lt;/strong&gt; بمنطقة يونسو: &lt;strong&gt;مسجد التوبة&lt;/strong&gt; (يونسو-دونغ 524-7)، و&lt;strong&gt;المسجد القيرغيزي&lt;/strong&gt; (يونسو-دونغ 492-1، الطابق الأرضي الأول، غرفة 801)، و&lt;strong&gt;المسجد التركستاني&lt;/strong&gt; (أوكريون-رو 35، الطابق الأول)، و&lt;strong&gt;مسجد سونغدو&lt;/strong&gt; (أوكريون-دونغ 547-10). أما المسجد الذي يحمل اسم المدينة، &lt;strong&gt;المركز الإسلامي في إنشيون&lt;/strong&gt;، فعنوانه &lt;strong&gt;دوهوا-دونغ 639-5&lt;/strong&gt; في منطقة مي تشو هول، ويبعد عن سونغدو نحو 25 دقيقة بالمترو والباص.&lt;/p&gt;
+
+&lt;p&gt;العشاء في هامباك هو أفضل وجبة في الرحلة: مطاعم آسيا الوسطى تعمل هنا منذ عقود لعائلات العمال، لا للسياح. جرّب &lt;strong&gt;تشايخانا&lt;/strong&gt; (هامباك-رو 76)، أو &lt;strong&gt;سالوم&lt;/strong&gt; (هامباك-رو 72، الطابق الأول)، أو &lt;strong&gt;بلوف هاوس&lt;/strong&gt; (يونسو-دونغ 503-5) للبلوف الأوزبكي، أو &lt;strong&gt;سمرقند&lt;/strong&gt; (ننغهو-داي-رو 219) و&lt;strong&gt;رمادة&lt;/strong&gt; (ننغهو-داي-رو 217).&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/06.jpg" alt="طاولة مطعم آسيوي وسط مع طبق أرز بيلاف وخبز وشاي، مطاعم حلال إنشيون، بلوف أوزبكي، طعام حلال كوريا، حي هامباك"&gt;
+&lt;figcaption&gt;بلوف وخبز وشاي أخضر: عشاء عائلي في هامباك يكلّف أقل من وجبة سريعة في سيول.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2&gt;اليوم الثاني: الحي الصيني وولمي دو&lt;/h2&gt;
+
+&lt;p&gt;الحي الصيني في إنشيون أقدم حيّ صيني في كوريا، ويبدأ من أمام محطة إنشيون مباشرة عبر بوابة حمراء ثم سلّم. المدخل مجاني، والمشي في الأزقة وحدها هو الزيارة. أما المتاحف فصغيرة ورخيصة: &lt;strong&gt;متحف جاجانغ ميون&lt;/strong&gt; (نودلز الصويا السوداء) بـ&lt;strong&gt;1,000 وون&lt;/strong&gt;، و&lt;strong&gt;متحف إنشيون للانفتاح&lt;/strong&gt; بـ&lt;strong&gt;500 وون&lt;/strong&gt;، والتذكرة الموحّدة لخمسة متاحف &lt;strong&gt;3,400 وون&lt;/strong&gt;؛ وتفتح &lt;strong&gt;09:00&amp;ndash;18:00&lt;/strong&gt; من الثلاثاء إلى الأحد (آخر دخول 17:30) وتغلق الاثنين و1 يناير وأول أيام السنة القمرية وتشوسوك.&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/03.jpg" alt="شارع صيني في كوريا بفوانيس حمراء ودرجات مبنى قديم في الشتاء، الحي الصيني إنشيون، متاحف إنشيون، سياحة عائلية، كوريا في الشتاء"&gt;
+&lt;figcaption&gt;الحي الصيني: المدخل مجاني، والمتاحف بخمسمائة وون، والزحام كله في المطاعم لا في الأزقة.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;بعد الغداء، &lt;strong&gt;قطار وولمي البحري&lt;/strong&gt; يلفّ الجزيرة القديمة 6.1 كيلومتر في نحو 42 دقيقة، وهو أفضل طريقة لرؤية الواجهة البحرية مع أطفال. السعر: &lt;strong&gt;11,000 وون&lt;/strong&gt; للبالغ في أيام الأسبوع و&lt;strong&gt;14,000 وون&lt;/strong&gt; في نهاية الأسبوع (8,000 لسكان إنشيون)، ويعمل &lt;strong&gt;10:00&amp;ndash;18:00&lt;/strong&gt; من نوفمبر إلى مارس، ويغلق &lt;strong&gt;الاثنين&lt;/strong&gt;، وينطلق كل 15 دقيقة تقريباً، ويسمح بركوب ثانٍ في اليوم نفسه.&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="1120" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/04.jpg" alt="واجهة بحرية مع عجلة دوارة وبحر رمادي في الشتاء، وولمي دو، قطار وولمي البحري، واجهة إنشيون، سياحة شتوية"&gt;
+&lt;figcaption&gt;وولمي دو في يناير: الهواء بارد، والعجلة تعمل، والبحر هو الذي يستحق الوقوف أمامه.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;وفي المساء، سوق &lt;strong&gt;شينبو الدولي&lt;/strong&gt; على بعد محطتين: سوق شعبي للمأكولات والملابس، ومكان جيد لشراء ما يكفي الأطفال من الوجبات الخفيفة قبل العودة إلى الفندق.&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/05.jpg" alt="عائلة مع طفلين بمعاطف شتوية تمشي في شارع كوري بمحلات، تنقل عائلي، إنشيون مع الأطفال، شتاء كوريا، سياحة عائلية"&gt;
+&lt;figcaption&gt;المسافة بين الحي الصيني والسوق والقطار البحري كلها مشي: لا حاجة لسيارة ولا لتاكسي في هذا اليوم.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2&gt;أماكن الصلاة في إنشيون&lt;/h2&gt;
+
+&lt;p&gt;إنشيون مدينة مهاجرين، ولذلك فيها عدد من المساجد أكثر من معظم المدن الكورية، لكنها مساجد مجتمعية داخل مبانٍ تجارية لا قباب ظاهرة، فالأفضل أن تحفظ العنوان قبل الخروج.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;المركز الإسلامي في إنشيون&lt;/strong&gt; (دوهوا-دونغ 639-5، منطقة مي تشو هول) هو الأكبر وأقدمها، ويُعرف أيضاً باسم مسجد فهد العويضة، وتقام فيه الجمعة.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;مسجد بوبيونغ&lt;/strong&gt; (بوبيونغ-غو، ماجانغ-رو 5) أسّسه مجتمع باكستاني، ويعمل يومياً من &lt;strong&gt;06:00 إلى 21:00&lt;/strong&gt;، وهاتفه &lt;strong&gt;032-512-2612&lt;/strong&gt; ويتحدث الإنجليزية، وفي مدخله مكان للوضوء. وحوله مطاعم أوزبكية وباكستانية حلال.&lt;/p&gt;
+
+&lt;p&gt;وفي &lt;strong&gt;هامباك&lt;/strong&gt; (يونسو-غو) مجموعة مساجد صغيرة: التوبة، والقيرغيزي، والتركستاني، ومسجد سونغدو، وهي الأقرب لسونغدو. وفي &lt;strong&gt;نام دونغ&lt;/strong&gt; مسجد بنغلاديشي على شارع ننغهو-داي-رو 559-بون-غيل 75، وفي &lt;strong&gt;مي تشو هول&lt;/strong&gt; مسجد أسرفية (يونغهيون 1.4-دونغ 172-19).&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/07.jpg" alt="قاعة صلاة في مسجد بسجاد مبطّن ومحراب بسيط وضوء طبيعي، مسجد إنشيون، مصليات في كوريا، صلاة المسافر، مساجد كوريا"&gt;
+&lt;figcaption&gt;مساجد إنشيون مجتمعية وبسيطة: احفظ العنوان، فاللافتة قد لا تكون على الشارع.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;أما &lt;strong&gt;المطار&lt;/strong&gt; ففيه غرف صلاة في المبنى الأول في الطابق الثالث من منطقة السوق الحرة، وفي الطابق الرابع من الجهة الشرقية لمنطقة الصعود، وفي الطابق الأرضي الأول، وتعمل على مدار الساعة. وهي الحلّ العملي إن وصلت رحلة متأخرة مع أطفال.&lt;/p&gt;
+
+&lt;figure&gt;
+&lt;img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-incheon/08.jpg" alt="غرفة صلاة صغيرة نظيفة بسجاد ونافذة في مبنى عام، غرفة صلاة المطار، مصلى في كوريا، إنشيون، صلاة السفر"&gt;
+&lt;figcaption&gt;غرفة صلاة المطار تعمل 24 ساعة، وهي أول مكان يمكنك استخدامه بعد الهبوط وآخر مكان قبل الإقلاع.&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2&gt;المطاعم الحلال: أين تأكل فعلاً&lt;/h2&gt;
+
+&lt;p&gt;الخريطة بسيطة: &lt;strong&gt;هامباك&lt;/strong&gt; في يونسو للطعام الأوزبكي والتشاشليك والبلوف، و&lt;strong&gt;الحي الصيني&lt;/strong&gt; للمطبخ الشمالي الصيني والتركي، و&lt;strong&gt;بوبيونغ&lt;/strong&gt; للباكستاني والهندي. هذه قائمة راجعناها في ديسمبر 2026، والمطاعم تتغيّر، فاتصل قبل الذهاب مع عائلة:&lt;/p&gt;
+
+&lt;div class="tw"&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;&lt;th&gt;المطعم&lt;/th&gt;&lt;th&gt;المنطقة والعنوان&lt;/th&gt;&lt;th&gt;النوع&lt;/th&gt;&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;تشايخانا&lt;/td&gt;&lt;td&gt;يونسو-غو، هامباك-رو 76&lt;/td&gt;&lt;td&gt;أوزبكي، أرز بلوف وشوربة&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;سالوم&lt;/td&gt;&lt;td&gt;يونسو-غو، هامباك-رو 72، الطابق الأول&lt;/td&gt;&lt;td&gt;آسيا وسطى&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;بلوف هاوس&lt;/td&gt;&lt;td&gt;يونسو-دونغ 503-5&lt;/td&gt;&lt;td&gt;بلوف أوزبكي&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;سمرقند&lt;/td&gt;&lt;td&gt;يونسو-غو، ننغهو-داي-رو 219&lt;/td&gt;&lt;td&gt;أوزبكي&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;أرابيسك&lt;/td&gt;&lt;td&gt;جونغ-غو، أوهيون-رو 90-1&lt;/td&gt;&lt;td&gt;تركي وعربي، معتمد&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;علاء الدين كباب&lt;/td&gt;&lt;td&gt;يونسو-غو، ننغهو-داي-رو 187&lt;/td&gt;&lt;td&gt;كباب وشاورما&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;مانوكامانا سونغدو&lt;/td&gt;&lt;td&gt;يونسو-غو، هيدوجي-رو 107&lt;/td&gt;&lt;td&gt;هندي&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p class="tnote"&gt;الأسعار تختلف: وجبة عائلية من أربعة في هامباك تكلّف عادة 40,000&amp;ndash;60,000 وون، والمطعم الهندي في سونغدو أعلى قليلاً. تحقّق من شهادة الحلال على الباب ومن وجود لحوم الخنزير في القائمة، فالتصنيف «صديق للمسلمين» لا يعني دائماً شهادة.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;ثلاثة أيام: التكلفة والنصائح&lt;/h2&gt;
+
+&lt;p&gt;التنقل لشخص بالغ: نحو &lt;strong&gt;15,000 وون&lt;/strong&gt; في اليوم بالمترو والباص، وأقل إن مشيت في الحي الصيني. الدخول: المنتزه المركزي مجاني، ومتاحف الحي الصيني 500&amp;ndash;1,000 وون أو 3,400 موحّدة، وقطار وولمي 11,000&amp;ndash;14,000، وتاكسي الماء في سونغدو نحو 7,000. الفندق: منطقتا &lt;strong&gt;سونغدو&lt;/strong&gt; (حديثة وهادئة وقريبة من المطار) و&lt;strong&gt;إنشيون القديمة&lt;/strong&gt; (قريبة من الحي الصيني والسوق) هما الخياران المعقولان؛ ومنطقة ثالثة هي &lt;strong&gt;بوبيونغ&lt;/strong&gt;، أرخص وأكثر حياة ليلاً وأقرب إلى المطاعم الحلال.&lt;/p&gt;
+
+&lt;p&gt;ثلاث نصائح توفّر وقتاً. الأولى: &lt;strong&gt;لا تخطّط للاثنين&lt;/strong&gt;، فمتاحف الحي الصيني وقطار وولمي مغلقان. الثانية: احمل بطاقة نقل واحدة للعائلة كلها بدل تذاكر فردية، فالتحويل خلال 30 دقيقة يُحتسب بالفرق. الثالثة: من يوليو 2026 أصبح الحي الصيني وولمي دو تابعين لبلدية &lt;strong&gt;جيمولبو&lt;/strong&gt; والمطار لجزيرة &lt;strong&gt;يونغونغ&lt;/strong&gt;، فبعض الخرائط القديمة تكتب «جونغ-غو» ويجب ألا يربكك ذلك في البحث.&lt;/p&gt;
+
+&lt;aside class="promo" dir="rtl"&gt;
+&lt;p class="copy"&gt;🧾 صفحة واحدة تكفي للعائلة&lt;/p&gt;
+&lt;p class="items"&gt;في &lt;strong&gt;NoorNote&lt;/strong&gt; نطبع الجزء المملّ من السفر: بطاقة جيب فيها عناوين المساجد وأرقامها بالكورية والعربية، وورقة مصاريف يومية للأطفال، وقائمة أسئلة تُسأل في المطعم قبل الجلوس، بمقاس A4 للطباعة في البيت. املأها مرة، واحملها في المحفظة.&lt;/p&gt;
+&lt;p class="links"&gt;&lt;a href="https://noornote.gumroad.com/" target="_blank" rel="noopener"&gt;noornote.gumroad.com&lt;/a&gt;&lt;/p&gt;
+&lt;a class="btn" href="https://noornote.gumroad.com/" target="_blank" rel="noopener"&gt;تصفّح NoorNote &amp;larr;&lt;/a&gt;
+&lt;/aside&gt;
+
+&lt;h2&gt;أسئلة يطرحها القرّاء&lt;/h2&gt;
+&lt;dl class="faq"&gt;
+&lt;dt&gt;هل إنشيون تستحق ليلتين أم ليلة واحدة؟&lt;/dt&gt;
+&lt;dd&gt;ليلتان مريحتان لعائلة: الأولى في سونغدو بعد الوصول، والثانية قرب الحي الصيني. ليلة واحدة تكفي إن كان المطار هو الغرض، لكنها لا تسمح بزيارة المسجد المركزي والحي القديم معاً بلا عجلة.&lt;/dd&gt;
+&lt;dt&gt;هل يمكن الصلاة في المطار قبل الخروج؟&lt;/dt&gt;
+&lt;dd&gt;نعم، في المبنى الأول الطابق الثالث منطقة السوق الحرة، والرابع الجهة الشرقية، والأرضي الأول؛ وهي مفتوحة على مدار الساعة. في المبنى الثاني أعد التثبت من اللوحات عند وصولك.&lt;/dd&gt;
+&lt;dt&gt;هل الأكل الحلال متوفّر في كل مكان؟&lt;/dt&gt;
+&lt;dd&gt;لا. المتاجر والمطاعم العامة تخلط اللحوم، والحلال يتركّز في هامباك وبوبيونغ والحي الصيني. خارج هذه المناطق اسأل عن «무돼지» (بلا لحم خنزير) و«할랄» واستعن بالبطاقة المكتوبة من NoorNote.&lt;/dd&gt;
+&lt;dt&gt;هل يكفي المترو للعائلة مع حقيبة أطفال؟&lt;/dt&gt;
+&lt;dd&gt;نعم، لكن مصاعد المحطات القديمة في محطة إنشيون قد تكون بعيدة عن البوابة؛ مع عربة أطفال يُفضّل الباص في هذا الجزء من المدينة.&lt;/dd&gt;
+&lt;dt&gt;ما أفضل وقت للسفر مع أطفال؟&lt;/dt&gt;
+&lt;dd&gt;نهاية يناير وبداية فبراير: قبل عطلة رأس السنة القمرية (7 فبراير 2027) وبعدها بأسبوع، مع طقس بارد لكن بلا زحام وبأسعار فنادق منخفضة.&lt;/dd&gt;
+&lt;/dl&gt;
+
+&lt;section class="summary"&gt;
+&lt;h2&gt;في خمسة أسطر&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;إنشيون تصلح لثلاثة أيام عائلية بلا سيارة: سونغدو، الحي الصيني، وولمي دو، والمسجد المركزي.&lt;/li&gt;
+&lt;li&gt;من المطار: القطار العام 4,750&amp;ndash;5,350 وون إلى سيول، أو الباص 6777 إلى سونغدو بنحو 8,000 وون، والمترو داخل المدينة 1,550 وون للرحلة.&lt;/li&gt;
+&lt;li&gt;مجانيات تستحق: المنتزه المركزي، والحي الصيني، وواجهة وولمي دو؛ ومتاحف الحي الصيني بـ500&amp;ndash;1,000 وون، وقطار وولمي بـ11,000&amp;ndash;14,000 وون.&lt;/li&gt;
+&lt;li&gt;الصلاة: المركز الإسلامي في إنشيون (دوهوا-دونغ 639-5)، ومسجد بوبيونغ (ماجانغ-رو 5، 06:00&amp;ndash;21:00)، ومساجد هامباك قرب سونغدو، وغرف صلاة المطار 24 ساعة.&lt;/li&gt;
+&lt;li&gt;الحلال في هامباك وبوبيونغ والحي الصيني &amp;mdash; وتجنّب الاثنين، فأكثر المتاحف والقطار البحري مغلق.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;كُتب ورُوجع في 15 ديسمبر 2026. أسعار القطار والمترو من جداول مشغّلي النقل، ومواعيد المتاحف وقطار وولمي من صفحاتها الرسمية، وأسماء المساجد والمطاعم من قوائم المجتمع المحلي (Halalmap وMUFKO) كما راجعناها في ديسمبر 2026. لا نقدّم فتوى، وما ورد هنا نقل لما تنشره الجهات والشركات؛ وقد يتغيّر دون إشعار. لم تدفع أي جهة مقابل هذا المقال، والمتجر المطبوع المذكور أعلاه متجرنا.&lt;/footer&gt;
+&lt;/div&gt;&lt;/div&gt;
+</textarea>
+<script>
+window.addEventListener('load', function () {
+  var t = document.getElementById('t');
+  t.focus(); t.select();
+  document.getElementById('msg').textContent = 'Source selected (' + t.value.length + ' characters). Press Ctrl+C, then paste into the Blogger HTML view.';
+});
+</script>
+</body></html>
