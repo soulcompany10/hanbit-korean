@@ -8,6 +8,9 @@ t.style.cssText = 'width:100vw;height:100vh;border:0;font:12px monospace;white-s
 t.value = T;
 var root = document.getElementById('host').attachShadow({mode:'closed'});
 root.appendChild(t);
-window.addEventListener('load', function(){ t.focus(); t.select(); });
-setTimeout(function(){ t.focus(); t.select(); }, 300);
+function grab(){ t.focus(); t.select(); }
+window.addEventListener('load', grab);
+document.getElementById('host').addEventListener('pointerdown', function(e){ e.preventDefault(); grab(); });
+window.addEventListener('focus', grab);
+setTimeout(grab, 300);
 </script></body></html>
