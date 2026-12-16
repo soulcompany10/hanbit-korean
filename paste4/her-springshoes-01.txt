@@ -1,0 +1,251 @@
+<style>
+.hse.hse{
+  --ink:#1d1a17; --muted:#6b625a; --line:#e7e0d7; --bg:#fffdfa;
+  --accent:#7a2f27; --accent-soft:#f7ece8; --olive:#3f4a36; --sand:#f3ede3;
+}
+.hse.hse *{box-sizing:border-box}
+.hse.hse{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:Georgia,'Times New Roman',-apple-system,'Segoe UI',sans-serif;font-size:18px;line-height:1.78;
+  letter-spacing:.002em;overflow-wrap:break-word;padding:0 4px}
+.hse.hse h1{font-family:'Didot','Bodoni MT',Georgia,serif;font-size:2.15em;line-height:1.22;letter-spacing:-.012em;margin:.1em 0 .45em;font-weight:600}
+.hse.hse h2{font-family:'Didot','Bodoni MT',Georgia,serif;font-size:1.5em;line-height:1.3;margin:2.3em 0 .65em;padding-top:.35em;border-top:1px solid var(--line);font-weight:600}
+.hse.hse h3{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:1.02em;letter-spacing:.06em;text-transform:uppercase;margin:1.9em 0 .5em;color:var(--accent);font-weight:700}
+.hse.hse p{margin:1.02em 0}
+.hse.hse ul,.hse.hse ol{padding-left:1.3em;margin:1em 0}
+.hse.hse li{margin:.42em 0}
+.hse.hse a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hse.hse strong{font-weight:700;color:#c2185b}
+.hse.hse .meta{color:var(--muted);font-size:15px;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0 0 8px}
+.hse.hse .lede{font-size:1.12em;line-height:1.7;color:#332c26}
+.hse.hse .quick{background:var(--accent-soft);border-radius:14px;padding:20px 24px;margin:26px 0 30px}
+.hse.hse .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:1.05em;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hse.hse .quick ul{margin:.2em 0 0}
+.hse.hse .quick li{font-size:.96em}
+.hse.hse figure{margin:28px 0 30px}
+.hse.hse figure img{width:100%;height:auto;border-radius:12px;display:block}
+.hse.hse figcaption{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:14px;line-height:1.55;
+  color:var(--muted);margin-top:9px}
+.hse.hse .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:12px}
+.hse.hse table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.6;
+  font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.hse.hse th{background:var(--sand);text-align:left;font-weight:700;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hse.hse td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hse.hse tr:last-child td{border-bottom:0}
+.hse.hse .tnote{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hse.hse .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:18px 0}
+.hse.hse .card h3{margin:.05em 0 .4em}
+.hse.hse .card p{margin:.4em 0}
+.hse.hse .callout{border-left:4px solid var(--olive);background:#f6f5ef;border-radius:0 12px 12px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hse.hse .faq dt{font-weight:700;margin-top:1.35em;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:16.5px}
+.hse.hse .faq dd{margin:.4em 0 0;color:#2f2a25}
+.hse.hse footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);
+  font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6}
+@media(max-width:640px){
+  .hse.hse{font-size:17px}
+  .hse.hse h1{font-size:1.72em}
+  .hse.hse h2{font-size:1.3em}
+}
+
+.hse.hse .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#fcf9f5;text-align:center}
+.hse.hse .promo a.pimg{display:block}
+.hse.hse .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.hse.hse .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#3a2420}
+.hse.hse .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hse.hse .promo .btn{display:inline-block;background:#c2185b;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hse.hse .summary{background:var(--accent-soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px}
+.hse.hse .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.hse.hse .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hse.hse .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hse"><div class="wrap">
+<header class="site"><div class="brand">Her Style Edit <span>Ballet flats, slingbacks, Mary Janes and a mule: the February-to-March shoe, with the numbers on the sticker</span></div></header>
+
+<p class="meta">Updated 16 December 2026 &middot; 11 min read &middot; February to March 2027 &middot; women's flats, slingbacks, Mary Janes and mules &middot; US prices checked December 2026 &middot; heel height, fit and cost per wear</p>
+<p class="disclaimer">This is general style and shopping guidance, not a paid promotion. No brand named here has paid us or supplied a product. Prices are ordinary US retail and sale figures checked in December 2026, and where a style was on final sale with no returns we say so. Fit differs by foot and by size run, so read the retailer's own measurement chart and return window before you order; a shoe bought final sale is the one purchase where the wrong size has no second chance. Our printable shop linked at the end is our own.</p>
+
+<p class="lede">Boots carry February; by March they look like a decision you have not revised. The weeks in between &mdash; roughly <strong>12 February to the end of March 2027</strong>, when the afternoon reaches 12&deg;C and the pavement is still wet &mdash; need a shoe that can take a sock on Monday and none on Thursday, and that reads finished with a coat on it. The four shapes that do that job are a <strong>ballet flat</strong>, a <strong>slingback</strong>, a <strong>Mary Jane</strong> and a closed-toe <strong>clog mule</strong>; a leather <strong>loafer</strong> is the fifth if you want one pair that also works in an office.</p>
+
+<p class="lede">This is not a mood board. Each shape below comes with the things that decide whether it will actually be worn: the heel height in millimetres, the leather and the sole, the December 2026 US price, and the cost per wear over one spring. The short version: <strong>February is a colour question, March is a leather question</strong> &mdash; and the pair you keep is the one whose strap, heel and size run fit your foot, not the one with the better photograph.</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/01.jpg" alt="table of women's flat shoes in a shoe store, ballet flats, shoe shopping, women's shoes">
+<figcaption>A shoe floor in February is a clearance table: winter colours in every size, spring colours in none. Buy the shape you already know fits, in the colour that is left. <small>(Photo: An-d, CC BY-SA 3.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The spring shoe edit in one page</h2>
+<ul>
+<li><strong>The window:</strong> buy from <strong>12&ndash;15 February 2027</strong> (Presidents' Day weekend) to the end of March &mdash; winter clearance is done, spring full price is not yet discounted.</li>
+<li><strong>Ballet flat:</strong> the soft option; look for a leather upper and a 5&ndash;10 mm heel. Quince's glove flat is <strong>$68</strong>, its handwoven square-toe <strong>$84</strong>; J.Crew's Verona is <strong>$148</strong>.</li>
+<li><strong>Slingback:</strong> the dressiest of the four; an adjustable strap is the fit. Quince's square-toe leather slingback is <strong>$84</strong>, the buckle version <strong>$95</strong> with a <strong>0.8-inch</strong> heel; Everlane's slingback heel is on final sale at <strong>$57&ndash;$137</strong> down from $228.</li>
+<li><strong>Mary Jane:</strong> the one that looks intentional with socks. Madewell's Greta is <strong>$98</strong>, Everlane's Day Mary Jane <strong>$128</strong>, Quince's Italian leather Mary-Jane <strong>$94</strong>, Sam Edelman's Michaela <strong>$83.97</strong> (40% off $139.95).</li>
+<li><strong>Clog mule:</strong> the throw-on pair. Quince's water-repellent suede clog mule is <strong>$74</strong>; a flat, closed toe, no back. <strong>Cost per wear:</strong> most of these land between <strong>33 and 95 cents a wear</strong> over one season.</li>
+</ul>
+</div>
+
+<h2>Why February is a shoe problem, not a coat problem</h2>
+
+<p>February in most of the US alternates rain and sun, and March swings from about 39&deg;F in the morning to 59&deg;F at lunch. A boot solves the morning and fails the lunch. A canvas sneaker solves the lunch and fails the morning. What you need is a closed-toe shoe with a thin sole, a heel low enough to walk in, and leather rather than suede on the days the pavement is wet.</p>
+
+<p>Three practical rules follow from that. First, buy the shape you will wear at least twice a week; a pair that lives in the box costs the same and earns nothing. Second, the colour that survives a change of season is <strong>black, dark brown or cognac</strong> &mdash; the oxblood and pink pairs on clearance are the ones that look like February in April. Third, the material changes with the month: suede for the dry weeks of late February, smooth leather or a water-repellent finish for March. If a shoe comes in only one material, leather is the safer buy.</p>
+
+<figure>
+<img width="1050" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/02.jpg" alt="legs wearing brown flat shoes, ballet flat fit, flat shoe outfit, women's flats">
+<figcaption>The ballet flat is the lowest-risk shape to buy online: no heel to tip you forward, no strap to cut the instep. Check the topline against your ankle bone &mdash; a flat that cuts too high rubs within an hour. <small>(Photo: Qowieffweoir, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>The four shapes, one by one</h2>
+
+<p><strong>1. The ballet flat.</strong> A closed, rounded or square toe, a low vamp, and a sole thin enough to feel the pavement. What makes one good is the leather and the insole: Quince's Italian leather glove ballet flat (<strong>$68</strong>) and handwoven square-toe flat (<strong>$84</strong>) both use a padded OrthoLite insole and a buffed leather outsole with a TPU insert for grip, which is the difference between a flat you walk in and a flat you carry. J.Crew's Verona (<strong>$148</strong>) and Bea (<strong>$148</strong>) are the classic Italian-leather option; Rothy's machine-washable knit flats are <strong>$100</strong> for the round-toe and <strong>$109</strong> for the pointed II, and are the pair to wash rather than polish. Avoid a flat with a heel under 5 mm and a paper-thin sole: on a city pavement it will feel every grid line by the second block.</p>
+
+<p><strong>2. The slingback.</strong> An open back with a strap that holds the heel, usually a pointed or square toe. It is the dressiest of the four and the only one with a real fit variable: <strong>the strap</strong>. An adjustable buckle or a sling with an elastic insert will fit; a fixed sling that is a centimetre too long will slip off every third step. Quince's Italian leather slingback flat is <strong>$84</strong> (square toe, adjustable strap, leather-wrapped low heel, OrthoLite insole, a listed comparison price of $295); its bold-buckle slingback flat is <strong>$95</strong> with a <strong>0.8-inch</strong> heel and full leather lining. Sam Edelman's Netty slingback flat is on clearance at Macy's from <strong>$84 to $160</strong>. Everlane's Ballet Slingback Heel is the cautionary tale of the season: list price <strong>$228</strong>, now <strong>$57&ndash;$137</strong> in the colours that remain, most marked final sale &mdash; a beautiful shoe and a gamble if you have not tried the last.</p>
+
+<p><strong>3. The Mary Jane.</strong> A flat with a single strap across the instep, rounded or square toe. It is the shape that has come back hardest, and the one where the fit notes matter most. Madewell's <strong>Greta Mary Jane</strong> is <strong>$98</strong>: a squared-off toe, an elastic strap, leather upper and lining, a man-made rubber sole, and the brand's own advice to <em>order a half size smaller</em> because the leather stretches &mdash; and a warning that the unlined construction can wrinkle. Everlane's <strong>Day Mary Jane</strong> is <strong>$128</strong> (previously $178), a sculptural square toe, soft Napa leather from a Leather Working Group Gold-rated tannery, an elastic band and an <strong>8 mm</strong> heel; it fits true to size. Quince's Italian leather Mary-Jane flat is <strong>$94</strong> and its buckle Mary Jane <strong>$90</strong>. Sam Edelman's Michaela Mary Jane lists at <strong>$139.95</strong> and was <strong>$83.97</strong> at Zappos on 12 December 2026 (40% off), with Macy's clearance running from $84 to $140. Rothy's Square Mary Jane is <strong>$100</strong>. J.Crew's woven leather and suede Mary Jane is the one to size down in: reviewers report it runs big.</p>
+
+<p><strong>4. The clog mule.</strong> A closed toe, an open back, and a sole that is usually a little thicker than the flats. It is the February-to-March shoe for the days you are in and out of the house: no strap, no buckle, and a leather or suede upper that looks deliberate with a sock. Quince's water-repellent suede clog mule is <strong>$74</strong> and comes in five neutral colours; Rothy's double-bit mule is <strong>$155</strong>. The rule with a mule is the fit of the instep &mdash; if the top of the shoe does not hold your foot, your toes do the work and the shoe gets left at home.</p>
+
+<p><strong>5. The bonus shape: a leather loafer.</strong> If you want one pair that does all four jobs, a slim penny loafer in smooth leather does them. It takes a sock, it takes a trouser, and it reads intentional with a coat. The trade is weight: a loafer is heavier than a ballet flat and needs a week to soften.</p>
+
+<figure>
+<img width="1400" height="915" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/03.jpg" alt="penny loafer on white background, leather loafer, leather shoe, women's loafer">
+<figcaption>The loafer is the fifth shape: one pair that covers the office, the weekend and the walk to the station. A smooth leather upper and a leather sole are the two lines to check first. <small>(Photo: Wikipedia-ce, CC0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="936" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/04.jpg" alt="black and white slingback heel, slingback shoe, low heel slingback, women's slingback">
+<figcaption>The slingback's whole fit lives in the strap. Look for an adjustable buckle or an elastic insert; a fixed sling either holds your heel or it does not. <small>(Photo: Corbeau collection, CC BY-SA 3.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/05.jpg" alt="Mary Jane shoes on display, Mary Jane flats, shoe store shelf, women's Mary Jane">
+<figcaption>Mary Janes on a shop shelf: the strap is what separates a good pair from a return. Leather and a low, flat sole are the two things to look for. <small>(Photo: N509FZ, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>The prices, checked in December 2026</h2>
+
+<p>All figures are US prices read from the retailers' own pages and listings in December 2026; sale prices move daily and sizes sell out first.</p>
+
+<ul>
+<li><strong>Quince:</strong> Italian leather glove ballet flat <strong>$68</strong>; on-the-go ballet flat $74; handwoven square-toe ballet flat $84; Italian leather slingback flat <strong>$84</strong>; cap-toe ballet flat $82; square-toe ballet flat $94; Italian leather Mary-Jane flat <strong>$94</strong>; buckle Mary Jane $90; Strappy ballet flat $92; bold-buckle slingback flat <strong>$95</strong>; keyhole ballet flat $98; water-repellent suede clog mule <strong>$74</strong>.</li>
+<li><strong>Everlane:</strong> The Day Mary Jane <strong>$128</strong> (previously $178, 8 mm heel, LWG Gold tannery, true to size); The Ballet Slingback Heel $228 list, clearance <strong>$57&ndash;$137</strong> with most colours final sale.</li>
+<li><strong>Madewell:</strong> Greta Mary Jane flat <strong>$98</strong> (order half a size down); Greta glove flat $98; Greta ballet flat $128; Freja glove ballet flat $128; Remy Mary Jane flat <strong>$138&ndash;$168</strong>; Remy perforated Mary Jane $148 &rarr; $99.99 (32% off); Greta mesh lace-up flat $128 &rarr; $99.99; Flabelus Jay Mary Janes $160 &rarr; $129.99.</li>
+<li><strong>Sam Edelman:</strong> Michaela Mary Jane flat <strong>$139.95</strong> list &rarr; <strong>$83.97</strong> at Zappos (40% off, 12 December 2026); Macy's clearance $84&ndash;$140; Michaela knit Mary Jane $98&ndash;$140; Netty slingback flat $84&ndash;$160 (clearance).</li>
+<li><strong>Rothy's:</strong> The Square Mary Jane <strong>$100</strong>; Daily Round-Toe ballet flat $100; Almond slingback flat $99; Point II $109; Bow Point II $165 &rarr; $99; ReVelvet double-buckle Mary Jane $165; double-buckle square-toe Mary Jane $165; double-bit mule $155.</li>
+<li><strong>J.Crew:</strong> Verona ballet flats in Italian leather <strong>$148</strong>; Bea ballet flats in leather $148; Sophie leather-and-faux-fur ballet flats $198 &rarr; $138.50; woven leather and suede Mary Jane ballet flats (runs big &mdash; size down half).</li>
+<li><strong>Flabelus (via Madewell):</strong> Jay Mary Janes $160 &rarr; $129.99; Vivian Mary Janes $189 &rarr; $169.99; Lady Claire $257 &rarr; $179.99.</li>
+</ul>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/06.jpg" alt="black Mary Jane shoes worn, Mary Jane outfit, black flat shoes, women's Mary Jane">
+<figcaption>A Mary Jane with tights in February and with bare ankles in March: one pair, two seasons. Black leather is the one colour that survives both. <small>(Photo: N509FZ, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>Heel height and sole: reading the millimetres</h2>
+
+<p>Heel height is quoted in inches on US sites and millimetres on technical sheets, and the numbers tell you more than the photograph. <strong>0&ndash;10 mm</strong> is a true flat: comfortable for a walk, unforgiving on a hard pavement &mdash; look for a padded insole and a sole thicker than 5 mm. <strong>10&ndash;25 mm</strong> is the sweet spot for a slingback or a Mary Jane: enough lift to change your posture, low enough to walk a mile. Everlane's Day Mary Jane is <strong>8 mm</strong>; Quince's buckle slingback is <strong>0.8 inch</strong> (about 20 mm). Above 2.5 inches (65 mm) a shoe stops being a walking shoe, whatever the product page calls it; J.Crew Factory's Mary Jane slingback heel is a 65 mm and is honest about being an office shoe.</p>
+
+<p>The sole is the other half. A leather sole with a rubber or TPU insert at the heel &mdash; the construction Quince uses on its flats &mdash; is the best of both: it flexes and it grips. A pure leather sole is slippery in March rain and should be taken to a cobbler for a topy before you wear it. A man-made rubber sole, like Madewell's on the Greta, is the most practical and the least elegant. A very thin sole with no insert is where the complaints in the reviews come from: it wears through at the toe within a season.</p>
+
+<figure>
+<img width="1400" height="1106" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/07.jpg" alt="black mule shoes on white background, clog mule, slip-on mule, women's mule">
+<figcaption>The clog mule is the throw-on shoe of the change of season: closed toe, no back, a sole thick enough for a wet pavement. <small>(Photo: SophomeerSophie, CC0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>Fit and returns: three rules before you order</h2>
+
+<p><strong>One: measure your foot in the afternoon.</strong> Feet swell by half a size over a day. Stand on a sheet of paper, mark the heel and the longest toe, and measure in millimetres &mdash; then compare that number with the brand's own chart, not with the "true to size" badge. A slingback and a Mary Jane with an elastic strap can forgive a length of 5 mm; a pointed slingback cannot.</p>
+
+<p><strong>Two: read the size-run note on the product page, not the review.</strong> Madewell says the Greta Mary Jane stretches and advises half a size down; J.Crew reviewers say the woven Mary Jane runs big; Everlane says the Day Mary Jane is true to size; Sam Edelman's Michaela is reported true to size. Those notes are worth more than a hundred stars: they come from the pattern.</p>
+
+<p><strong>Three: never let a final-sale pair be your first pair of that last.</strong> The Everlane slingback at $57 (75% off $228) is a fine buy if you have worn the last before; if you have not, the saving is a bet. A sale price of 40% at Zappos or Macy's on a shoe that is returnable is the better arithmetic: you are paying the extra 20&ndash;30% for the right to send it back.</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/08.jpg" alt="women's shoes in a department store, shoe department, women's shoe shopping, shoe store">
+<figcaption>A department-store shoe floor in December: the winter stock is discounted and the spring stock is arriving at full price. The overlap is the two weeks around Presidents' Day. <small>(Photo: Nick-D, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="963" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-springshoes/09.jpg" alt="penny loafers worn with white socks, loafer outfit, women's loafers, spring shoes">
+<figcaption>The loafer with a white sock is the easiest transition outfit of the season: it covers a cold morning and still looks like spring at lunch. <small>(Photo: Nesnad, CC BY 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>Cost per wear: the arithmetic</h2>
+
+<p>Cost per wear is the price divided by the number of times you wear the shoe in one season. Assume one spring of 26 weeks and the wear frequency a reasonable owner gives each shape:</p>
+
+<ul>
+<li><strong>Quince leather glove ballet flat, $68</strong>, worn four days a week for 26 weeks (104 wears): <strong>65 cents a wear</strong>.</li>
+<li><strong>Quince slingback, $84</strong>, three days a week (78 wears): <strong>$1.08</strong>; the $95 buckle slingback, the same: <strong>$1.22</strong>.</li>
+<li><strong>Madewell Greta Mary Jane, $98</strong>, four days a week (104 wears): <strong>94 cents</strong>.</li>
+<li><strong>Everlane Day Mary Jane, $128</strong>, four days a week (104 wears): <strong>$1.23</strong>.</li>
+<li><strong>Sam Edelman Michaela at $83.97</strong> (instead of $139.95 list), three days a week (78 wears): <strong>$1.08</strong> against <strong>$1.79</strong> at list.</li>
+<li><strong>Rothy's Square Mary Jane, $100</strong>, five days a week (130 wears): <strong>77 cents</strong> &mdash; and it goes in the washing machine at the end of the season, which is the other half of the cost.</li>
+<li><strong>Quince suede clog mule, $74</strong>, two days a week (52 wears): <strong>$1.42</strong> &mdash; the highest per wear of the list, because a mule is a habit, not a daily shoe.</li>
+<li><strong>Everlane slingback at $57 final sale</strong>, two days a week (52 wears): <strong>$1.10</strong> &mdash; if it fits. If it does not, it is $57 a wear once.</li>
+</ul>
+
+<p>Two conclusions. The expensive shoe is usually not the $148 one; it is the $57 final-sale pair that does not fit, or the third black flat bought because the first two were uncomfortable. And the luxury-brand comparison prices on retailer pages &mdash; Quince's "$295" beside an $84 slingback &mdash; are the retailer's own comparison figure, not a market price; judge the shoe on the $84.</p>
+
+<aside class="promo">
+<p class="copy">👠 A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a wardrobe cost-per-wear sheet with a column for the price, a column for the wears and a box for what you would replace it with, on A4 at home. Fill it in for one flat, one slingback, one Mary Jane and one mule, and the February markdown becomes a calculation instead of a mood.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<h2>Questions readers send before they order</h2>
+<dl class="faq">
+<dt>What is the first spring shoe to buy for February?</dt>
+<dd>A black leather Mary Jane or a slingback with an adjustable strap: both take a sock in February and bare ankles in March, and both look finished with a coat. Ballet flats are the comfort choice; mules are the throw-on.</dd>
+<dt>Are ballet flats comfortable for a lot of walking?</dt>
+<dd>Only with a padded insole and a sole thicker than about 5 mm. Quince's glove flat ($68) and handwoven square-toe ($84) use an OrthoLite insole and a leather outsole with a TPU insert; a thin-soled fashion flat will not survive a day of sightseeing.</dd>
+<dt>Do Mary Janes run small or large?</dt>
+<dd>It depends on the brand: Madewell's Greta runs large and the brand advises half a size down; Everlane's Day Mary Jane fits true to size; J.Crew's woven Mary Jane reviewers found big. Read the brand's own size note before ordering.</dd>
+<dt>Is a $57 final-sale Everlane slingback worth it?</dt>
+<dd>Only if you have worn that last before. Final sale is 75% off list for a reason: if the strap slips or the toe pinches, there is no return. A returnable sale at 40% off is the safer buy.</dd>
+<dt>Leather or suede for spring?</dt>
+<dd>Suede for the dry weeks of late February, smooth leather or a water-repellent finish for March rain. If the shoe comes in only one material, leather is the safer buy.</dd>
+<dt>What heel height is walkable?</dt>
+<dd>0&ndash;10 mm for a true flat, 10&ndash;25 mm (about 0.4&ndash;1 inch) for a slingback or Mary Jane you will walk a mile in. Everlane's Day Mary Jane is 8 mm; Quince's buckle slingback is 0.8 inch. Above 2.5 inches it stops being a walking shoe.</dd>
+</dl>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>12&ndash;15 February 2027</strong> is the window: winter clearance ends at Presidents' Day and spring stock is still at full price.</li>
+<li>Four shapes cover the season: <strong>ballet flat</strong> (Quince $68&ndash;$84, J.Crew $148), <strong>slingback</strong> (Quince $84&ndash;$95), <strong>Mary Jane</strong> (Madewell $98, Quince $94, Everlane $128, Sam Edelman $83.97) and <strong>clog mule</strong> (Quince $74).</li>
+<li>Fit beats price: Madewell's Greta runs large (size down half), Everlane's Day Mary Jane is true to size, J.Crew's woven Mary Jane runs big &mdash; read the brand's own note.</li>
+<li>Heel height and sole decide wear: <strong>8 mm</strong> for the Everlane Mary Jane, <strong>0.8 inch</strong> for the Quince buckle slingback, a leather sole with a TPU insert for grip.</li>
+<li>Cost per wear over one spring lands at <strong>65&ndash;94 cents</strong> for the pairs worn four days a week &mdash; and the $57 final-sale slingback is the one gamble not worth taking blind.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 16 December 2026. Prices and product details are the retailers' published US prices, sale prices and product notes as shown in December 2026: Quince's flats, slingbacks, Mary Janes and mule pages (including the comparison prices, heel heights, insole and outsole details); Everlane's Day Mary Jane and Ballet Slingback Heel pages (including the previous price and the 8 mm heel); Madewell's Greta and Remy Mary Jane pages (including the half-size-down advice and the LWG tannery note); J.Crew's ballet and Mary Jane pages; Sam Edelman's Michaela and Netty listings at Zappos and Macy's (checked 12 December 2026); Rothy's flats and mule listings at Macy's; and Flabelus listings at Madewell. No brand named here paid for placement and no product was supplied to us. Photographs are from Wikimedia Commons under the licences credited in each caption. The printable shop linked above is our own.</footer>
+</div></div>
