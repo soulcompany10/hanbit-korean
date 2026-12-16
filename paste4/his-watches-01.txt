@@ -1,0 +1,240 @@
+<style>
+.hie.hie{
+  --ink:#16181c; --muted:#5f6670; --line:#e3e6ea; --bg:#ffffff;
+  --accent:#22303f; --accent-soft:#eef1f4; --khaki:#5c5b46; --sand:#f4f4f1;
+}
+.hie.hie *{box-sizing:border-box}
+.hie.hie{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.8;
+  letter-spacing:.004em;overflow-wrap:break-word;padding:0 4px}
+.hie.hie h1{font-size:2.05em;line-height:1.24;letter-spacing:-.018em;margin:.1em 0 .45em;font-weight:800}
+.hie.hie h2{font-size:1.42em;line-height:1.32;margin:2.3em 0 .6em;padding-top:.4em;border-top:2px solid var(--ink);font-weight:800;letter-spacing:-.01em}
+.hie.hie h3{font-size:1.04em;letter-spacing:.04em;margin:1.9em 0 .45em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.hie.hie p{margin:1.02em 0}
+.hie.hie ul,.hie.hie ol{padding-left:1.3em;margin:1em 0}
+.hie.hie li{margin:.4em 0}
+.hie.hie a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hie.hie strong{font-weight:700;color:#1a56db}
+.hie.hie .meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.hie.hie .lede{font-size:1.1em;line-height:1.72;color:#2a2f36}
+.hie.hie .quick{background:var(--accent-soft);border-radius:12px;padding:20px 24px;margin:26px 0 30px}
+.hie.hie .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:.95em;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .quick ul{margin:.2em 0 0}
+.hie.hie .quick li{font-size:.96em}
+.hie.hie figure{margin:28px 0 30px}
+.hie.hie figure img{width:100%;height:auto;border-radius:10px;display:block}
+.hie.hie figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin-top:8px}
+.hie.hie .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:10px}
+.hie.hie table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.hie.hie th{background:var(--sand);text-align:left;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hie.hie td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hie.hie tr:last-child td{border-bottom:0}
+.hie.hie .tnote{font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hie.hie .item{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0;background:#fcfcfb}
+.hie.hie .item h3{margin:.05em 0 .35em}
+.hie.hie .item p{margin:.35em 0}
+.hie.hie .price{font-size:14.5px;color:var(--muted)}
+.hie.hie .callout{border-left:4px solid var(--khaki);background:#f6f6f2;border-radius:0 10px 10px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hie.hie .faq dt{font-weight:800;margin-top:1.3em;font-size:16.5px}
+.hie.hie .faq dd{margin:.35em 0 0;color:#2b3138}
+.hie.hie footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:640px){
+  .hie.hie{font-size:16.5px}
+  .hie.hie h1{font-size:1.66em}
+  .hie.hie h2{font-size:1.26em}
+}
+
+.hie.hie .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:14px;background:#f7f8fa;text-align:center}
+.hie.hie .promo a.pimg{display:block}
+.hie.hie .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.hie.hie .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#1a2230}
+.hie.hie .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hie.hie .promo .btn{display:inline-block;background:#1a56db;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hie.hie .summary{background:var(--accent-soft);border-radius:12px;padding:20px 24px 22px;margin:42px 0 8px}
+.hie.hie .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:.95em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hie.hie .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hie"><div class="wrap">
+<header class="site"><div class="brand">His Style Edit <span>Four watches under $300 for 2027: field, diver, dress and a daily automatic, with the measurements that decide the fit</span></div></header>
+
+<p class="meta">Updated 16 December 2026 &middot; 11 min read &middot; January to March 2027 &middot; men's watches under $300 &middot; US prices checked December 2026 &middot; case size, movement, water resistance, cost per wear</p>
+<p class="disclaimer">This is general style and shopping guidance, not a paid promotion and not investment advice. No brand named here has paid us or supplied a product. Prices are ordinary US retail and sale figures checked in December 2026 and they move, as do stock and reference numbers; read the retailer's own page and warranty terms before you buy. Where we quote a secondhand market price it is an estimate of private-sale value, not an offer. A watch is a tool and an accessory, not a store of value.</p>
+
+<p class="lede">A watch is the one piece of a man's outfit that is allowed to be looked at closely, and the one most men buy badly: too big, too shiny, or from a fashion brand whose name is worth more than its movement. The good news is that the best value in watches sits exactly where the January sales are &mdash; <strong>$200 to $300</strong> &mdash; and inside that band you can have a real automatic movement, a solar quartz that never needs a battery, 100-metre water resistance and a case that will still look right in five years.</p>
+
+<p class="lede">Below are four watches, one in each of the jobs a watch does: a <strong>field watch</strong> for a T-shirt and a jacket, a <strong>diver</strong> for a weekend and a swim, a <strong>dress watch</strong> for a shirt, and a <strong>daily automatic</strong> for everything. Each comes with the numbers that actually decide whether it fits your wrist and your life &mdash; diameter, lug-to-lug, thickness, lug width, movement, power reserve, water resistance, crystal &mdash; and a cost per wear over five years so the price stops being the whole conversation.</p>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/01.jpg" alt="Seiko 5 Sports diver watch, men's dive watch, black dial watch, Seiko 5">
+<figcaption>A dive-style watch is the default weekend watch: rotating bezel, luminous markers, a dial you can read in the dark. The trade is size &mdash; the case below is 42.5 mm wide. <small>(Photo: Daniel Zimmermann, CC BY 2.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The watch edit in one page</h2>
+<ul>
+<li><strong>Best one-watch buy: Citizen Garrison BM8180-03E</strong> &mdash; 37 mm, solar Eco-Drive, 100 m, mineral crystal, day-date; <strong>$295 list, $236 on Citizen's own sale page</strong> (September 2026) and a 5-year US warranty.</li>
+<li><strong>Best diver: Seiko 5 Sports SRPD55</strong> &mdash; 42.5 mm, 13.4 mm thick, 46 mm lug-to-lug, automatic 4R36 with 41-hour reserve, 100 m, Hardlex; <strong>$350 retail</strong>, secondhand market around <strong>$207</strong> on 15 December 2026.</li>
+<li><strong>Best dress watch: Orient Bambino Version 7</strong> (38.4 mm) &mdash; in-house automatic, 30 m, domed mineral; <strong>$295</strong>; the 40.5 mm Version 2 is <strong>$255</strong>.</li>
+<li><strong>Best hand-wound: Timex Marlin 1965 Reissue</strong> &mdash; 34 mm, 10 mm thick, acrylic crystal, <strong>$259</strong>; the <strong>Timex Expedition Field Post Solar</strong> at <strong>$209</strong> is the sapphire-crystal bargain.</li>
+<li><strong>Cost per wear over five years</strong> lands at <strong>16&ndash;50 cents a wear</strong> for every watch here &mdash; the strap or bracelet you change is the real expense.</li>
+</ul>
+</div>
+
+<h2>What $200&ndash;$300 buys in 2027</h2>
+
+<p>Three things separate a real watch from a fashion watch at this price. The first is the <strong>movement</strong>: a Japanese automatic from Seiko, Orient or Citizen's mechanical line, or a solar quartz (Citizen Eco-Drive, Timex's solar field watches) that charges from any light and needs no battery. A fashion brand's $250 watch almost always hides a $5 quartz movement under a logo. The second is <strong>water resistance</strong>: 30 m is splash-proof only &mdash; handwashing, rain, nothing more; 100 m is swim-safe; 200 m is a dive rating. The third is the <strong>crystal</strong>: mineral glass scratches, sapphire does not. Sapphire under $250 is rare, and the watches that have it (Timex's Expedition Field Post Solar, Orient's Kamasu) are the exceptions that prove the rule.</p>
+
+<p>The brands worth your money in this band are unexciting on purpose: Seiko, Orient, Citizen, Timex. What you give up is brand recognition across a dinner table, and what you get is a watch that can be serviced, re-strapped and worn for a decade. If a store has a wall of "automatic" watches at $49 with unpronounceable brand names, those are not bargains; they are the same movement with a worse case.</p>
+
+<h2>The four watches, one by one</h2>
+
+<p><strong>1. The one-watch buy: Citizen Garrison BM8180-03E.</strong> A 37 mm steel field watch, 9.5 mm thick, on an 18 mm nylon strap, with a black dial, luminous hands and markers, a day-date window, 100 m water resistance and a mineral crystal. The movement is Citizen's <strong>Eco-Drive E101</strong>: any light recharges it, so there is no battery to change. Citizen lists it at <strong>$295</strong> and its own US site showed <strong>$236</strong> on sale in September 2026; the US model carries a five-year limited warranty. Two caveats. At 37 mm it looks compact on a large wrist &mdash; try it against a watch you already own. And it needs light: leave it in a drawer for months and it will stop until it sees the sun again.</p>
+
+<p><strong>2. The diver: Seiko 5 Sports SRPD55.</strong> The default first automatic for a reason. Seiko lists a <strong>42.5 mm</strong> case, <strong>13.4 mm</strong> thickness, <strong>46 mm</strong> lug-to-lug and 22 mm lugs; inside is the in-house <strong>4R36</strong> automatic with hand-winding, hacking, a day-date and about <strong>41 hours</strong> of power reserve, behind a display caseback. Water resistance is 100 m, the crystal is Seiko's Hardlex (hardened mineral, not sapphire), and the bezel is a unidirectional dive bezel. The list price is <strong>$350</strong> on Seiko's US site; WatchCharts put the private-sale market at about <strong>$207</strong> on 15 December 2026, with dealers asking around $257. The catch is the size: 42.5 mm across and 13.4 mm thick wears large on a wrist under about 6.5 inches. Seiko's own <strong>SRPK29</strong> is the same family at 38 mm if you want the look in a smaller case, and Orient's Kamasu ($350&ndash;$375, 41.8 mm) is the alternative with sapphire and 200 m.</p>
+
+<p><strong>3. The dress watch: Orient Bambino Version 7.</strong> A 38.4 mm steel case, 12.5 mm thick, 44 mm lug-to-lug, 20 mm lugs, a domed mineral crystal, a champagne or white dial and a brown leather strap. Inside is Orient's in-house <strong>F6724</strong> automatic with hand-winding and hacking, about 40 hours of reserve, and an exhibition caseback. It is <strong>$295</strong> on leather. The older 40.5 mm <strong>Version 2</strong> is <strong>$255</strong> (46.8 mm lug-to-lug, 11.8 mm thick, 21 mm lugs, the same movement). The limits are honest: <strong>30 m</strong> water resistance and a domed mineral crystal mean rain and handwashing, not a pool, and the leather strap will wear out before the watch does. If you want a hand-wound alternative, the <strong>Timex Marlin 1965 Reissue</strong> is a 34 mm, 10 mm thick, 18 mm-lug hand-wound watch with an acrylic crystal and about 40 hours of reserve at <strong>$259</strong>.</p>
+
+<p><strong>4. The daily automatic alternative: Seiko 5 Sports in steel, or the dark horse.</strong> If the diver's bezel is too sporty, a Seiko 5 in a plain steel case is the same movement without the rotating bezel; the trade is the same 42.5 mm case and the same Hardlex crystal. If you want sapphire and 100 m from a brand that lives outdoors, the <strong>Timex Expedition Field Post Solar</strong> is <strong>$209</strong>: a 41 mm steel field watch with solar charging, a screw-down crown and caseback, and a sapphire crystal &mdash; a specification list that is unusual at the price. And at the very bottom, the <strong>Timex Weekender</strong> (40 mm, 30 m, Indiglo backlight) sells for <strong>$35&ndash;$60</strong>; it is the watch to own if you lose watches.</p>
+
+<figure>
+<img width="1400" height="936" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/02.jpg" alt="Seiko 5 automatic watch, steel bracelet watch, men's automatic watch, Seiko 5">
+<figcaption>A steel-bracelet automatic is the everyday answer: it takes a scratch, you can size the bracelet at home, and it looks right with a jacket or a T-shirt. <small>(Photo: Ash Crow, CC BY-SA 3.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="1100" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/03.jpg" alt="watch exhibition case back, automatic movement, mechanical watch, watch caseback">
+<figcaption>An exhibition caseback is not a gimmick at this price: it is the cheapest way to see that you paid for a mechanical movement and not a battery under a glass. <small>(Photo: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1072" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/06.jpg" alt="watch dial close-up, chronograph dial, watch macro, date window watch">
+<figcaption>A macro view of a dial. At $300 you should be able to read every marker, and the date window should be big enough to use without glasses. <small>(Photo: Pittigrilli, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>The measurements that matter</h2>
+
+<p>Ignore the diameter for a minute; it is the least useful number on the page. What decides whether a watch sits properly on your wrist is the combination of four measurements:</p>
+
+<ul>
+<li><strong>Lug-to-lug (the distance between the ends of the lugs).</strong> This is the length of the watch across your wrist. A 42.5 mm Seiko 5 has a 46 mm lug-to-lug &mdash; a lot of watch, and it overhangs a wrist under about 6.5 inches. A 38.4 mm Bambino is 44 mm; the 37 mm Citizen is shorter still. Measure the flat width of the top of your wrist with a ruler: the lug-to-lug should be roughly that number, or up to 2&ndash;3 mm more, never much less.</li>
+<li><strong>Case diameter.</strong> 37&ndash;39 mm reads classic and fits most wrists; 40&ndash;42 mm is the modern default; 42.5 mm and above is a statement. There is no rule that a bigger wrist needs a bigger watch, but a 37 mm case on a 7.5-inch wrist looks deliberately small, which is a style choice, not an accident.</li>
+<li><strong>Thickness.</strong> 9.5 mm (the Citizen) and 10 mm (the Marlin) slide under a shirt cuff; 12.5 mm (the Bambino) is a dress-shoe thickness; 13.4 mm (the Seiko diver) catches a tight cuff and suits a knit or a jacket.</li>
+<li><strong>Lug width.</strong> 18 mm (Citizen), 20 mm (Bambino V7), 21 mm (Bambino V2), 22 mm (Seiko 5). A 20 or 22 mm lug is easy to re-strap; 18 mm is easiest of all. This matters more than you think: a $30 leather strap turns a steel field watch into a dress watch for the price of a takeaway.</li>
+<li><strong>Water resistance.</strong> 30 m is splashes and handwashing; 100 m is swimming; 200 m is diving. No watch here is a dive computer, and none of the leather-strapped ones should go in the sea.</li>
+<li><strong>Power reserve and accuracy.</strong> Solar quartz (Citizen, Timex solar) is accurate to seconds a month and stops only if left in the dark. An automatic at this price (Seiko 4R36, Orient F6724) keeps about 40 hours when off the wrist, runs a few seconds a day fast or slow, and has to be worn or wound. If you take a watch off on Friday and put it on on Monday, an automatic will need winding; a solar quartz will not.</li>
+</ul>
+
+<figure>
+<img width="884" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/07.jpg" alt="Citizen Eco-Drive diver, solar dive watch, Citizen Promaster, men's diver">
+<figcaption>A solar-diver look with an Eco-Drive movement: any light charges it, and there is no battery to replace. This one is a 200 m diver at a higher price; the Garrison field watch at $236 uses the same idea at 37 mm. <small>(Photo: Pittigrilli, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="933" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/05.jpg" alt="men's wristwatch, steel bracelet watch, gold tone watch, watch on glass">
+<figcaption>A two-tone bracelet with a gold-tone bezel is the one finish that dates fastest. If you want one watch for ten years, buy steel or black. <small>(Photo: Alexxx1979, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1222" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/04.jpg" alt="men's chronograph watch, steel watch, wristwatch on white, men's watch">
+<figcaption>A chronograph looks busy on a small wrist and adds pushers that most owners never press. A three-hand watch with a date is the simpler buy. <small>(Photo: Cvmontuy, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>Cost per wear over five years</h2>
+
+<p>A watch is worn more than any other item you own, which makes the arithmetic brutal in the buyer's favour. Assume five years and the wear a sensible owner gives each watch:</p>
+
+<ul>
+<li><strong>Citizen Garrison at $236</strong>, worn every day (about 1,300 wears in five years): <strong>18 cents a wear</strong>. At the $295 list price: 23 cents.</li>
+<li><strong>Seiko 5 SRPD55 at $350</strong>, every day (1,300 wears): <strong>27 cents</strong>; at the $207 secondhand market price, 16 cents.</li>
+<li><strong>Orient Bambino V7 at $295</strong>, three days a week (780 wears): <strong>38 cents</strong>; the $255 Version 2: 33 cents.</li>
+<li><strong>Timex Marlin 1965 at $259</strong>, two days a week (520 wears): <strong>50 cents</strong>.</li>
+<li><strong>Timex Expedition Field Post Solar at $209</strong>, every day (1,300 wears): <strong>16 cents</strong> &mdash; the lowest of the lot.</li>
+<li><strong>Timex Weekender at $45</strong>, every day for three years (780 wears): <strong>6 cents</strong>.</li>
+<li><strong>Orient Kamasu at $350</strong>, three days a week (780 wears): <strong>45 cents</strong>.</li>
+</ul>
+
+<p>The conclusion is not "buy the cheapest". It is that at this price level the cost per wear is negligible either way, so the decision should be made on fit, crystal and whether you will actually wear it. The thing that will cost you money is buying a second watch that duplicates the first because the first one was 2 mm too big. Buy one, wear it for a year, and only then buy the second.</p>
+
+<h2>Five buying rules</h2>
+
+<ul>
+<li><strong>Try the lug-to-lug, not the diameter.</strong> Measure the flat top of your wrist; sure, within 2 mm of the lug-to-lug is the comfy range. If you cannot try it on, compare the lug-to-lug with a watch you already wear.</li>
+<li><strong>Buy the bracelet, if there is one.</strong> A steel bracelet is almost always cheaper in the box than bought later, and it is the only strap that suits a swim. Leather straps are the cheapest way to change the look afterwards &mdash; 20 or 22 mm lugs make that easy.</li>
+<li><strong>Check the crystal and the water resistance before the dial.</strong> Sapphire and 100 m (Timex Field Post Solar, $209) beat mineral and 30 m at a higher price. If a watch is 30 m, treat it as a desk watch.</li>
+<li><strong>Prefer a brand that services what it sells.</strong> Seiko, Orient, Citizen and Timex all have service networks in the US; an unpronounceable fashion brand does not. An automatic should be serviced every five to ten years, which costs money and is worth knowing before you buy.</li>
+<li><strong>At $300, buy new or buy from a dealer with a warranty &mdash; not a "replica".</strong> Counterfeits are common on marketplace sites, and a fake is not a bargain at any price; buy from the brand, an authorised dealer, or a reputable grey-market seller with a return window.</li>
+</ul>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/08.jpg" alt="Timex wristwatch, field watch, casual watch, men's watch on desk">
+<figcaption>Timex is not a joke brand at this price: the Weekender is a $35&ndash;$60 watch, and the Expedition Field Post Solar pairs sapphire and 100 m with solar charging at $209. <small>(Photo: Aditya Oberai, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<figure>
+<img width="1397" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-watches/09.jpg" alt="Mondaine wristwatch, white dial watch, Swiss railway watch, men's dress watch">
+<figcaption>A clean white dial with a black strap is the dress-watch shortcut: it reads sharp with a navy suit and still works with a white T-shirt. <small>(Photo: DimiTalen, CC0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<aside class="promo">
+<p class="copy">⌚ A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a wardrobe cost-per-wear sheet with a column for the price, a column for the wears and a box for what you would replace it with, on A4 at home. Fill it in for one watch, one jacket, one pair of shoes and one bag, and the January sale becomes a calculation rather than an impulse.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<h2>Questions readers send before they buy</h2>
+<dl class="faq">
+<dt>What is the best watch under $300 for a first real watch?</dt>
+<dd>The Citizen Garrison BM8180-03E at $236 on Citizen's sale page: 37 mm, solar, 100 m, day-date, five-year warranty. If you want a mechanical movement, the Seiko 5 Sports SRPD55 at $350 list (about $207 secondhand) or the Orient Bambino V7 at $295.</dd>
+<dt>Is 42.5 mm too big?</dt>
+<dd>It depends on the lug-to-lug, not the diameter. The SRPD55 is 46 mm lug-to-lug; that overhangs a wrist under about 6.5 inches. The SRPK29 (38 mm) is the smaller version, and the 37 mm Citizen fits almost anyone.</dd>
+<dt>Automatic or solar quartz?</dt>
+<dd>Solar quartz (Citizen, Timex solar) is more accurate, needs no battery and runs as long as it sees light. An automatic (Seiko 4R36, Orient F6724) has a mechanical movement and about 40 hours of reserve; it stops if you leave it off for a weekend and gains or loses a few seconds a day. Pick the automatic for the feel, the solar for the hassle-free.</dd>
+<dt>Can I swim with a 30 m watch?</dt>
+<dd>No. 30 m is splash-proof: rain and handwashing. 100 m is swim-safe, 200 m is a dive rating. Leather straps should come off before any water.</dd>
+<dt>Is a chronograph a good choice?</dt>
+<dd>Only if you use it. A chronograph adds pushers, cost and visual busyness to a small wrist; a three-hand watch with a date is the cleaner first buy at this price.</dd>
+<dt>Where should I buy to avoid a fake?</dt>
+<dd>From the brand's own site, an authorised dealer, or a seller with a clear return window and warranty. Avoid marketplace "replicas" and prices far below the market; a counterfeit is not a bargain at any price.</dd>
+</dl>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Best one-watch buy: Citizen Garrison BM8180-03E</strong> &mdash; 37 mm, Eco-Drive solar, 100 m, mineral crystal, day-date; <strong>$236</strong> on Citizen's sale page ($295 list), five-year US warranty.</li>
+<li><strong>Best diver: Seiko 5 Sports SRPD55</strong> &mdash; 42.5 mm, 13.4 mm thick, 46 mm lug-to-lug, 4R36 automatic with 41-hour reserve, 100 m; <strong>$350 list</strong>, around <strong>$207</strong> secondhand in December 2026.</li>
+<li><strong>Best dress watch: Orient Bambino Version 7</strong> &mdash; 38.4 mm, in-house automatic, 30 m; <strong>$295</strong> (the 40.5 mm Version 2 is $255). <strong>Timex Marlin 1965</strong> hand-wound is $259; <strong>Timex Field Post Solar</strong> gives sapphire and 100 m for $209.</li>
+<li>Read <strong>lug-to-lug, thickness and lug width</strong> before diameter: 46 mm lug-to-lug, 13.4 mm thick and 22 mm lugs on the Seiko; 44 mm, 12.5 mm and 20 mm on the Bambino; 18 mm lugs on the Citizen.</li>
+<li>Cost per wear over five years is <strong>16&ndash;50 cents</strong> for every watch here &mdash; so buy the one that fits your wrist and change the strap, not the watch.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 16 December 2026. Specifications and prices: Citizen's BM8180-03E product page ($295 list, $236 sale in September 2026, 37 mm, 9.5 mm, 18 mm lugs, 100 m, Eco-Drive E101, five-year limited warranty); Seiko USA's Seiko 5 Sports SRPD55 page ($350, 42.5 mm, 13.4 mm, 46 mm lug-to-lug, 22 mm lugs, 4R36, 41-hour reserve, 100 m, Hardlex) and WatchCharts' SRPD55 model page (market price $207, 15 December 2026); Orient Watch USA and dealer price checks for the Bambino Version 7 (38.4 mm, $295) and Version 2 (40.5 mm, $255); Timex's Marlin 1965 Reissue ($259, 34 mm, 10 mm, 18 mm lugs) and Expedition Field Post Solar ($209, 41 mm, sapphire, 100 m); the $35&ndash;$60 Timex Weekender range from retailer listings; and Orient Kamasu ($350&ndash;$375, 41.8 mm, sapphire, 200 m). No brand named here paid for placement and no product was supplied to us. This is not investment advice. Photographs are from Wikimedia Commons under the licences credited in each caption. The printable shop linked above is our own.</footer>
+</div></div>
