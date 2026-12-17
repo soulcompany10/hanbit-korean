@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>copy</title>
+<style>html,body{margin:0;padding:0;height:100%;background:#ffffff}
+#b{position:fixed;inset:0;width:100vw;height:100vh;border:0;font:600 42px Arial;background:#e8f3ec;color:#123}
+#s{position:fixed;left:8px;bottom:8px;font:16px monospace;color:#000;background:#fff}</style></head>
+<body><button id="b">COPY</button><div id="s">loading</div>
+<script>
+var txt='';
+fetch('./her-quilted-01.txt').then(function(r){return r.text();}).then(function(t){txt=t;document.getElementById('s').textContent='ready '+t.length;}).catch(function(e){document.getElementById('s').textContent='FETCHERR '+e;});
+document.getElementById('b').addEventListener('click',function(){
+  if(navigator.clipboard && navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){document.getElementById('s').textContent='copied '+txt.length;}).catch(function(e){document.getElementById('s').textContent='ERR '+e;});}
+  else{document.getElementById('s').textContent='NO CLIPBOARD API';}
+});
+document.addEventListener('pointerdown',function(){});
+</script></body></html>
