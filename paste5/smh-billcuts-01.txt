@@ -1,0 +1,220 @@
+<style>
+.smh{--ink:#1e2624;--muted:#5f6b68;--line:#dde5e2;--accent:#0f6b5c;--accent2:#0b4f45;--soft:#eef5f2;
+ background:#fbfcfb;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ line-height:1.72;font-size:17.5px}
+.smh .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.smh header.site{border-bottom:3px solid var(--accent);padding:14px 0 12px;margin-bottom:22px}
+.smh .brand{font-weight:800;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.smh .brand span{display:block;font-weight:500;font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:6px;text-transform:none}
+.smh p{margin:0 0 1.05em}
+.smh .meta{font-size:13px;letter-spacing:.03em;color:var(--muted);margin-bottom:16px}
+.smh .disclaimer{font-size:14px;line-height:1.65;color:#566360;background:#f1f6f4;border-left:3px solid var(--line);padding:13px 16px;margin:0 0 30px}
+.smh h2{font-size:25px;line-height:1.3;margin:44px 0 14px;font-weight:800;color:#141d1b;letter-spacing:-.005em}
+.smh h3{font-size:19px;margin:30px 0 10px;font-weight:700;color:var(--accent2)}
+.smh a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.smh strong{font-weight:700;color:#101917}
+.smh .quick{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:0 0 34px;border:1px solid #d8e6e0}
+.smh .quick h2{margin:0 0 .5em;font-size:21px;color:var(--accent)}
+.smh .quick ol{margin:0;padding-left:1.25em}
+.smh .quick li{margin:.5em 0;font-size:16.5px}
+.smh figure{margin:28px 0 34px}
+.smh figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,28,.10)}
+.smh figcaption{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px}
+.smh ul{padding-left:1.2em}
+.smh li{margin:.45em 0}
+.smh .tw{overflow-x:auto;margin:24px 0 26px}
+.smh table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.smh th{background:var(--accent);color:#fff;text-align:left;padding:10px 12px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.smh td{border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top}
+.smh tr:nth-child(even) td{background:#f5f9f7}
+.smh .promo{margin:30px 0 28px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#f4f9f7;text-align:center}
+.smh .promo a.pimg{display:block}
+.smh .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.smh .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:700;color:#14332d}
+.smh .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.smh .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;font-family:'Helvetica Neue',Arial,sans-serif}
+.smh .promo .links a{color:var(--accent2);text-decoration:underline}
+.smh .promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;font-size:15px}
+.smh .faq p{border-top:1px solid var(--line);padding-top:14px}
+.smh .summary{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px;border:1px solid #d8e6e0}
+.smh .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:20px;color:var(--accent)}
+.smh .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.smh .summary li{margin:.4em 0}
+.smh .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.smh{font-size:16.5px}.smh h2{font-size:22px}.smh table{font-size:13.5px}}
+
+.smh figure figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.smh .summary ul{padding-left:1.2em}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="smh"><div class="wrap">
+<header class="site"><div class="brand">Smart Money Habits <span>Three bills, three calls: the January script for internet, mobile and car insurance</span></div></header>
+
+<p class="meta">Updated 17 December 2026 &middot; 12 min read &middot; January 2027 bills &middot; Home internet, mobile and car insurance (plus renters) &middot; US prices checked December 2026 &middot; three call scripts and the downgrade arithmetic</p>
+<p class="disclaimer">This is general budgeting guidance, not investment, tax or legal advice, and it does not recommend any provider. Every price below is a published US list, sale or standard rate read in December 2026 and can change without notice, so check the provider's own page and your own bill before you act. Where we use a worked example, the premium or plan price is labelled as an example and the arithmetic is shown so you can redo it with your numbers. Insurance rules differ by state; nothing here is a quote, and a deductible you cannot pay tomorrow is not a saving.</p>
+
+<p class="lede">Three bills go up in the same quiet way. The internet promotion ends after twelve months and the price steps to the standard rate without a letter that says so. The phone line is on a plan you chose two years ago and have never re-priced. The car insurance renews on a date you did not choose, at a premium that went up because the whole state went up. None of the three is large enough to cancel; all three are large enough to call about.</p>
+
+<p class="lede">This is the January 2027 version: the real price cliffs published in December 2026, the deductible and coverage arithmetic, and <strong>three call scripts</strong> you can read off a screen. It is not about switching for the sake of switching. It is about knowing what the price after the promotion is, what the same service costs a new customer on the same street, and the one number you will accept before you hang up.</p>
+
+<figure>
+<img width="1054" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/01.jpg" alt="electricity bill, household bill statement, fixed costs, monthly bill, printed bill">
+<figcaption>Start with the paper, not the phone: the bill shows the promotion, the equipment line and the date the discount ends, and those three lines decide the call. <small>(Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>Three bills, three calls, in one page</h2>
+<ul>
+<li><strong>The internet cliff is the biggest.</strong> Spectrum's published 2026 new-customer prices step from $30 to $50 (Internet 100), $40 to $85 (500 Mbps) and $60 to $105 (1 Gig) after twelve months &mdash; a $240 to $540 a year jump for the same line.</li>
+<li><strong>Check the AutoPay discount and the equipment line first.</strong> AT&amp;T, Xfinity, Verizon, Optimum and Frontier all price the headline offer with AutoPay from a bank account; AT&amp;T charges $10 more without it, and a Verizon Fios router rental is $18 a month.</li>
+<li><strong>The mobile line is where the gap is widest.</strong> One line on a national carrier starts at $50 (T-Mobile Essentials Saver, AT&amp;T Value) and $65 (Verizon Unlimited Welcome); prepaid unlimited was $25 at Visible and US Mobile in October&ndash;November 2026, and Mint's 12-month 6 GB plan was $15 a month.</li>
+<li><strong>Car insurance: raise the deductible only if you can pay it tomorrow.</strong> Moving from a $500 to a $1,000 deductible cut premiums by 12.8% on average (NerdWallet, July 2026); on a $2,466 average policy that is about $316 a year against $500 more at claim time &mdash; break-even is about 19 months without a claim.</li>
+<li><strong>Renters insurance is the cheap add-on.</strong> The US average was $165&ndash;$171 a year ($14 a month) in 2026; asking for a multi-policy quote with the car is one extra question on the same call.</li>
+</ul>
+</div>
+
+<h2>Why January is when the bills move</h2>
+
+<p>A bill rises for one of four reasons, and each has a different cure. <strong>The promotion ended.</strong> The advertised price was for twelve months, or a price guarantee covered only the base rate and not the discount sitting on top of it. <strong>A discount fell off.</strong> AutoPay moved to a credit card that no longer qualifies, or paperless billing was turned off. <strong>Equipment left its free period.</strong> Optimum's gateway, for example, was $0 for new customers for twelve months and can then rise by up to $5 a month each year. <strong>The insurer re-priced the risk.</strong> Car insurance averages rose in 27 states in the first half of 2026, and Insurify projects 32 states to finish the year higher.</p>
+
+<p>Before calling anyone, open the last two bills and copy three figures: <strong>what you paid last month</strong>, <strong>what the bill says you will pay after the promotion</strong>, and <strong>the date the promotion ends</strong>. Providers publish the after-promotion price on the plan page and in the FCC-style broadband label; if it is not on your bill, it is on the website. Write the date in a calendar for the month before it ends. The call is easier when you can say &ldquo;my bill goes from $40 to $85 on 14 March&rdquo; instead of &ldquo;my bill feels high.&rdquo;</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/02.jpg" alt="car repair invoice, auto invoice, paperwork, bill comparison, fixed cost document">
+<figcaption>An invoice is a list of decisions somebody already made for you. The bill review is the ten minutes in which you decide which ones to keep. <small>(Photo: Casey Serin, CC BY 2.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>1. Home internet: the price cliff, and the three levers</h2>
+
+<p>The published December 2026 prices show how steep the step is. Spectrum's own broadband disclosure (revision 22 October 2026) lists Internet 100 at $30 a month for the first year with AutoPay, then $50 standard; Internet 500 at $40 then $85 (with Advanced WiFi included at standard); Internet 1 Gig at $60 then $105. The yearly jump is $240 on the slow plan and $540 on the other two. AT&amp;T Fiber 300 is $35 a month with AutoPay for twelve months ($60 list) and moves to $50 with AutoPay after that; AT&amp;T Fiber 1 Gig goes from $60 to $80 ($90 list). Optimum's 500 Mbps offer is $25, then rises by no more than $15 a month per year until standard rates. Frontier Fiber 1 Gig is free for two months and $64.99 from month three with AutoPay. Price guarantees do exist: Xfinity's 300 Mbps is $45 with bank AutoPay for five years, Verizon Fios 300 is $30 with a three- or five-year guarantee, and T-Mobile 5G Home Internet Rely is $50 with AutoPay on a five-year guarantee.</p>
+
+<p>Three levers move the bill, in this order. <strong>First, the AutoPay discount:</strong> AT&amp;T gives $10 for a bank account, $5 for a debit card and nothing for a credit card; Xfinity's $10 needs a stored bank account; Optimum gives nothing with credit cards; Frontier gives $5 by card and $10 with no AutoPay; T-Mobile charges $10 more without it ($60 versus $50 on Rely). <strong>Second, the equipment line:</strong> a Verizon Fios router rental is $18 a month, Spectrum's Advanced WiFi is $10 (included on 1 Gig), AT&amp;T's current plans include the gateway though older plans show $2&ndash;$10, and returning gear matters &mdash; AT&amp;T quotes a $150 charge for an unreturned gateway. If there is no rental line on your bill, buying a router saves nothing. <strong>Third, the plan itself:</strong> a 500 Mbps line is more than most households use, and the $45 jump from a $40 promo to an $85 standard rate buys the same 500 Mbps you already had.</p>
+
+<figure>
+<img width="789" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/03.jpg" alt="home internet router, wi-fi router, broadband equipment, home gateway">
+<figcaption>If the bill has an equipment or Wi-Fi line, ask whether the provider allows your own compatible router; if there is no such line, buying one saves nothing. <small>(Photo: GMK55-6I-990, CC0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<p><strong>Script 1 &mdash; the internet retention call.</strong> Ask for the retention or customer loyalty team, not sales. &ldquo;My promotion ends on [date] and my bill goes from $[X] to $[Y]. Before I look at other providers, what is the best price you can put on this account this month, including the AutoPay discount?&rdquo; Then wait. If the offer is small, add: &ldquo;I have been a customer for [n] years and I would prefer to stay; the standard rate is more than a new customer pays for the same speed on the same street.&rdquo; Ask what the price becomes after any new promotion ends, and ask for the confirmation in writing or by email. Your floor is the price a new customer pays for the same speed <em>plus</em> the cost of a new modem if you would have to buy one. If the best offer is above that floor, schedule the disconnect for the end of the billing cycle and let the line take a refusal only if you have a second provider's quote ready.</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/04.jpg" alt="wifi router, home gateway, internet equipment, network device">
+<figcaption>The same 500 Mbps costs the same to deliver whichever plan name it carries; the promotion is the only difference between the two prices. <small>(Photo: Syced, CC0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>2. Mobile: the gap between the card price and the prepaid price</h2>
+
+<p>Prices for one line, read from the carriers' pages in October and November 2026: the national carriers start at <strong>$50</strong> for T-Mobile Essentials Saver and AT&amp;T Value, and <strong>$65</strong> for Verizon Unlimited Welcome, each after its AutoPay discount and before taxes and fees. Prepaid runs on the same three networks: <strong>Visible</strong> was $25 a month with taxes and fees included (a November code cut it to $19 for a year), <strong>US Mobile</strong> Unlimited Starter was $25 a month ($22.50 on the yearly plan) with taxes included and no AutoPay needed, <strong>Mint Mobile</strong>'s 12-month plan was 6 GB for $15, 17 GB for $20, 23 GB for $25 and unlimited for $30, with taxes and fees extra and the full year paid up front ($180&ndash;$360). US Mobile's Light plan was $10 for 2 GB, and Tello listed 2 GB plus 300 minutes at $8.</p>
+
+<p>So the first move is not switching. <strong>Look at what you actually use.</strong> On a phone that is not worth a story, only two screens matter: Settings &rarr; Cellular (or Mobile network) &rarr; data used this period, for the last three months; and the bill's line breakdown, which shows how many of the lines on the account are used every month. <strong>Then do the subtraction.</strong> One line at $65 a month is $780 a year; the same single line at $25 with taxes included is $300, a difference of $480 a year before fees. Two lines moved from $50 each to $25 each is $600 a year. If a line is on a plan with a hot-spot allowance or an upgrade credit it does not use, ask for the lower tier first.</p>
+
+<figure>
+<img width="1400" height="1050" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/05.jpg" alt="SIM card sizes, nano SIM, mobile plan, phone subscription">
+<figcaption>Every prepaid line still ships a SIM, and moving one is usually a ten-minute port; the savings come from the plan you pick, not the card. <small>(Photo: Bidouille82, CC BY-SA 3.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<p><strong>Script 2 &mdash; the mobile retention call.</strong> &ldquo;I have [n] lines and I have been with you for [n] years. I have been offered unlimited at $25 a line from a prepaid carrier on the same network. Before I move, can you move my lines to a cheaper plan or apply a retention credit?&rdquo; Ask three specific questions before you accept anything: what is the price after any credit ends; does the discount depend on AutoPay from a bank account; and how much is the connection or activation charge. The big carriers' discounts are conditional &mdash; AT&amp;T's $10 needs paperless billing and bank AutoPay, T-Mobile's $5 disappears without AutoPay, and Verizon Simplicity's $30 needs AutoPay, a $15 switch discount and every line on the account to move. Compare the <em>first-year total</em>, not the monthly figure.</p>
+
+<figure>
+<img width="1280" height="853" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/06.jpg" alt="smartphone in hand, mobile phone, phone plan, data usage">
+<figcaption>Three months of data usage is the only fact you need before you decide whether &ldquo;unlimited&rdquo; is worth paying for. <small>(Photo: Oc&eacute;anos y dados, CC0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>3. Car insurance: the deductible, the limits and the 45-day re-shop</h2>
+
+<p>The benchmark in December 2026: Insurify put the national average for full-coverage car insurance at <strong>$2,237 a year</strong> at mid-2026, with a projected year-end figure of $2,242; the Insure.com analysis carried by RateZip, using 100/300/100 limits and a $500 deductible, put the average at <strong>$2,466 a year</strong> with liability-only at $787. State averages ranged from about $1,504 (Vermont) to $4,180 (Louisiana) for full coverage, and from $323 to $2,220 for liability only. Those are averages, not your quote &mdash; but they show the size of the prize: a 12.8% deductible move on the $2,466 policy is about $316 a year.</p>
+
+<p><strong>The deductible arithmetic.</strong> NerdWallet's July 2026 analysis of more than 400 million rates found average savings of 10.4% going from a $250 to a $500 deductible, <strong>12.8% from $500 to $1,000</strong>, 13.5% from $1,000 to $2,000, and 6.1% from $2,000 to $2,500. On the average policy, the $500 &rarr; $1,000 move saves about $316 a year and costs $500 more if you claim, so it breaks even after about 19 months without a claim. The Insurance Information Institute reported that about <strong>4.2%</strong> of drivers with collision coverage filed an auto claim in 2024, and about 4% of those with comprehensive. A claim inside the first 19 months loses you money on the move; several claim-free years win it back. The rule that matters more than the arithmetic: <strong>only raise the deductible to an amount you could pay tomorrow</strong> if the car is hit tonight.</p>
+
+<figure>
+<img width="1280" height="960" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/07.jpg" alt="car keys, key fob, car insurance, vehicle coverage">
+<figcaption>Four cents on the dollar of premium is the 4.2% claim frequency; the deductible is the part of the claim you agree to pay yourself. <small>(Photo: chen chin (ducktail964), CC BY 2.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<p><strong>The limits.</strong> 100/300/100 means $100,000 of bodily injury liability per person, $300,000 per accident and $100,000 of property damage. State minimums are much lower: California requires 30/60/15, Florida 10/20/10, Texas 30/60/25 and New York 25/50/10. Minimum limits are a legal floor, not a recommended level; if you have savings or a home, ask what raising liability costs before touching the deductible.</p>
+
+<p><strong>The 45-day re-shop.</strong> Insurance is priced for the day you buy it, so quotes in the last three weeks before renewal arrive with 10 days to decide. Start <strong>45 days</strong> before the renewal date: pull the declarations page (limits, deductibles, add-ons, mileage), then get three quotes with exactly the same numbers from three carriers. Never cancel the old policy before the new one starts &mdash; a lapse in coverage raises the next price everywhere. On the same call ask about multi-policy (renters or home on the same carrier), paid-in-full, paperless, telematics, low-mileage and defensive-driving discounts; whether each is worth taking depends on your state and your driving.</p>
+
+<figure>
+<img width="1400" height="999" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/08.jpg" alt="apartment building facade, renters insurance, apartment exterior, city housing">
+<figcaption>Renters insurance is usually the cheapest line on the desk; the apartment's own building policy does not cover your furniture or your liability. <small>(Photo: sagesolar, CC BY 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<p><strong>Script 3 &mdash; the insurance call.</strong> &ldquo;My renewal is [date] and the premium is $[X], up from $[Y] last year. Before I decide, please quote me the same limits with a $[higher] deductible, tell me what discounts I qualify for, and give me the price for paying the year in full.&rdquo; Then the comparison call: &ldquo;Here are my exact limits and deductible &mdash; what is your annual price for the same policy?&rdquo; Write down the premium, the deductible, the limits and the date for all three quotes; a lower premium with a $500 higher deductible is not the same product.</p>
+
+<figure>
+<img width="1400" height="986" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-billcuts/09.jpg" alt="auto insurance office, insurance company building, car insurance, insurance quote">
+<figcaption>Ask on the record and ask for the confirmation by email; a telephone promise about a discount is not a quote. <small>(Photo: &#x24EE;, CC BY-SA 4.0, via Wikimedia Commons)</small></figcaption>
+</figure>
+
+<h2>4. Renters: the one bill worth adding, not cutting</h2>
+
+<p>Renters insurance averaged <strong>$165 a year</strong> ($14 a month) in NerdWallet's 2026 analysis and <strong>$171</strong> according to NAIC data cited by the Insurance Information Institute; ValuePenguin's 2026 survey put it at about <strong>$23 a month</strong>, and Lemonade's own average was about $16. The standard sample policy is $30,000 of personal property, $100,000 of liability and a $500 deductible. Two questions change the price more than the carrier: <strong>replacement cost or actual cash value</strong> (the first pays enough to buy the item again; the second pays what a used sofa is worth), and whether you need a schedule for one expensive item. Then ask for the auto-and-renters quote together and apart; bundling is a discount, not always the lowest total.</p>
+
+<h2>The 90-minute afternoon, on one sheet</h2>
+
+<table class="tw">
+<tr><th>Bill</th><th>What the paper says</th><th>Call and ask</th><th>Your floor (walk away below)</th></tr>
+<tr><td>Home internet</td><td>Promo price $__ &middot; after-promo $__ &middot; ends __/__</td><td>Retention team: best price now; AutoPay discount; equipment line; price after the new offer</td><td>New-customer price for the same speed + any modem you would buy</td></tr>
+<tr><td>Mobile</td><td>$__ per line &middot; lines used __ of __ &middot; data used __ GB</td><td>Cheaper tier on the same lines; retention credit; price after the credit; activation fee</td><td>Same-network prepaid unlimited price, taxes included</td></tr>
+<tr><td>Car insurance</td><td>Premium $__ &middot; deductible $__ &middot; limits __/__/__ &middot; renews __/__</td><td>Same limits with a higher deductible; every discount; pay-in-full; three comparison quotes</td><td>Three quotes at the same limits, net of the deductible you can pay tomorrow</td></tr>
+<tr><td>Renters</td><td>$__ a year &middot; contents $__ &middot; liability $__ &middot; replacement cost?</td><td>Replacement cost vs cash value; auto + renters together and apart</td><td>About $14&ndash;$23 a month for a standard policy, or a cheaper bundle</td></tr>
+</table>
+
+<p>Two habits keep the afternoon from happening again: put the promotion-end dates in the calendar with a reminder 30 days before, and keep the written confirmation from each call in one folder. The internet bill is the only one that reliably climbs back; the insurance re-shop is the only one worth repeating every renewal.</p>
+
+<p class="tnote">Method: prices and terms are the providers' and the insurance comparison sites' published figures, read in December 2026: Spectrum's broadband disclosure (rev. 22 October 2026) and plan pages; AT&amp;T Fiber, Xfinity, Verizon Fios, Optimum, Frontier and T-Mobile home-internet pages (checked November&ndash;December 2026); carrier one-line plan tables checked 3 October and 3 November 2026 (Mint, Visible, US Mobile, Google Fi, T-Mobile, AT&amp;T, Verizon); Insurify's mid-2026 car-insurance report (updated 11 August 2026); the Insure.com&ndash;RateZip 2026 state table (updated 29 November 2026); NerdWallet's deductible analysis (29 July 2026); the Insurance Information Institute's 2024 claim-frequency figures; NerdWallet, ValuePenguin and NAIC renters averages for 2026. Nothing here is a quote.</p>
+
+<aside class="promo">
+<p class="copy">📞 A bill-call sheet you can print and keep beside the phone.</p>
+<p class="items">At <strong>RoraNote</strong> we print the paper side of a budget: an A4 bill-review sheet with a row for each bill, a box for the after-promotion price and the cancel-by date, and a column for the number you will accept before you hang up, plus a cost-per-use sheet for the things that are not subscriptions. Print it at home, fill it in with a pen, and the January calls take one sitting instead of one argument.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<h2>Questions readers send before they call</h2>
+<dl class="faq">
+<dt>Do I really need to call, or is switching online cheaper?</dt>
+<dd>Online switching has its place, but retention desks can apply credits that the public page does not show, and a switch costs an installation or activation fee and a day. Call first, with a competitor's price in hand; switch only if the call fails.</dd>
+<dt>Is raising the deductible a good idea?</dt>
+<dd>It saves about 12.8% on average from $500 to $1,000, but you pay $500 more per claim. Raise it only to an amount you could pay tomorrow, and remember the break-even: about 19 months without a claim on the average policy.</dd>
+<dt>What is the one number I should know before the internet call?</dt>
+<dd>The after-promotion price. Spectrum's 500 Mbps offer goes from $40 to $85, a $540-a-year jump; AT&amp;T Fiber 300 goes from $35 to $50 with AutoPay. Without that number you cannot judge whether an offer is good.</dd>
+<dt>Which bills should I never cut?</dt>
+<dd>Liability insurance and enough coverage to protect your savings; a phone line you use for work; and the internet you work from. Cut the speed, the extras, the equipment rental and the plan tier before cutting the protection.</dd>
+<dt>What about medical or other insurance?</dt>
+<dd>Health insurance is priced by state marketplaces and open enrolment dates, not by a retention call, so this script does not apply. Nothing here is a recommendation about coverage amounts.</dd>
+</dl>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Check the promotion end date first.</strong> Spectrum's 2026 prices step from $30 to $50 and $40 to $85 after twelve months; AT&amp;T Fiber 300 goes from $35 to $50 with AutoPay.</li>
+<li><strong>AutoPay and equipment are the quiet lines.</strong> AT&amp;T charges $10 more without bank AutoPay; a Verizon Fios router is $18 a month; Spectrum's Advanced WiFi is $10 unless it is included.</li>
+<li><strong>Mobile:</strong> a national one-line plan starts at $50&ndash;$65; prepaid unlimited was $25 (Visible, US Mobile) and Mint's 12-month 6 GB was $15 a month, taxes extra &mdash; a $480-a-year gap per line.</li>
+<li><strong>Car insurance:</strong> full coverage averaged about $2,237&ndash;$2,466 in 2026; $500 &rarr; $1,000 deductible saves 12.8% on average, about $316 a year, with about 19 months to break even and a 4.2% annual collision-claim rate.</li>
+<li><strong>Renters</strong> averages $165&ndash;$171 a year ($14 a month), or about $23 a month by another survey &mdash; ask for the auto-plus-renters quote together and apart on the same call.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 17 December 2026. Sources: the providers' own plan pages, broadband disclosures and FCC-style labels, read November&ndash;December 2026; the car-insurance and renters benchmarks named in the method note; and the arithmetic shown in each section. Nothing here was paid for, no provider was recommended, and this is not financial or insurance advice. Photographs are from Wikimedia Commons under the licences credited in each caption.</footer>
+</div></div>
