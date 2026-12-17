@@ -1,0 +1,276 @@
+<style>
+.klg.klg{
+  --ink:#1e2a3a; --muted:#5b6b80; --line:#e2e8f0; --bg:#ffffff;
+  --accent:#0e6f63; --accent-soft:#eef7f5; --warm:#b4451f; --warm-soft:#fdf2ed;
+}
+.klg.klg *{box-sizing:border-box}
+.klg.klg{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Naskh Arabic','Geeza Pro','Segoe UI',Tahoma,sans-serif;font-size:17.5px;line-height:1.95;
+  letter-spacing:.01em;overflow-wrap:break-word}
+.klg.klg .wrap{max-width:780px;margin:0 auto;padding:0 22px 72px}
+.klg.klg header.site{border-bottom:1px solid var(--line);margin-bottom:34px;padding:22px 0 18px}
+.klg.klg header.site .brand{font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.klg.klg header.site .brand span{color:var(--muted);font-weight:500;letter-spacing:.04em;text-transform:none;margin-inline-start:10px}
+.klg.klg h1{font-size:2.05em;line-height:1.28;margin:.1em 0 .5em;letter-spacing:-.01em}
+.klg.klg .meta{color:var(--muted);font-size:14.5px;margin:0 0 6px}
+.klg.klg .disclaimer{color:var(--muted);font-size:14px;border-inline-start:3px solid var(--line);padding-inline-start:12px;margin:18px 0 30px}
+.klg.klg h2{font-size:1.42em;line-height:1.35;margin:2.4em 0 .7em;padding-top:.2em;border-top:1px solid var(--line)}
+.klg.klg h3{font-size:1.12em;line-height:1.45;margin:1.9em 0 .55em;color:#243448}
+.klg.klg p{margin:1.05em 0}
+.klg.klg ul,
+.klg.klg ol{padding-inline-start:1.35em;margin:1.1em 0}
+.klg.klg li{margin:.45em 0}
+.klg.klg a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.klg.klg strong{font-weight:700}
+.klg.klg .quick{background:var(--accent-soft);border-radius:14px;padding:22px 24px;margin:28px 0 32px}
+.klg.klg .quick h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.klg.klg .quick ul{margin:.3em 0 0;padding-inline-start:1.2em}
+.klg.klg .quick li{margin:.55em 0}
+.klg.klg .toc{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:0 0 34px;background:#fcfdfe}
+.klg.klg .toc p{margin:0 0 .5em;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.klg.klg .toc ol{margin:0;padding-inline-start:1.2em;font-size:15.5px;line-height:1.7}
+.klg.klg .toc a{text-decoration:none}
+.klg.klg .tw{overflow-x:auto;margin:24px 0 10px;border:1px solid var(--line);border-radius:12px}
+.klg.klg table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.klg.klg th{background:#f6f9fb;text-align:start;font-weight:700;font-size:13.5px;letter-spacing:.03em;
+  padding:11px 13px;border-bottom:2px solid var(--line);white-space:nowrap}
+.klg.klg td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.klg.klg tr:last-child td{border-bottom:0}
+.klg.klg .tnote{font-size:14px;color:var(--muted);margin:.3em 0 1.4em}
+.klg.klg .callout{background:var(--warm-soft);border-inline-start:4px solid var(--warm);border-radius:0 12px 12px 0;
+  padding:16px 20px;margin:24px 0;font-size:16px}
+.klg.klg .cta{background:linear-gradient(135deg,#0e3b36,#124f47);color:#f4fbf9;border-radius:18px;
+  padding:28px 28px 26px;margin:48px 0 34px}
+.klg.klg .cta h2{border:0;margin:0 0 .5em;padding:0;color:#8ff0dc;font-size:1.2em}
+.klg.klg .cta p{color:#dff3ee;font-size:16px}
+.klg.klg .cta a{color:#ffffff;font-weight:700;text-decoration:none;border-bottom:2px solid #7fe3cd;padding-bottom:2px}
+.klg.klg .faq dt{font-weight:700;margin-top:1.4em}
+.klg.klg .faq dd{margin:.45em 0 0;color:#2b3a4d}
+.klg.klg footer{border-top:1px solid var(--line);margin-top:52px;padding-top:20px;font-size:14px;color:var(--muted)}
+@media(max-width:640px){
+.klg.klg{font-size:16.5px}
+.klg.klg h1{font-size:1.62em}
+.klg.klg h2{font-size:1.28em}
+.klg.klg table{font-size:14px}
+.klg.klg th,
+.klg.klg td{padding:9px 10px}
+.klg.klg .wrap{padding:0 16px 60px}
+}
+.klg.klg[dir="rtl"]{text-align:right}
+.klg.klg[dir="rtl"] .callout{border-radius:12px 0 0 12px}
+.klg.klg[dir="rtl"] th{text-align:right}
+.klg.klg[dir="rtl"] .toc ol{padding-inline-start:1.2em}
+
+.klg.klg figure{margin:24px 0 30px}
+.klg.klg figure img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 6px 18px rgba(20,30,45,.08)}
+.klg.klg figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.55}
+.klg.klg .promo{margin:46px 0 32px;padding:20px 20px 22px;border:1px solid var(--line);border-radius:16px;background:#fcfaf6;text-align:center}
+.klg.klg .promo a.pimg{display:block}
+.klg.klg .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.klg.klg .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 6px;font-weight:600;color:#243448}
+.klg.klg .promo .items{font-size:14px;color:var(--muted);margin:0 0 14px}
+.klg.klg .promo .btn{display:inline-block;background:#b4451f;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.klg.klg .summary{background:var(--accent-soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px}
+.klg.klg .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.klg.klg .summary ul{margin:0;padding-inline-start:1.15em;font-size:16px}
+.klg.klg .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="klg" dir="rtl" lang="ar"><div class="wrap" dir="rtl">
+<header class="site"><div class="brand">الطعام الحلال في كوريا <span>المقاهي والحلويات والمخابز: كيف تقرأ المكوّن وتطلب بثقة</span></div></header>
+
+<p class="meta">حُدِّث في 17 ديسمبر 2026 &middot; قراءة 12 دقيقة &middot; كوريا 2027 &middot; المقاهي والمخابز والحلويات &middot; المكوّنات غير الحلال وكيف تسأل عنها &middot; الأسعار تحققنا منها في ديسمبر 2026</p>
+<p class="disclaimer">هذا دليل مستقل لا إعلان مدفوع: لا شركة ولا مقهى ولا مخبز دفع لنا أو قدّم لنا شيئاً. الأسعار من قوائم الشركات المنشورة في ديسمبر 2026، وهي تتغيّر بالزيادات الموسمية. ما في هذا الدليل ليس فتوى: القواعد العامة في المكوّنات معروفة، لكن الحكم على مستحلب أو على مادة مشتقّة من الحشرات يختلف بين المدارس، فاسأل من تثق بعلمه عن التفصيل. نحن نشرح ما يجب أن تسأل عنه في الكافيه، وما الكلمات الكورية التي تجعل السؤال مفهوماً، وما الأصناف التي تمرّ عادةً بلا إشكال. لا نكتب تقييماً لحلوى لم نأكلها، ولا نضع علامة «حلال» على مقهى لا يحمل شهادة.</p>
+
+<p class="lede">المطعم الكوري يسهل عليك: الأرز والخضار والسمك والشوربة واضحة، واللحم يعرف صاحبه. المقهى هو المكان الذي يتسلّل منه ما لا تتوقّعه: كيس صغير من الجيلاتين في الموس، وشورتنينغ في الكيك، ومستحلب E471 في الكريمة، وقطرات كحول في الكيك بالروم، وسكّر marshmallow في مشروب الشوكولاتة. وهذه كلها لا تُذكر في اللافتة، بل على ملصق صغير في الطابق الثاني أو في ملف الموردين.</p>
+
+<p class="lede">هذا الدليل ليس قائمة مطاعم، بل طريقة عمل: ما أسعار المقهى الكوري في 2027 بالوون، وما المكوّنات الخمسة التي تسأل عنها، وأي حلويات تمرّ عادةً بلا سؤال، وكيف تسأل بالكورية في ثلاث ثوانٍ قبل أن تدفع، وأين تجلس وتصلّي في سيول بين فنجانين. وكل سعر مذكور هنا هو سعر قائمة معلنة في ديسمبر 2026، لأنه في المقهى الكوري يتغيّر السعر أسرع من الوصفة.</p>
+
+<figure>
+<img width="1248" height="832" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/01.jpg" alt="مقهى كوري، ديكور خشبي، نوافذ كبيرة، مقاهي سيول، جلسات هادئة">
+<figcaption>المقهى الكوري مساحة للجلوس أكثر من كونه مكاناً للشرب: تبقى ساعتين بفنجان واحد، ولهذا صار جزءاً من يوم المسافر لا استراحة بين محطتين. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>المقهى في صفحة واحدة</h2>
+<ul>
+<li><strong>القهوة السادة أأمن ما تطلب:</strong> الأمريكية 4,700 وون واللاتيه 5,200 وون في أكبر سلسلة كورية (سعر 2026)، وأي إضافة نكهة أو كريمة أو سيروب تفتح باب السؤال.</li>
+<li><strong>الحلويات هي الخطر الحقيقي:</strong> الموس والجلي والمارشميلو والجبن الكيك تحتاج جيلاتين، والكريمة قد تحتاج مستحلباً حيوانياً، وكيك الروم يحتاج كحولاً.</li>
+<li><strong>الكلمات الخمس التي تقرأها على الملصق:</strong> 젤라틴 (جيلاتين)، 쇼트닝 (شورتنينغ)، 유화제 (مستحلب)، 카민 (كارمين)، 럼 (روم).</li>
+<li><strong>الخبز البسيط غالباً آمن:</strong> الباغيت وخبز الحجر وكعك الأرز والكاستيلا بلا كريمة &mdash; لكن حتى الخبز قد يحتوي شورتنينغ، فاسأل مرة واحدة.</li>
+<li><strong>انتبه للمشروبات الموسمية:</strong> مشروب الشوكولاتة الساخن بالتوابل في موسم الشتاء 2026 أعلنت الشركة أنه يحتوي كحولاً بنسبة أقل من 1%، وهو مُعلن على صفحتها، ومثله كثير لا يُعلن.</li>
+</ul>
+</div>
+
+<h2>لماذا المقهى أصعب من المطعم</h2>
+
+<p>في المطعم الكوري تسأل سؤالاً واحداً: هل اللحم حلال، وهل يُقدَّم الكحول. في المقهى لا يوجد «لحم» تسأل عنه، ولهذا يظنّ الناس أن لا سؤال هناك. الحقيقة أن الحلويات الكورية الحديثة بُنيت على ثلاث مواد تأتي من مصادر حيوانية أو كحولية في الغالب: <strong>الجيلاتين</strong> في كل ما يهتزّ (الموس، الجلي، بعض الجبن الكيك، المارشميلو، وحلوى الأرز المغلّفة)، و<strong>الشورتنينغ</strong> في الكيك والبسكويت، و<strong>المستحلبات</strong> في الكريمة والشوكولاتة.</p>
+
+<p>لا يعني هذا أن كل كيك في كوريا غير حلال، ولا أن كل مقهى يحتاج تحقيقاً. يعني أن السؤال يقع في مكان واحد: الملصق أو الموظف. المقهى الكوري عادةً يضع المكوّنات على بطاقة صغيرة أمام كل صنف إذا كان معبّأً، ويضع على الصنف الطازج لا شيء. الفرق بين الحالتين هو الفرق بين أن تقرأ وأن تسأل، وكلاهما ثلاث دقائق.</p>
+
+<figure>
+<img width="1152" height="864" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/02.jpg" alt="واجهة مخبز، معجنات، خبز، كرواسون، مقهى كوري">
+<figcaption>واجهة المخبز الكوري: ثلاثون صنفاً في صينية واحدة، ولا ملصق على أي منها. هنا يبدأ السؤال، لا في الفنجان. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>الأسعار في 2027: ماذا تدفع في المقهى الكوري</h2>
+
+<p>أسعار المقاهي الكورية ارتفعت مرتين في سنتين، ثم ثبتت في 2026. أكبر سلسلة في البلاد رفعت القهوة والشاي 22 صنفاً في يناير 2025 بمقدار 200&ndash;300 وون، ولم ترفع أي مشروب بعدها حتى نهاية 2026؛ ثم رفعت في 24 نوفمبر 2026 صنفاً واحداً فقط: كعكة الكاستيلا بالكريمة، من 4,500 إلى 5,200 وون، وهي أول زيادة لها منذ إطلاقها قبل أحد عشر عاماً. الجدول التالي أسعار الحجم الوسط (Tall) في فروع السلسلة، تحققنا منها في ديسمبر 2026.</p>
+
+<table>
+<tr><th>الصنف</th><th>السعر (وون)</th><th>ملاحظة</th></tr>
+<tr><td>أمريكانو ساخن أو مثلّج</td><td><strong>4,700</strong></td><td>الأنسب والأأمن؛ الكبير 5,300 والعملاق 6,100</td></tr>
+<tr><td>لاتيه / كابتشينو / فانيلا لاتيه</td><td>5,200</td><td>إضافة السيروب 600 وون</td></tr>
+<tr><td>كولد برو</td><td>5,100</td><td>بلا حليب، بلا إضافات</td></tr>
+<tr><td>شاي جريب فروت بالعسل</td><td>5,900</td><td>مشروب شاي بلا حليب</td></tr>
+<tr><td>كراميل ماكياتو / موكا</td><td>6,100 / 5,700</td><td>يحتوي صوصاً بالحليب والسكر</td></tr>
+<tr><td>مشروب الشوكولاتة الساخن بالتوابل (موسمي)</td><td>6,700</td><td><strong>يحتوي كحولاً أقل من 1%</strong> بحسب إعلان الشركة</td></tr>
+<tr><td>قطعة كيك (شيز كيك، شوكولاتة، تيراميسو)</td><td>6,900&ndash;9,500</td><td>تحتاج سؤال الجيلاتين والمستحلب</td></tr>
+<tr><td>كاستيلا بالكريمة</td><td>5,200</td><td>السعر الجديد من 24 نوفمبر 2026</td></tr>
+<tr><td>ماكارون</td><td>2,700&ndash;4,300</td><td>لوز وسكر؛ الحشوة قد تحتوي جيلاتين</td></tr>
+<tr><td>كرواسون / خبز بالملح / بيغل</td><td>3,300&ndash;3,900</td><td>زبدة غالباً؛ اسأل عن الشورتنينغ</td></tr>
+</table>
+
+<p>هذه أسعار سلسلة واحدة، وهي الأعلى في السوق. مقاهي الأحياء أرخص عادةً، والمقهى المستقل يبيع الأمريكية بين 3,500 و5,000 وون في معظم أحياء سيول، لكنه في المقابل أقل التزاماً ببطاقة مكوّنات. القاعدة العملية: <strong>كلّما كان الصنف أبسط كان السؤال أقصر</strong>، وكلّما كان أرخص لم يكن ذلك دليلاً على أنه أنقى.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/03.jpg" alt="قطعة كيك بالفراولة، كابتشينو، طاولة رخام، مقهى، حلويات كورية">
+<figcaption>الكيك بالكريمة هو الصنف الذي يجمع ثلاثة أسئلة في صحن واحد: الجيلاتين في الطبقة، والمستحلب في الكريمة، والكحول في النكهة. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>المكوّنات الخمسة التي تسأل عنها</h2>
+
+<p><strong>١. الجيلاتين (젤라틴).</strong> يوجد في كل ما يهتزّ: الموس، البانا كوتا، الجلي، المارشميلو، بعض أنواع الجبن الكيك، وحلوى الأرز المغلّفة. الجيلاتين الكوري غالباً من جلد الخنزير، وأحياناً من البقر أو السمك، ولا يُكتب المصدر على الملصق في أغلب الأصناف. البديل النباتي هو الأغار (한천) ويُكتب صريحاً إذا استُخدم.</p>
+
+<p><strong>٢. الشورتنينغ (쇼트닝).</strong> دهن نباتي في الأصل، لكن بعض المصانع تستخدم دهناً حيوانياً أو خليطاً. يوجد في الكيك الطري، والبسكويت، والمعجنات الرخيصة. اسأل: <em>شورتنينغ نباتي؟</em> فإن لم يعرف الموظف، فالصنف نفسه هو الجواب.</p>
+
+<p><strong>٣. المستحلبات (유화제)، وبالأخص E471.</strong> مونو وداي غليسيريد، تأتي من زيوت نباتية أو من دهن حيواني، وتُستخدم في الكريمة والشوكولاتة والآيس كريم. لا يمكن معرفة المصدر من الملصق الكوري في الغالب، لأن القانون يطلب اسم المادة لا مصدرها.</p>
+
+<p><strong>٤. الكارمين (카민، E120).</strong> صبغة حمراء من حشرة القرمز، تُستخدم في الحلويات الوردية والمشروبات الفراولية. الحكم فيها يختلف بين المدارس &mdash; بعضها يجيزها لأن الأصل حشرة لا دم، وبعضها يمنعها &mdash; فالسؤال هنا سؤال اختيار لا سؤال حكم.</p>
+
+<p><strong>٥. الكحول (알코올، 럼).</strong> ليس في الكيك فقط: الفانيلا المستخلصة تحتوي كحولاً، وكيك الروم والكيك الإنجليزي يحتوي أكثر، ومشروبات موسمية كثيرة تحتوي نسبة صغيرة معلنة. في الشتاء 2026 أعلنت أكبر سلسلة أن أحد مشروباتها الموسمية يحتوي كحولاً أقل من 1%، وهذا مثال على الأمر الذي لا يُسأل عنه إلا إذا قرأت الإعلان.</p>
+
+<figure>
+<img width="1248" height="832" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/06.jpg" alt="قراءة ملصق المكوّنات، منتج معبّأ، يد، ملصق كوري، مقهى">
+<figcaption>الملصق الكوري مكتوب بالهانغول وبأحرف صغيرة، والمكوّنات مرتّبة بحسب الوزن: أول ثلاثة أسماء هي معظم ما تأكله. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>ما يمرّ عادةً بلا سؤال، وما لا يمرّ</h2>
+
+<p><strong>يمرّ عادةً:</strong> الأمريكية والكولد برو والشاي الأسود والأخضر، وخبز الباغيت وخبز الحجر (بدون شورتنينغ)، وكعك الأرز الكوري (떡) إذا كان بلا حشوة كريمية، والكاستيلا البسيطة، والمكسرات المحمّصة، والفواكه الطازجة، وبسكويت الزبدة إذا كانت مكوّناته زبدة وسكر ودقيق فقط.</p>
+
+<p><strong>لا يمرّ بلا سؤال:</strong> الموس والجلي والمارشميلو، والشوكولاتة بالكريمة، والكيك بالطبقات، والتيراميسو، والآيس كريم المخفوق، والمشروبات الموسمية بالنكهات، وأي صنف مكتوب عليه «موسمي» أو «محدود» لأنه غالباً يخرج عن القائمة المعتادة. وأيضاً: بعض أنواع الجبن في الساندويتش تحتوي منفحة حيوانية (레넷)، وهذا سؤال يخصّ الجبن لا الكيك.</p>
+
+<p>ملاحظة عملية للمسافر: في المقهى الكوري يمكنك أن تطلب <strong>القهوة وحدها</strong> بلا حلويات، وهذا يحلّ تسعين في المئة من المشكلة بلا سؤال. الحلويات ليست شرطاً للجلوس، والكوريون أنفسهم يجلسون ساعتين بفنجان.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/05.jpg" alt="حلوى الأرز الكورية، كعك الأرز، مسحوق الفاصوليا، عسل، مقهى">
+<figcaption>حلوى الأرز الكورية: أرز وملح وماء في الأساس، ومسحوق فاصوليا أو عسل فوقه. أبسط ما تجده في المقهى، وأقله حاجة إلى سؤال. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>كيف تسأل: ست جمل كورية</h2>
+
+<p>الموظف في المقهى الكوري شابّ في العشرينات عادةً، يتكلّم الإنجليزية بدرجات متفاوتة، ويستطيع قراءة الملصق لك إذا سألته سؤالاً واضحاً. هذه ست جمل تكفي:</p>
+
+<ul>
+<li><strong>여기 젤라틴 들어 있어요?</strong> <em>يوغي جيلاتين دورو إيسوyo؟</em> &mdash; «هل في هذا جيلاتين؟»</li>
+<li><strong>쇼트닝은 식물성이에요?</strong> <em>شوتونينغ-أون شنگمولسونغييهyo؟</em> &mdash; «هل الشورتنينغ نباتي؟»</li>
+<li><strong>돼지고기 들어 있어요?</strong> <em>دويجي-غوغي دورو إيسوyo؟</em> &mdash; «هل في هذا لحم خنزير؟»</li>
+<li><strong>성분표를 볼 수 있을까요?</strong> <em>سونغبونبيو-رول بول سو إيسولكاyo؟</em> &mdash; «هل يمكنني رؤية قائمة المكوّنات؟»</li>
+<li><strong>알코올 들어 있어요?</strong> <em>ألكوهول دورو إيسوyo؟</em> &mdash; «هل في هذا كحول؟»</li>
+<li><strong>이건 우유 빼고 주세요.</strong> <em>إيغون أويو بيغو جوسيو.</em> &mdash; «هذا بلا حليب، لو سمحت.» (للحساسية واللاتيه النباتي)</li>
+</ul>
+
+<p>وإذا لم يفهم الموظف، أظهر له هذه الكلمة: <strong>젤라틴</strong> &mdash; أو استخدم الترجمة على الهاتف. المقهى الكوري لا يمانع الصور والترجمة، والموظف الذي لا يعرف سيقول «لا أعرف» بأمانة أكثر مما يتوقّع المسافر.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/04.jpg" alt="باريستا، لاتيه آرت، بار المقهى، قهوة، ضوء نهاري">
+<figcaption>الباريستا يعرف القهوة، ولا يعرف بالضرورة مكوّنات الكيك الذي وصل من مخبز آخر. اسأل عن الصنف نفسه، واطلب الملصق. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>أين تجلس وتصلّي بين فنجانين</h2>
+
+<p>المقهى في كوريا ليس مجرد استراحة: هو المكان الذي تُخطّط فيه لليوم التالي، وتشحن الهاتف، وتدفأ في يناير. وهذه ثلاثة محاور تعمل للمسافر المسلم في سيول، مع مصلّى قريب من كل واحد:</p>
+
+<p><strong>إتايوان ومنطقة المسجد المركزي.</strong> حول المسجد في حي إتايوان مقاهٍ كثيرة ومطاعم حلال على مسافة دقائق، والمسجد نفسه مفتوح للصلاة، وله ساحة ومصلّى للنساء. هذا هو المحور الأسهل لأنك تصلّي وتشرب في دائرة مئتي متر.</p>
+
+<p><strong>هونغديه وسينتشون.</strong> مقاهٍ لا تُغلق قبل الثانية صباحاً، ومسجد سينتشون في الطابق الأرضي من مبنى في 20 سينتشون-رو 24-أن-غيل (24 ساعة) &mdash; صغير لكنه يعمل، وهو على محطة واحدة من محطة هونغديه.</p>
+
+<p><strong>غانغنام وكوكس.</strong> مقاهي المولات، ومصلّى في الطابق الثالث من مول ستار فيلد كوكس قرب قاعة المؤتمرات E، بمصلى منفصل للرجال والنساء؛ الاستقبال يخبرك بالوقت (02-6000-0114)، واللوحة تذكر أوقاتاً تختلف قليلاً عن مكتب الاستقبال، فاسأل عند الوصول.</p>
+
+<figure>
+<img width="1248" height="832" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/08.jpg" alt="شارع مسائي، مقاهي، سيول، أضواء المحلات، حي متعدّد الثقافات">
+<figcaption>إتايوان بعد المغرب: المقاهي والمطاعم الحلال في الشارع نفسه، والمسجد على بعد دقائق. في الشتاء افتح الخريطة قبل أن تخرج، لأن المحلات تُغلق أبكر مما تتوقّع. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<aside class="promo">
+<p class="copy">🕌 دليل الحلال، مطبوعاً.</p>
+<p class="items">في <strong>NoorNote</strong> نطبع ما يحتاجه المسافر المسلم على ورقة واحدة: بطاقات المطاعم وأماكن الصلاة في المدن الكورية، وقائمة الكلمات التي تجعل ملصق المكوّنات مقروءاً &mdash; الجيلاتين والشورتنينغ والمستحلب والكحول &mdash; وعبارات الطلب والسؤال على الطاولة. التصميم بلا رموز دينية وبلا زخارف، وبالعربية والإنجليزية، وجاهز للطباعة في المنزل على A4.</p>
+<p class="links"><a href="https://noornote.gumroad.com/" target="_blank" rel="noopener">noornote.gumroad.com</a></p>
+<a class="btn" href="https://noornote.gumroad.com/" target="_blank" rel="noopener">اطّلع على المطبوعات &larr;</a>
+</aside>
+
+<p>وإن أردت أن تحمل بطاقة المقهى معك في إتايوان وهونغديه، فنسختنا المطبوعة من <a href="https://noornote.gumroad.com/" target="_blank" rel="noopener">NoorNote</a> فيها العبارات الست أعلاه مع نطقها، وقائمة المكوّنات الخمسة بالكورية، وجملة واحدة تسأل بها عن الشهادة قبل أن تجلس. وإن كنت تخطّط لرحلة تشمل مدناً أخرى، فدليل المطاعم والمصليات في المدن الكورية متاح أيضاً على <a href="https://noornote.gumroad.com/" target="_blank" rel="noopener">noornote.gumroad.com</a>.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/07.jpg" alt="نافذة مقهى، فنجان قهوة، دفتر، كيس خبز، شارع ممطر">
+<figcaption>مقهى بنافذة: فنجان ودفتر وكيس خبز. في يناير تشرب القهوة والكعك في الكيس، وتسأل عن الكيك داخل العرض. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<figure>
+<img width="1152" height="864" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/arf-cafedessert/09.jpg" alt="حلويات مقهى كورية، ماكارون، كاستيلا، كيك صغير، صينية">
+<figcaption>صينية حلويات مقهى كوري: ماكارون وكاستيلا وكيك صغير. الأصناف الثلاثة هنا تختلف في المكوّن، وإن بدت متشابهة في الصورة. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>أسئلة تصلنا عن المقاهي</h2>
+<dl class="faq">
+<dt>هل القهوة نفسها حلال؟</dt>
+<dd>القهوة السادة &mdash; حبوب مطحونة وماء &mdash; لا شأن لها بالحلال أو الحرام. ما يحتاج سؤالاً هو ما يُضاف إليها: الحليب (حلال في الأصل)، السيروب (سكر وماء ونكهة غالباً)، والكريمة (قد تحتوي مستحلباً حيوانياً).</dd>
+<dt>هل يمكنني أن أثق بلافتة «حلال» على مقهى؟</dt>
+<dd>اللافتة وحدها ليست شهادة. الشهادة في كوريا تصدر عن اتحاد المسلمين الكوري (KMF) وتحمل رقماً وتاريخ انتهاء. اطلب رؤيتها؛ وإن لم تكن موجودة فالوضع «صديق للمسلمين» وليس «حلالاً معتمداً».</dd>
+<dt>ما أسهل طلب آمن في أي مقهى كوري؟</dt>
+<dd>أمريكانو ساخن أو مثلّج، أو شاي أسود. لا حليب ولا سيروب ولا كريمة، ولا حلويات. هذا طلب مفهوم في كل مقهى في البلاد، ولا يحتاج أكثر من جملة واحدة.</dd>
+<dt>هل خبز المخبز الكوري آمن عادةً؟</dt>
+<dd>الخبز البسيط &mdash; باغيت، خبز حجري، خبز أبيض &mdash; مكوّناته دقيق وماء وخميرة وملح في الأغلب، وبعضه زبدة. لكن المخابز التجارية تستخدم شورتنينغ في المعجنات الرخيصة، وهو السؤال الذي يستحق ثلاث ثوانٍ.</dd>
+<dt>وفي رمضان؟</dt>
+<dd>المقاهي الكورية تعمل حتى منتصف الليل، وهذا مناسب للسحور والإفطار. المطاعم الحلال في إتايوان مزدحمة عند الإفطار في أول رمضان، والحجز قبل يوم أفضل. وفي سيول يصوم الناس في يناير&ndash;فبراير بساعات قصيرة، فالإفطار مبكر والصلاة قريبة.</dd>
+<dt>هل أجد قهوة مختصة في هذه المحاور؟</dt>
+<dd>نعم، إتايوان وغانغنام مليئتان بالمقاهي المختصة، وهونغديه أرخص وأكثر ازدحاماً. لكن لا تتوقّع أن يعرف الباريستا مكوّنات الكيك: اسأل عن الصنف نفسه، لا عن فلسفة المقهى.</dd>
+</dl>
+
+<section class="summary">
+<h2>في خمسة أسطر</h2>
+<ul>
+<li>القهوة السادة في أكبر سلسلة كورية <strong>4,700 وون</strong> واللاتيه 5,200، ولم تُرفع أي مشروب في 2026 &mdash; والكيك بين 6,900 و9,500.</li>
+<li>الخطر في الحلويات لا في القهوة: <strong>جيلاتين</strong> في الموس والمارشميلو، و<strong>شورتنينغ</strong> في المعجنات، و<strong>مستحلب</strong> في الكريمة، و<strong>كحول</strong> في الكيك والمشروبات الموسمية.</li>
+<li>الكلمات الخمس على الملصق: 젤라틴، 쇼트닝، 유화제، 카민، 럼 &mdash; وأول ثلاثة أسماء في قائمة المكوّنات هي معظم ما تأكله.</li>
+<li>الأأمن دائماً: أمريكانو أو شاي، وخبز بسيط أو كعك أرز، وطلب بلا حلويات يحلّ معظم الحالات.</li>
+<li>ثلاثة محاور للمقهى والصلاة في سيول: <strong>إتايوان</strong> حول المسجد المركزي، و<strong>سينتشون</strong> بمسجده الليلي، و<strong>كوكس</strong> بمصلّى الطابق الثالث.</li>
+</ul>
+</section>
+
+<footer>كُتب ورُوجع في 17 ديسمبر 2026. الأسعار: قوائم أكبر سلسلة مقاهٍ كورية كما نُشرت في ديسمبر 2026، وإعلان زيادة 24 نوفمبر 2026 (كاستيلا بالكريمة 4,500 ← 5,200 وون)، وإعلان المشروب الموسمي الشتوي الذي يحتوي كحولاً أقل من 1%. المكوّنات: نظام وضع العلامات الغذائية الكوري وقوائم مكوّنات المنتجات المنشورة، وقواعد عامة في الأغذية المشتقّة من الحيوان &mdash; ولا نُصدر حكماً فقهياً. أماكن الصلاة: صفحات المساجد والمولات الرسمية المحدَّثة في ديسمبر 2026، مع تنبيه أن المواعيد تتغيّر فتأكّد بالهاتف. لا شركة ولا مقهى دفع لنا. الصور أُنتجت لهذا الدليل، والمطبوع المذكور أعلاه من إنتاجنا.</footer>
+</div></div>
