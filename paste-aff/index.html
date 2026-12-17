@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>paste — affiliate block</title>
+<style>
+  body{font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:24px;max-width:900px}
+  textarea{width:100%;height:210px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:8px;box-sizing:border-box}
+  button{margin:6px 0 20px;padding:8px 18px;font-size:14px;cursor:pointer}
+  h2{font-size:16px;margin:26px 0 6px}
+</style>
+</head>
+<body>
+<h1>Affiliate block — copy source</h1>
+
+<h2>1. KTX / express bus post</h2>
+<textarea id="t1" readonly><section class="summary">
+<h2>Practising the sentences out loud</h2>
+<p>Reading a phrase list is the easy half; saying it to a person who answers back is the half that makes it stay. If you would rather rehearse these twelve sentences with a Korean tutor before you land &mdash; the ticket counter, the platform, the bag left behind &mdash; a short online lesson is the cheapest way to do it. <a href="https://www.italki.com/affshare?ref=af34820807" target="_blank" rel="nofollow sponsored noopener">italki</a> lists Korean teachers by price and by the hours they keep, and one 30-minute session is enough to run through all twelve.</p>
+<p style="font-size:13px;line-height:1.6;color:var(--muted);margin-top:10px">Disclosure: the italki link above is an affiliate link. If you sign up through it and take a lesson, this site may receive a commission, at no extra cost to you. It had no say in what this guide says &mdash; every fare and rule above comes from the operators&rsquo; own published documents.</p>
+</section>
+</textarea>
+<button onclick="cp('t1',this)">COPY 1</button>
+
+<h2>2. Bank / ATM / exchange post</h2>
+<textarea id="t2" readonly><section class="summary">
+<h2>Practising the money sentences out loud</h2>
+<p>Numbers are the part of a language that a phrase list cannot teach; they need a person on the other end. If you would rather say &ldquo;해외 카드가 돼요?&rdquo; and &ldquo;현금이 안 나왔어요&rdquo; out loud a few times before you queue at a counter, a short online lesson is the cheapest rehearsal there is. <a href="https://www.italki.com/affshare?ref=af34820807" target="_blank" rel="nofollow sponsored noopener">italki</a> lists Korean teachers by price and by the hours they keep, and one 30-minute session covers the four sentences above plus the numbers on the screen.</p>
+<p style="font-size:13px;line-height:1.6;color:var(--muted);margin-top:10px">Disclosure: the italki link above is an affiliate link. If you sign up through it and take a lesson, this site may receive a commission, at no extra cost to you. It had no say in what this guide says &mdash; every fee, limit and rate above comes from the banks&rsquo; and the airport&rsquo;s own published pages.</p>
+</section>
+</textarea>
+<button onclick="cp('t2',this)">COPY 2</button>
+
+<script>
+function cp(id, btn){
+  var ta = document.getElementById(id);
+  ta.focus(); ta.select();
+  var done = function(){ btn.textContent = 'COPIED'; setTimeout(function(){ btn.textContent = btn.dataset.orig || 'COPY'; }, 1500); };
+  btn.dataset.orig = btn.dataset.orig || btn.textContent;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(ta.value).then(done, function(){ document.execCommand('copy'); done(); });
+  } else { document.execCommand('copy'); done(); }
+}
+</script>
+</body>
+</html>
