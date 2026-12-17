@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>paste — GetYourGuide block</title>
+<style>
+  body{font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:24px;max-width:900px}
+  textarea{width:100%;height:260px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:8px;box-sizing:border-box}
+  button{margin:6px 0 20px;padding:8px 18px;font-size:14px;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>GetYourGuide block — Seoul post</h1>
+<textarea id="t1" readonly><section class="summary">
+<h2>Booking the pieces that need a seat</h2>
+<p>Most of a Seollal week in Seoul can be walked, but the parts that fill up &mdash; a palace tour with a guide who can read the plaques, a Han River cruise, a day trip out of the city &mdash; are worth reserving before the holiday week starts. <a href="https://www.getyourguide.com/seoul-l197/?partner_id=DDZGXYB&amp;utm_medium=online_publisher" target="_blank" rel="nofollow sponsored noopener">GetYourGuide</a> lists Seoul tours with prices in won at checkout and free cancellation on most of them, and it shows the days that are already sold out for the holiday period.</p>
+<p style="font-size:13px;line-height:1.6;color:var(--muted);margin-top:10px">Disclosure: the GetYourGuide link above is an affiliate link. If you book through it, this site may receive a commission, at no extra cost to you. It had no say in what this guide says &mdash; every opening time, fare and closure date above comes from the operators&rsquo; and the city&rsquo;s own published notices.</p>
+</section>
+</textarea>
+<button onclick="cp('t1',this)">COPY</button>
+<script>
+function cp(id, btn){
+  var ta = document.getElementById(id);
+  ta.focus(); ta.select();
+  btn.dataset.orig = btn.dataset.orig || btn.textContent;
+  var done = function(){ btn.textContent='COPIED'; setTimeout(function(){ btn.textContent=btn.dataset.orig; },1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(ta.value).then(done, function(){ document.execCommand('copy'); done(); });
+  } else { document.execCommand('copy'); done(); }
+}
+</script>
+</body>
+</html>
