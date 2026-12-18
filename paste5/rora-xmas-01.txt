@@ -1,0 +1,192 @@
+<style>
+.rn{--ink:#2b241e;--muted:#6f635a;--line:#e4d9c9;--accent:#6f7a64;--accent2:#4a382b;--gold:#b08d57;--soft:#f4efe5;
+ background:#fbf8f2;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ line-height:1.75;font-size:17.5px}
+.rn .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.rn header.site{border-bottom:2px solid var(--gold);padding:14px 0 12px;margin-bottom:24px}
+.rn .brand{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:26px;letter-spacing:.02em;color:var(--accent2)}
+.rn .brand span{display:block;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:500;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.rn p{margin:0 0 1.05em}
+.rn .meta{font-size:13px;letter-spacing:.03em;color:var(--muted);margin-bottom:18px}
+.rn .lead-in{font-size:19px;line-height:1.7;color:#3a312a}
+.rn h2{font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1.3;margin:46px 0 14px;font-weight:600;color:#221c17}
+.rn a{color:#7a5c2e;text-decoration:underline;text-underline-offset:3px}
+.rn strong{font-weight:700;color:#1d1814}
+.rn em{color:var(--accent2)}
+.rn figure{margin:28px 0 34px}
+.rn figure img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 6px 18px rgba(52,40,28,.12)}
+.rn figcaption{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px}
+.rn .promo{margin:40px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#f7f2e8;text-align:center}
+.rn .promo .pimg{display:block}
+.rn .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.rn .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:700;color:var(--accent2)}
+.rn .promo .items{font-size:14px;line-height:1.75;color:var(--muted);margin:0 0 16px}
+.rn .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px}
+.rn .promo .links a{color:#7a5c2e;text-decoration:underline}
+.rn .promo .btn{display:inline-block;background:var(--accent2);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;font-size:15px}
+.rn .lead{margin:34px 0 0;padding:0}
+.rn .lead a{display:block;text-decoration:none}
+.rn .lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.rn .lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+.rn .foot{font-size:12.5px;line-height:1.7;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.rn{font-size:16.5px}.rn h2{font-size:22px}.rn .lead-in{font-size:17.5px}}
+</style>
+<style>
+.rn table{width:100%;border-collapse:collapse;font-size:15.5px;margin:22px 0 30px}
+.rn th,.rn td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+.rn th{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.rn td:last-child,.rn th:last-child{text-align:right;white-space:nowrap}
+.rn .summary{margin:36px 0 28px;padding:20px 24px;border:1px solid var(--line);border-radius:12px;background:#f7f2e8}
+.rn .summary h2{font-size:20px;margin:0 0 10px}
+.rn .summary ul{margin:0;padding-left:20px}
+.rn .summary li{font-size:15px;line-height:1.65;margin-bottom:6px}
+</style>
+<div class="rn"><div class="wrap">
+<header class="site"><div class="brand">RoraNote <span>Home &amp; Wall Art</span></div></header>
+
+<p class="meta">18 December 2026 &middot; 8 min read &middot; Christmas cards &amp; printables</p>
+
+<p class="lead-in">It is the eighteenth of December, the parcel post has already done its last useful week, and somewhere in a drawer there is a list of people you mean to write to. This is not a failure of planning. It is simply what the second half of December is. What is left is the printer: a good card, printed on card stock at the kitchen table tonight, and a pen.</p>
+
+<p>Printable cards have one advantage that nothing shipped from a warehouse can match this week. There is no delivery date, no tracking number, no customs form. You pay, the files appear at once, and five minutes later a 5 &times; 7 inch card is coming out of the tray. We put together our two Christmas collections for exactly this week: the <strong>Sacred Christmas Najeon cards</strong>, twenty mother-of-pearl designs in two greetings, and the <strong>City Pop Christmas</strong> card with a snowy city square and a full moon. Below is what each one looks like, what a card or set costs, how to print it properly in five minutes, and the free sample if you want to try the paper first.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/01.jpg" alt="sacred christmas cards printable set of 20, najeon mother of pearl nativity, madonna and child cards, 5x7 christmas cards, catholic christmas cards">
+<figcaption>The Sacred Christmas Najeon collection: twenty designs, each offered with &ldquo;Merry Christmas&rdquo; in gold serif lettering beneath a thin double gold border. The Set of 20 gives you all twenty, front and back, at 5 &times; 7 in.</figcaption>
+</figure>
+
+<h2>Twenty designs, two greetings: the Sacred Christmas Najeon cards</h2>
+
+<p>Every card in the collection is made to look like Korean <em>najeon chilgi</em> &mdash; mother-of-pearl shell inlay set into deep lacquer, with fine gold wire between the pieces. The blue of the Madonna&rsquo;s mantle is lapis-dark, with the shimmer of shell panes; the halo behind her is a fan of pearl. The twenty designs move through the Christmas story: the Madonna and Child in a tender cheek-to-cheek embrace, the Nativity in the manger with the ox and the donkey, the Star of Bethlehem blazing over the hill town, the Magi on their starlit road, the Gothic rose window with its angels. There is also the Sacred Heart, the Good Shepherd with his lamb, the guardian angel, a dove with an olive branch, and a quiet still life of communion bread and grapes.</p>
+
+<p>Each design is offered in two greetings, so the collection comes to forty single cards and four sets. The first greeting reads simply <strong>Merry Christmas</strong>. The second reads <strong>Merry Christmas &amp; Happy New Year</strong>, for the card that needs to keep working into January &mdash; the one you send to someone you will not see again before the new year is on the calendar.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/02.jpg" alt="madonna and child printable christmas card, najeon mother of pearl art, 5x7 christmas card, sacred christmas card navy gold">
+<figcaption>Madonna &amp; Child, Tender Embrace &mdash; one of the forty single cards, shown here with the standard &ldquo;Merry Christmas&rdquo; greeting.</figcaption>
+</figure>
+
+<p>What is unusual at this scale is the detail. Because each artwork is built from thousands of shell panes, the cards hold up at close range: you can see the cut edges of the pearl, the gold line running between the pieces, the fine gold rays of the halo. At 300 DPI on a 1500 &times; 2100 pixel card, that texture survives the print.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/03.jpg" alt="najeon shell inlay detail, mother of pearl christmas card close up, 300 dpi printable card, sacred art texture">
+<figcaption>A close look at the shell inlay: every shimmer, halo and petal is painted into the artwork, and the 300 DPI file keeps the texture in print.</figcaption>
+</figure>
+
+<h2>What is inside a printable card, and what it costs</h2>
+
+<p>There is nothing to guess about. A single card is a digital download that includes a print-ready 5 &times; 7 inch PDF, the same card laid out on an <strong>A4 sheet</strong> and on a <strong>US Letter sheet</strong> with trim marks, and the front and back as 1500 &times; 2100 pixel JPGs. Inside the files you also get a thank-you card and a small collection card.</p>
+
+<p>The back is designed, not blank. It is a proper postcard back with a stamp box, address lines and a message space, so the card works as a mailable postcard, or you can print the back on the reverse side and post it in an envelope. If you would rather write a longer note, the postcard back has room for that too.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/04.jpg" alt="printable christmas card front and back, postcard back stamp box, 5x7 card with trim marks, najeon nativity card">
+<figcaption>Front and back of one single card: the gold-bordered artwork, and the shared postcard back with its stamp box, address lines and message space.</figcaption>
+</figure>
+
+<p>The three ways to buy, straight from the RoraNote shop on Etsy:</p>
+
+<table>
+<thead><tr><th>What you get</th><th>How many cards</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.etsy.com/listing/4643191671">Single card</a> &mdash; PDF, A4 and US Letter sheets, JPGs</td><td>1 card, front &amp; back</td><td>$2.99</td></tr>
+<tr><td><a href="https://www.etsy.com/listing/4643188245">Set of 10</a> &mdash; Merry Christmas</td><td>10 designs, front &amp; back</td><td>$6.99</td></tr>
+<tr><td><a href="https://www.etsy.com/listing/4643185141">Set of 20</a> &mdash; Merry Christmas</td><td>20 designs, front &amp; back</td><td>$10.99</td></tr>
+<tr><td><a href="https://www.etsy.com/listing/4643175078">Set of 20</a> &mdash; Merry Christmas &amp; Happy New Year</td><td>20 designs, front &amp; back</td><td>$10.99</td></tr>
+<tr><td><a href="https://www.etsy.com/listing/4643190279">Set of 10</a> &mdash; Merry Christmas &amp; Happy New Year</td><td>10 designs, front &amp; back</td><td>$6.99</td></tr>
+</tbody>
+</table>
+
+<p>The <strong>Set of 20</strong> is the whole collection: twenty printable cards, front and back, split into four ZIP parts of five designs each. Every card comes as a 5 &times; 7 PDF, an A4 print sheet with trim marks, and front + back JPGs, plus a two-page guide with the index of all twenty designs and printing notes. The <strong>Set of 10</strong> gathers ten of the designs &mdash; three Madonna and Child cards, the Nativity, the golden halo and lilies, the Madonna in a rose wreath, the Star of Bethlehem, the rose window and its angels, the Magi, and the communion bread and grapes &mdash; in two ZIP parts with an all-ten print PDF.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/05.jpg" alt="whats inside printable christmas set, 5x7 pdf a4 us letter, 300 dpi jpg printable, sacred christmas card set">
+<figcaption>The Set of 20 contents page: 20 cards at 5 &times; 7 in, A4 sheets with trim marks, 300 DPI JPGs, four ZIP parts and the guide PDF.</figcaption>
+</figure>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/06.jpg" alt="sacred christmas najeon designs lineup, 20 printable cards grid, nativity star of bethlehem card, rose window sacred art">
+<figcaption>All twenty designs in one view: from the Madonna and Child to the Magi, the Star of Bethlehem and the rose window.</figcaption>
+</figure>
+
+<h2>Print it at home in five minutes: the four settings that matter</h2>
+
+<p>People are often surprised by how quick this part is. Once the download is on your computer, the printing itself is four decisions.</p>
+
+<ul>
+<li><strong>1. Print at 100% (&ldquo;Actual size&rdquo;).</strong> This is the important one. Turn off &ldquo;fit to page&rdquo; or &ldquo;shrink to fit&rdquo;: the card is measured for 5 &times; 7 inches (13 &times; 18 cm) exactly, and scaling it will move the trim marks and crop the gold border. On the A4 and US Letter sheets, print at 100% and cut along the trim marks.</li>
+<li><strong>2. Use matte card stock.</strong> A warm-white matte fine-art paper or 250&ndash;300 gsm matte card stock is what the artwork was made for. Gloss paper turns the navy almost black and catches the light; a matte sheet keeps the midnight blue deep and the golden lights soft.</li>
+<li><strong>3. Print the back on the reverse side.</strong> Every card in the collection shares the same postcard back. Flip the sheet, run it through again, and you have a card that is finished on both sides.</li>
+<li><strong>4. Give the ink a moment.</strong> On coated matte stock, let the sheet sit for a minute before you cut and fold, so the dark navy does not transfer.</li>
+</ul>
+
+<p>Then sign it, address it, and it is in the post the same evening. No shipping, no waiting, no &ldquo;estimated delivery&rdquo;. If you are printing several, one A4 sheet carries a single card with trim marks, so ten cards is ten sheets &mdash; a comfortable half-hour at the table, with a cup of tea.</p>
+
+<h2>A little colour and snow: the City Pop Christmas card</h2>
+
+<p>Not every Christmas card wants gold and lacquer. The second new release is the opposite in mood: <strong>City Pop Christmas &mdash; Snowy Holiday Plaza</strong>, a retro city square at night under a full moon. Snow is falling over a tall golden tree; the shop windows glow pink and blue; two figures walk away down the street. It is the 1980s city-pop record cover you would have found at the back of a record shop, printed as a card.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/07.jpg" alt="city pop christmas card snowy holiday plaza, retro christmas 5x7 card, printable christmas card night city, full moon christmas tree">
+<figcaption>City Pop Christmas &mdash; Snowy Holiday Plaza. One card, $2.99, with &ldquo;Merry Christmas&rdquo; written in white script against the night sky.</figcaption>
+</figure>
+
+<p>It is one card rather than a set, and it is the most flexible file in the shop: 5 &times; 7 in, 4 &times; 6 in, A6, and an A4 or US Letter sheet with trim marks, as PDF and JPG, front and back, at 300 DPI. It suits a younger crowd, a friend who loves the 1980s, or anyone whose wall has more neon than nativity.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/08.jpg" alt="what you get city pop christmas card, 5x7 4x6 a6 sizes, a4 us letter print sheet, printable pdf jpg card">
+<figcaption>The City Pop Christmas card on its own: 5 &times; 7, 4 &times; 6 and A6 sizes, plus the A4 / US Letter full sheet with trim marks.</figcaption>
+</figure>
+
+<p>If you want a set in the same spirit, the <a href="https://www.etsy.com/listing/4632137521">Christmas Postcards, Set of 18</a> gathers eighteen 5 &times; 7 designs in six holiday styles &mdash; botanical, tartan, oil painting, ink, classic, and the city pop snow. It is the one to pick if you send the same cards to a long list and want each one to feel a little different.</p>
+
+<figure>
+<img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/09.jpg" alt="18 christmas postcards printable, botanical tartan oil ink styles, vintage holiday card set, 5x7 christmas postcards">
+<figcaption>Christmas Postcards, Set of 18 &mdash; eighteen designs in six holiday styles, to print at 5 &times; 7 in.</figcaption>
+</figure>
+
+<h2>Try it first: the free printable Christmas card on Gumroad</h2>
+
+<p>If you are not sure your printer will do the navy justice, print one first. We put the City Pop Christmas card &mdash; Snowy Holiday Plaza &mdash; on Gumroad as a <strong>free sample</strong>: one 5 &times; 7 inch card, PDF and JPG at 300 DPI, for $0. Inside the download is also a short thank-you note with a private 20% code for the <a href="https://www.etsy.com/shop/RoraNote">RoraNote shop</a>. You only need an email at checkout.</p>
+
+<h2>This week&rsquo;s offer at RoraNote</h2>
+
+<p>Until <strong>25 December 2026</strong>, Etsy takes <strong>25% off any two items</strong> and <strong>30% off any three or more items</strong> in the shop, automatically at checkout &mdash; mix a Set of 20 with a City Pop card, or pick up several single cards. If you are buying just one item, the code <strong>XMASGIFT20</strong> takes 20% off through <strong>31 December 2026</strong>. Etsy applies the best single offer at checkout, so you do not have to work out which one to use: the discount shows up on its own.</p>
+
+<p>One last practical thought. A card printed at home tonight does not have to look like a card printed at home. Print at 100%, use a decent matte card stock, let the ink sit for a minute, and no one who receives it will ask where it came from &mdash; which is, more or less, the point of a Christmas card. Print the ones that matter, write them while the snow is still forecast, and enjoy the last week of the year.</p>
+
+<div class="summary">
+<h2>In short</h2>
+<ul>
+<li><strong>Sacred Christmas Najeon cards:</strong> 20 mother-of-pearl designs in two greetings (Merry Christmas, or Merry Christmas &amp; Happy New Year) &mdash; single $2.99, Set of 10 $6.99, Set of 20 $10.99 on Etsy.</li>
+<li><strong>Print in 5 minutes:</strong> print at 100% actual size on 250&ndash;300 gsm matte card stock, front and back; 5 &times; 7 in PDF, A4 and US Letter sheets, 300 DPI JPGs included.</li>
+<li><strong>City Pop Christmas</strong> (Snowy Holiday Plaza) is $2.99, and the first one is free as a 5 &times; 7 PDF + JPG sample on Gumroad.</li>
+<li><strong>This week:</strong> 25% off 2 items, 30% off 3 or more until 25 December; code XMASGIFT20 takes 20% off through 31 December 2026 on Etsy.</li>
+</ul>
+</div>
+
+<div class="promo">
+<a class="pimg" href="https://www.etsy.com/listing/4643185141"><img width="1400" height="1400" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/10.jpg" alt="sacred christmas cards set of 10 printable, najeon madonna and child cards, mother of pearl christmas cards, 5x7 printable postcards"></a>
+<p class="copy">The Sacred Christmas Najeon collection, from our own print room</p>
+<p class="items">Printable 5 &times; 7 in cards, front &amp; back &middot; 300 DPI PDF and JPG &middot; A4 and US Letter sheets with trim marks &middot; instant digital download &middot; single card $2.99 &middot; Set of 10 $6.99 &middot; Set of 20 $10.99</p>
+<p class="links">
+<a href="https://www.etsy.com/listing/4643185141">Set of 20 &middot; Merry Christmas</a> &middot;
+<a href="https://www.etsy.com/listing/4643175078">Set of 20 &middot; Merry Christmas &amp; Happy New Year</a> &middot;
+<a href="https://www.etsy.com/listing/4643188245">Set of 10 &middot; Merry Christmas</a> &middot;
+<a href="https://www.etsy.com/listing/4643190279">Set of 10 &middot; Merry Christmas &amp; Happy New Year</a> &middot;
+<a href="https://www.etsy.com/listing/4643066227">City Pop Christmas card</a> &middot;
+<a href="https://www.etsy.com/listing/4632137521">Christmas Postcards, Set of 18</a>
+</p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote">See the Christmas collection</a>
+</div>
+
+<figure class="lead">
+  <a href="https://roranote.gumroad.com/l/free-holiday-gift" target="_blank" rel="noopener">
+    <img width="1200" height="675" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/xmas-lastminute/lead-free-sample.jpg" alt="free printable christmas card sample, city pop christmas gift, gumroad free card pdf, 5x7 free holiday card">
+  </a>
+  <figcaption>Free sample &mdash; the City Pop Christmas card, Snowy Holiday Plaza, as a 5 &times; 7 PDF and JPG on Gumroad. $0, and a 20% code for the Etsy shop inside.</figcaption>
+</figure>
+
+<p class="foot">RoraNote Home &amp; Wall Art is the print room behind the RoraNote shop on Etsy. The artwork in this article is AI-assisted and finished, typeset and checked by hand in the RoraNote studio; no other brand&rsquo;s designs are copied or referenced. Printing notes are general guidance for home printers and card stock, and may need adjusting for your printer and paper. Prices, sizes and the discount shown here are as listed on 18 December 2026; the live price and current offer are shown on each listing at the time you open it.</p>
+
+</div></div>
