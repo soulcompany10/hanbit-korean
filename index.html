@@ -14,7 +14,10 @@
 <meta property="og:url" content="https://soulcompany10.github.io/hanbit-korean/">
 <meta property="og:image" content="https://soulcompany10.github.io/hanbit-korean/assets/hanbit-korean-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2c4e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23fbf7ef' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/hanbit-favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/hanbit-favicon-192.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/hanbit-favicon-180.png">
 <style>
   :root{
     --navy:#1b2c4e;
@@ -61,17 +64,19 @@
     border-bottom:1px solid var(--line);
   }
   .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
-  .brand{display:flex;align-items:baseline;gap:10px}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand-logo{width:44px;height:44px;flex:none;object-fit:contain;display:block}
+  .brand-name{display:flex;align-items:baseline;gap:10px}
   .brand strong{
     font-family:var(--serif);font-weight:400;font-size:1.15rem;
-    letter-spacing:.16em;text-transform:uppercase;color:var(--navy);
+    letter-spacing:.16em;text-transform:uppercase;color:var(--navy);white-space:nowrap;
   }
-  .brand span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
+  .brand-name span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
   .nav{display:flex;align-items:center;gap:26px}
   .nav a{font-size:.9rem;color:var(--muted)}
   .nav a:hover{color:var(--navy)}
   .nav .pill{
-    display:inline-flex;align-items:center;gap:8px;
+    display:inline-flex;align-items:center;gap:8px;white-space:nowrap;
     border:1px solid var(--navy);border-radius:999px;
     padding:7px 15px;font-size:.85rem;color:var(--navy);font-weight:600;
   }
@@ -222,6 +227,7 @@
   /* footer */
   .site-footer{background:var(--cream-2);border-top:1px solid var(--line);padding:48px 0 56px}
   .footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start}
+  .site-footer .brand-logo{width:36px;height:36px}
   .footer-top p{margin:8px 0 0;font-size:.9rem;color:var(--muted);max-width:46ch}
   .footer-links{display:flex;flex-wrap:wrap;gap:20px;font-size:.9rem}
   .footer-links a{color:var(--muted)}
@@ -242,14 +248,29 @@
     .launch{grid-template-columns:1fr;gap:26px}
     .frontmatter{grid-template-columns:repeat(2,1fr)}
   }
+  @media (max-width:1040px){
+    .site-header .wrap{gap:12px}
+    .brand-name span{display:none}
+    .nav{gap:14px}
+    .nav a{font-size:.85rem;white-space:nowrap}
+    .nav .pill{padding:6px 12px;font-size:.8rem}
+    .nav a[href="#everyday"]{display:none}
+  }
+  @media (max-width:720px){
+    .nav a:not(.pill){display:none}
+  }
   @media (max-width:640px){
     body{font-size:16px}
     .nav a:not(.pill){display:none}
-    .nav .pill{padding:6px 13px;font-size:.8rem}
-    .site-header .wrap{height:60px;padding:0 18px}
+    .nav{gap:12px}
+    .nav .pill{padding:6px 11px;font-size:.78rem}
+    .site-header .wrap{height:60px;padding:0 18px;gap:10px}
     .wrap{padding:0 18px}
-    .brand strong{font-size:1rem;letter-spacing:.12em}
-    .brand span{display:none}
+    .brand{gap:8px}
+    .brand-logo{width:32px;height:32px}
+    .brand strong{font-size:.95rem;letter-spacing:.08em}
+    .brand-name span{display:none}
+    .site-footer .brand-logo{width:30px;height:30px}
     .units{grid-template-columns:1fr}
     .blocks{grid-template-columns:1fr;gap:10px}
     .blocks .block{display:flex;align-items:baseline;gap:12px;padding:10px 14px}
@@ -258,6 +279,12 @@
     .price .now{font-size:2.1rem}
     .hero-cta .btn{width:100%}
     .frontmatter{grid-template-columns:1fr 1fr;gap:12px 18px}
+  }
+  @media (max-width:360px){
+    .brand{gap:6px}
+    .brand-logo{width:28px;height:28px}
+    .brand strong{font-size:.82rem;letter-spacing:.05em}
+    .nav .pill{padding:5px 9px;font-size:.7rem}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -285,7 +312,8 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Hanbit Korean, back to top">
-      <strong>Hanbit Korean</strong><span>Workbook 01</span>
+      <img class="brand-logo" src="assets/hanbit-logo.png" width="44" height="44" alt="Hanbit Korean logo">
+      <span class="brand-name"><strong>Hanbit Korean</strong><span>Workbook 01</span></span>
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#inside">Inside</a>
@@ -539,7 +567,10 @@
   <div class="wrap">
     <div class="footer-top">
       <div>
-        <a class="brand" href="#top"><strong>Hanbit Korean</strong></a>
+        <a class="brand" href="#top" aria-label="Hanbit Korean">
+          <img class="brand-logo" src="assets/hanbit-logo.png" width="36" height="36" alt="">
+          <strong>Hanbit Korean</strong>
+        </a>
         <p>Korean learning materials written by a Korean language teacher. Small books that explain the why, not just the what.</p>
       </div>
       <div class="footer-links">
