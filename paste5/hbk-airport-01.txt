@@ -1,0 +1,250 @@
+<style>
+.hbk{--ink:#241f1c;--muted:#6b6259;--line:#e7ddce;--accent:#b5432f;--accent2:#2c6b5f;--soft:#f8efe6;
+ background:#fdfbf6;color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ line-height:1.74;font-size:18px;letter-spacing:.005em}
+.hbk .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.hbk header.site{border-bottom:3px solid var(--accent);padding:14px 0 12px;margin-bottom:22px}
+.hbk .brand{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.hbk .brand span{display:block;font-weight:500;font-size:12px;letter-spacing:.12em;color:var(--muted);margin-top:6px;text-transform:none}
+.hbk p{margin:0 0 1.05em}
+.hbk .meta{font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.04em;color:var(--muted);margin-bottom:16px}
+.hbk .disclaimer{font-size:14.5px;line-height:1.65;color:#5d564e;background:#f6f1e8;border-left:3px solid var(--line);padding:14px 16px;margin:0 0 30px}
+.hbk h2{font-size:27px;line-height:1.28;margin:46px 0 14px;font-weight:700;color:#1d1916}
+.hbk h3{font-size:20px;margin:32px 0 10px;font-weight:700;color:var(--accent2)}
+.hbk a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hbk strong{font-weight:700;color:#1a1613}
+.hbk em{font-style:italic;color:#3d3730}
+.hbk .quick{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:0 0 34px;border:1px solid #efe2d2}
+.hbk .quick h2{margin:0 0 .5em;font-size:22px;color:var(--accent)}
+.hbk .quick ol{margin:0;padding-left:1.25em}
+.hbk .quick li{margin:.45em 0;font-size:17px}
+.hbk figure{margin:28px 0 34px}
+.hbk figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(36,31,28,.10)}
+.hbk figcaption{font-size:14px;line-height:1.6;color:var(--muted);margin-top:9px}
+.hbk .phrase{border-left:4px solid var(--accent);background:#fff;padding:16px 20px 14px;margin:22px 0 26px;border-radius:0 10px 10px 0;box-shadow:0 1px 0 rgba(36,31,28,.06)}
+.hbk .phrase .kr{font-size:24px;font-weight:700;line-height:1.35;color:#1a1613}
+.hbk .phrase .ro{font-family:"Helvetica Neue",Arial,sans-serif;font-size:15px;letter-spacing:.03em;color:var(--accent2);margin-top:4px}
+.hbk .phrase .en{font-size:15.5px;line-height:1.6;color:#4a443d;margin-top:8px}
+.hbk .tw{overflow-x:auto;margin:24px 0 26px}
+.hbk table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5}
+.hbk th{background:var(--accent2);color:#fff;text-align:left;padding:10px 12px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.hbk td{border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top}
+.hbk tr:nth-child(even) td{background:#faf6ef}
+.hbk td .ro{display:block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12.5px;color:var(--muted);margin-top:2px}
+.hbk .steps{padding-left:1.25em;margin:20px 0 26px}
+.hbk .steps li{margin:.6em 0}
+.hbk .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#fcf7f0;text-align:center}
+.hbk .promo a.pimg{display:block}
+.hbk .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.hbk .promo .copy{font-family:"Helvetica Neue",Arial,sans-serif;font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:700;color:#3a2420}
+.hbk .promo .items{font-size:14.5px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hbk .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;font-family:'Helvetica Neue',Arial,sans-serif}
+.hbk .promo .links a{color:var(--accent2);text-decoration:underline}
+.hbk .promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;padding:12px 26px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hbk .faq p{border-top:1px solid var(--line);padding-top:14px}
+.hbk .summary{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px;border:1px solid #efe2d2}
+.hbk .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:21px;color:var(--accent)}
+.hbk .summary ul{margin:0;padding-left:1.15em;font-size:16.5px}
+.hbk .summary li{margin:.4em 0}
+.hbk .foot{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.hbk{font-size:17px}.hbk h2{font-size:23px}.hbk .phrase .kr{font-size:21px}.hbk table{font-size:14px}}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hbk"><div class="wrap">
+<header class="site"><div class="brand">Hanbit Korean <span>Twelve sentences for the check-in desk, the gate and the duty-free pickup counter at Incheon</span></div></header>
+
+<p class="meta">Updated 19 December 2026 &middot; 12 min read &middot; Incheon Airport Terminal 2 &middot; 12 phrases with romanisation &middot; terminal, baggage and duty-free rules checked December 2026 &middot; for travel in January&ndash;March 2027</p>
+<p class="disclaimer">This is an independent language and practical guide, not a promotion. No airline, airport, duty-free operator or app named here paid for a mention. Terminal rows, baggage limits, check-in clocks and duty-free rules are the figures published in December 2026 &mdash; Incheon International Airport Corporation's check-in layout notice of 14 December 2026, Korean Air's own baggage and check-in pages checked in November&ndash;December 2026, Korea's traveller-goods rules under Article 48 of the Enforcement Rule of the Customs Act (in force 31 July 2026), the Airport Railroad's fare page and the operators' pickup notices &mdash; and they change, so treat every number as a December 2026 snapshot and confirm it on your booking. Korean is written in Hangul with a romanisation for reading aloud, in the polite -요 form a customer uses with staff. Every phrase is written for this guide.</p>
+
+<p class="lede">The map of Incheon Terminal 2 changed twice in eleven months. On <strong>14 January 2026</strong> the last Asiana flights left Terminal 1 and moved east to T2. On <strong>17 December 2026</strong>, two days ago, the integrated Korean Air&ndash;Asiana airline began operating, Asiana's OZ flight numbers became KE numbers, and T2's check-in counters were split by cabin and by route: premium, elite and assisted passengers at rows A&ndash;D on the Hall 1 side; economy to the Americas, Southeast Asia and China at D and F; economy to Japan, Oceania, Europe and other Northeast Asia at <strong>G to J</strong> on the Hall 2 side. There is no row I. If you learned the airport from a 2025 blog post, you learned a different airport.</p>
+
+<p class="lede">What has not changed is the language of the counter. A check-in agent asks three things &mdash; destination, how many people, window or aisle &mdash; and then points at a scale. A security officer points at your laptop. A duty-free clerk asks for your order number and your boarding pass. This guide is the airport in three parts: the desk, the gate, and the pickup counter after immigration, with the December 2026 arithmetic for each, and then the twelve sentences that carry you through all three.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/01.jpg" alt="Incheon Airport departures hall, check-in counters, Terminal 2, morning travellers">
+<figcaption>The departures hall looks the same from the door, but the rows under the signs were reassigned on 17 December 2026. Read the overhead sign by route before you join a queue, not after. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The airport in one page</h2>
+<ul>
+<li><strong>Terminal 2 rows, from 17 December 2026:</strong> First, Prestige, elite and assisted passengers at <strong>A&ndash;D</strong> near Departure Hall 1; economy to the <strong>Americas, Southeast Asia and China</strong> at <strong>D and F</strong>; economy to <strong>Japan, Oceania, Europe and other Northeast Asia</strong> at <strong>G, H and J</strong> near Hall 2. There is no row I. Hall 2 opened at 05:00 instead of 05:30 from 17 to 26 December.</li>
+<li><strong>The bag:</strong> Korean Air economy includes one 23 kg checked bag on most international routes, two 23 kg bags to and from the Americas on Standard, Flex and Premium (Saver has one), plus one carry-on of 55&times;40&times;20 cm and one personal item of 40&times;30&times;15 cm, <strong>10 kg in total</strong>. Every checked bag is capped at 158 cm in total and 32 kg.</li>
+<li><strong>The clocks:</strong> online check-in opens 48 hours before departure (24 hours for the US and Canada) and closes one hour before; the airport counter closes one hour before an international flight; boarding closes <strong>10 minutes</strong> before, shortened from 20 on 3 November 2026. Check-in counters open 2&ndash;3 hours before departure &mdash; arrive 2&frac12; hours ahead.</li>
+<li><strong>The allowance on return:</strong> US$800 of general goods per person; <strong>2 litres and US$400</strong> of alcohol, no bottle limit; 100 ml of perfume; one type of tobacco. Anything bought at Incheon's duty-free shops counts toward that US$800 when you bring it back.</li>
+<li><strong>The pickup:</strong> Terminal 2 duty-free pickup counters are on <strong>Level 2</strong>, one floor below the gate concourse: east near Gate 274, west near Gate 225, down the escalator opposite the Korean Traditional Culture Center. Lotte and Shilla open from 05:00 to the last flight; your voucher names your counter.</li>
+<li><strong>The train:</strong> AREX Express is <strong>13,000 won</strong>, 43 minutes from T1 and 51 from T2; the all-stop train is 4,750 won from T1 (5,350 from T2) and takes 59&ndash;66 minutes.</li>
+</ul>
+</div>
+
+<h2>Why the desk is harder than the app this winter</h2>
+
+<p>An app sells you a seat in four taps and never asks a question. The desk asks, and this month the answer depends on two things that did not matter last winter: <strong>the cabin on your ticket</strong> and <strong>the region you are flying to</strong>. Korean Air economy passengers to Japan, Oceania, Europe and other Northeast Asia points now check in on the east side of T2 at rows G, H and J, while its economy passengers to the Americas, Southeast Asia and China check in on the west side at D and F. Former Asiana passengers on the first group stay where Asiana was in January; former Asiana passengers on the second group walk to the other end of the building.</p>
+
+<p>Row D sits in both the premium zone and the Americas economy zone, and the airport's own layout does not say how the desks inside the row are divided. The airport expects the morning split between Halls 1 and 2 to fall from roughly 70:30 to 55:45, and says routing through the changed counters can cut six minutes from the walk to the gate. Six minutes is the same as the gap between boarding closing at 20 minutes and at 10.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/05.jpg" alt="airport flight information board, departure board, gate number, Incheon Airport">
+<figcaption>The board is the only list that matters once you are inside: row, then gate, then time. A gate can change after you pass security &mdash; check it again at the duty-free pickup counter. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p>The second change is the one that catches people after immigration. From 17 December the <strong>duty-free pickup counters in T2 were reassigned by airline and destination</strong>. Under Hyundai Duty Free's notice, a Korean Air economy passenger bound for the United States checks in on the west side at D or F and collects duty-free goods on the <strong>east</strong> side. Shilla Duty Free's notice of 2 December splits its counters the same day: west near Gate 225 for Korean Air routes to China, Vietnam, Thailand, the Philippines, Malaysia, Singapore, Indonesia, Cambodia, Myanmar, India, Nepal, Taiwan, Hong Kong and Macau (plus China Airlines, Xiamen Airlines and SAS), and east near Gate 274 for all other Korean Air routes, including the US. The two lists do not always line up, so the rule is simple: <strong>read the counter named on your voucher</strong>, not the gate nearest your seat.</p>
+
+<h2>Part 1 &mdash; the desk: check-in, bag and seat</h2>
+
+<p>Check-in opens two to three hours before departure at Incheon and the Korean Air counter closes <strong>one hour</strong> before an international flight. On an online check-in, the window is 48 hours to one hour before for most international routes, and 24 hours to one hour for the US and Canada. The four sentences below cover the whole conversation, from finding the row to paying for the extra kilos.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/02.jpg" alt="self check-in kiosk, airport kiosk, traveller suitcase, Incheon Airport check-in">
+<figcaption>A self check-in kiosk prints the boarding pass and, at some airports, the bag tag. Korean Air's self bag drop is available at selected airports only &mdash; check the booking page before you count on it. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>1. 대한항공 체크인 카운터가 어디예요?</strong> <em>Daehanhanggong chekeuin kaunteo-ga eodiyeyo?</em> &mdash; &ldquo;Where is the Korean Air check-in counter?&rdquo; <em>대한항공</em> (Daehanhanggong) is Korean Air; <em>체크인 카운터</em> is the check-in counter; <em>가 어디예요?</em> is the polite &ldquo;is where&rdquo;. Swap the first word for another airline and the sentence still works. At T2 the answer will be a letter and a hall &mdash; <em>2홀, G줄</em> (Hall 2, row G).</p>
+
+<p><strong>2. 이 항공편은 어느 카운터예요?</strong> <em>I hanggongpyeon-eun eoneu kaunteo-yeyo?</em> &mdash; &ldquo;Which counter is for this flight?&rdquo; <em>이 항공편</em> (this flight), <em>어느</em> (which). Show the agent your booking on the phone while you say it; the six-character booking reference on the screen is what they will type. If you are flying a former Asiana flight, the flight number is now a <strong>KE</strong> number &mdash; the booking reference stays the same.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/03.jpg" alt="passport, boarding pass, hand, airport gate, travel documents">
+<figcaption>Passport, boarding pass, booking reference. Photograph the pass before you put it away: the seat, the gate and the boarding time are the three numbers you will need again. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>3. 수하물 여기서 부치면 돼요?</strong> <em>Suhamul yeogiseo buchimyeon dwaeyo?</em> &mdash; &ldquo;Can I check my bag here?&rdquo; <em>수하물</em> (checked baggage) is the word on every sign in the hall; <em>부치면 돼요?</em> is &ldquo;is it all right to check it&rdquo;. A different question, smoothly phrased and worth knowing: <em>수하물을 부치고 싶어요</em> (I'd like to check a bag). At a self bag-drop kiosk the agent will just say <em>여기에 올려놓으세요</em> &mdash; put it here.</p>
+
+<p><strong>4. 초과 수하물은 얼마예요?</strong> <em>Chogwa suhamul-eun eolmayeyo?</em> &mdash; &ldquo;How much is excess baggage?&rdquo; <em>초과</em> (excess) appears on the scale display when a bag goes over. In Korean Air economy the limit is 23 kg a bag on most international routes and 158 cm in total dimension; to and from the Americas, Standard, Flex and Premium include two 23 kg bags, while Saver includes one. Ask this before you start moving things between bags. <em>무게 좀 봐 주세요</em> (please check the weight) is the sentence that gets a bag on the scale.</p>
+
+<figure>
+<img width="1152" height="864" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/04.jpg" alt="baggage scale, suitcase, check-in counter, baggage drop, airport">
+<figcaption>The scale is the one part of the desk that cannot be talked round. The carry-on is weighed as a total: one 55&times;40&times;20 cm bag plus a 40&times;30&times;15 cm personal item, 10 kg together in economy. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The arithmetic: the terminal, the train and the allowance</h2>
+
+<table>
+<tr><th>Terminal 2 check-in (from 17 December 2026)</th><th>Rows</th><th>Side</th></tr>
+<tr><td>First, Prestige, elite members (incl. Morning Calm), passengers needing assistance</td><td><strong>A&ndash;D</strong></td><td>Hall 1 (west)</td></tr>
+<tr><td>Economy &mdash; Americas, Southeast Asia, China</td><td><strong>D and F</strong></td><td>Hall 1 (west)</td></tr>
+<tr><td>Economy &mdash; Japan, Oceania, Europe, other Northeast Asia</td><td><strong>G, H, J</strong></td><td>Hall 2 (east)</td></tr>
+<tr><td>Foreign carriers</td><td>E, M, N</td><td>both ends</td></tr>
+<tr><td>Jin Air, Air Seoul, Air Busan</td><td>K, L</td><td>east</td></tr>
+</table>
+
+<p>T2 has no row I, so &ldquo;G to J&rdquo; means three rows: G, H and J. Hall 2 opened at 5:00 a.m. instead of 5:30 from 17 to 26 December as a precaution during the airline integration. Row D is shared between the premium zone and the Americas economy zone; if the overhead sign is not clear, ask with sentence 2 before you queue.</p>
+
+<table>
+<tr><th>Airport Railroad (AREX) to Seoul Station</th><th>Time</th><th>Adult fare</th><th>What it is</th></tr>
+<tr><td><strong>Express</strong> (직통열차)</td><td>43 min from T1 &middot; 51 min from T2</td><td><strong>13,000 won</strong> (child 9,500; regular fare 18,500 / 19,100)</td><td>Non-stop, reserved seat, separate ticket, free Wi-Fi</td></tr>
+<tr><td><strong>All-stop</strong> (일반열차)</td><td>59 min from T1 &middot; 66 min from T2</td><td><strong>4,750 won</strong> from T1 &middot; <strong>5,350 won</strong> from T2 (transit card)</td><td>Stops at Gimpo Airport, Hongik Univ., Gongdeok and more; no seat reservation</td></tr>
+</table>
+
+<p>The Express runs about 26 trains a day in each direction and was raised to 56 a day from 23 October 2026, with the extra trains between 11:00 and 18:00. In September the 15:00&ndash;16:00 departures from the airport were nearly 99% full, so book the Express ahead if you land in the afternoon. The all-stop train costs roughly a third of the Express and takes about sixteen minutes longer from T1 &mdash; the trade is yours to make.</p>
+
+<table>
+<tr><th>Bringing goods into Korea (per person, rules in force December 2026)</th><th>Limit</th></tr>
+<tr><td>General goods &mdash; clothes, electronics, cosmetics, gifts, duty-free bought on departure</td><td><strong>US$800</strong> in total taxable value</td></tr>
+<tr><td>Alcohol</td><td><strong>2 litres and US$400</strong> in total &mdash; no bottle limit since 21 March 2025; both limits apply at once</td></tr>
+<tr><td>Perfume</td><td>100 ml</td></tr>
+<tr><td>Tobacco</td><td>One type only: 200 cigarettes, 50 cigars, 200 heated sticks, 20 ml nicotine liquid, 110 g other e-cigarette product, or 250 g other tobacco</td></tr>
+<tr><td>Travellers under 19</td><td>No alcohol or tobacco allowance</td></tr>
+</table>
+
+<p>Two details catch people out. The alcohol limit is volume <em>and</em> price: three 700 ml bottles come to 2.1 litres and are over even if they are cheap, and one 700 ml bottle costing more than US$400 is over even though it is under 2 litres. And the US$800 does not count alcohol, tobacco or perfume in either direction &mdash; a bottle of whisky does not eat into your US$800, and US$800 of shopping does not shrink your whisky allowance. If you have nothing to declare there is no form since May 2023: you walk through the lane marked nothing to declare.</p>
+
+<figure>
+<img width="1152" height="864" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/08.jpg" alt="duty free pickup counter, airport pickup desk, sealed shopping bag, Incheon Terminal 2">
+<figcaption>The pickup counter is not the shop. Shops close in the evening; the pickup desks open from the first flight to the last &mdash; and in T2 they sit one floor below the concourse. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Part 2 &mdash; the gate: security, immigration, the walk</h2>
+
+<p>Terminal 2 is long. The gates run from 225 to 291 on two wings, and the walk from the check-in hall to a far gate is the reason boarding now closes at ten minutes rather than twenty. After immigration, the duty-free zone is on the same floor as the gates; the pickup counters for everything you ordered online are one floor down.</p>
+
+<figure>
+<img width="1248" height="832" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/06.jpg" alt="airport immigration queue, security checkpoint, passport control, Incheon Airport">
+<figcaption>Immigration comes before duty-free pickup, and the pickup comes before the gate. Give yourself a buffer on the east wing: Gate 274's pickup counter is at the far end of the concourse. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>5. 탑승구가 몇 번이에요?</strong> <em>Tabseunggu-ga myeot beon-ieyo?</em> &mdash; &ldquo;What number is the gate?&rdquo; <em>탑승구</em> (gate) appears on every overhead sign; <em>몇 번</em> (what number) is the same phrase that works for platforms, buses and counters.</p>
+
+<p><strong>6. 탑승구까지 얼마나 걸려요?</strong> <em>Tabseunggu-kkaji eolmana geollyeoyo?</em> &mdash; &ldquo;How long does it take to the gate?&rdquo; The answer is usually in minutes: <em>10분쯤 걸려요</em> (about ten minutes). Add the gate number: <em>274번 탑승구까지</em>.</p>
+
+<p><strong>7. 출국 심사는 어디서 해요?</strong> <em>Chulguk simsa-neun eodiseo haeyo?</em> &mdash; &ldquo;Where do I go through departure immigration?&rdquo; <em>출국 심사</em> (departure screening) is the phrase on the signs at T2; <em>입국 심사</em> (ipguk simsa) is the one you meet on arrival.</p>
+
+<p><strong>8. 노트북을 꺼내야 돼요?</strong> <em>Noteubuk-eul kkeonaeya dwaeyo?</em> &mdash; &ldquo;Do I need to take my laptop out?&rdquo; <em>꺼내야 돼요</em> (must I take it out) works for laptops, liquids, belts and anything else the officer is pointing at. If you only learn one sentence for security, learn this one: it is a yes-or-no question and the officer will answer with a nod or <em>네</em>.</p>
+
+<h2>Part 3 &mdash; duty-free pickup, the refund, and the bag that did not come</h2>
+
+<p>Duty-free shops at Incheon run on the gate concourse, but an order placed online or in the city is collected at the <strong>면세품 인도장</strong> (myensepum indojang), the pickup counter inside the departure area. In Terminal 2 the counters moved on 14 January 2026 to <strong>Level 2</strong>, one floor below the Level 3 concourse: take the escalator opposite the Korean Traditional Culture Center, down to the east counter near Gate 274 or the west counter near Gate 225. All four operators &mdash; Lotte, Shilla, Shinsegae and Hyundai &mdash; share that lower hall, so a split order no longer means walking the terminal twice. The airport's facility listing still shows the floor above, and some older guides still show Level 4 near Gate 252; both describe the building position, not the counter.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/07.jpg" alt="airport duty free shop, perfume shelves, cosmetics, Incheon Airport shopping">
+<figcaption>The shop and the pickup are two different stops: shops run from 06:30 to 21:30, while Lotte and Shilla pickup counters open from 05:00 until the last flight. A 22:00 flight still has a counter; a 03:00 one may not. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>9. 면세품 인도장이 어디예요?</strong> <em>Myensepum indojang-i eodiyeyo?</em> &mdash; &ldquo;Where is the duty-free pickup counter?&rdquo; <em>면세품</em> (duty-free goods) + <em>인도장</em> (handover counter). The blue sign on Level 3 reads <em>면세품 인도장 &middot; Duty Free Pick up</em> and points down the escalator.</p>
+
+<p><strong>10. 이 주문 여기서 받는 거 맞아요?</strong> <em>I jumun yeogiseo banneun geo majayo?</em> &mdash; &ldquo;Is this the right place to collect this order?&rdquo; <em>주문</em> (order), <em>맞아요?</em> (is it right?) turns any statement into a check. Have your passport, boarding pass and the order number open on the phone; the clerk will ask <em>여권 주세요</em> (passport, please).</p>
+
+<p><strong>11. 세금 환급은 어디서 해요?</strong> <em>Segum hwangeup-eun eodiseo haeyo?</em> &mdash; &ldquo;Where do I get the tax refund?&rdquo; <em>세금 환급</em> (tax refund) is printed in English on the kiosks as <em>Tax Refund</em>. The minimum purchase is <strong>15,000 won</strong> per shop (cut from 30,000 on 1 January 2024), the goods must leave Korea within three months, and customs must see them before the bag goes on the belt: in T2 use the 24-hour kiosk in the check-in hall near counters F and G <em>before</em> you check in. After security the kiosks near Gate 250 and Gate 253 are open round the clock and the staffed counter runs 07:00&ndash;21:30. An in-store immediate refund covers a single transaction under 1 million won and 5 million won in total.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/hbk-airport/09.jpg" alt="airport express train, AREX platform, Seoul Station, night platform, airport railroad">
+<figcaption>From the arrivals hall to Seoul Station: 13,000 won and 43 minutes on the Express from T1, or 4,750 won and 59 minutes on the all-stop train. From T2, add eight minutes and 600 won. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>12. 가방이 안 나왔어요.</strong> <em>Gabang-i an nawasseoyo.</em> &mdash; &ldquo;My bag hasn't come out.&rdquo; This is the arrival sentence, said at the airline's baggage service desk beside the carousels before you leave the hall. <em>안 나왔어요</em> (did not come out) is the same shape as &ldquo;my phone didn't arrive&rdquo;: <em>휴대폰이 안 나왔어요</em>. Have the baggage tag number from the sticker on your boarding pass ready; that number is what the desk searches first.</p>
+
+<aside class="promo">
+<p class="copy">📘 The same sentences, on paper, for the counter.</p>
+<p class="items">At <strong>Hanbit Korean</strong> we put the practical sentences into printable sheets you can keep in a bag: the 100-phrase everyday set, the travel survival set and the Korean-for-daily-life set, each with Hangul, romanisation and the situation it belongs to. The airport sentences above are the same register &mdash; short, polite, aimed at a person behind a desk who is about to ask you how many people and whether you want a window.</p>
+<p class="links"><a href="https://hanbitkorean.gumroad.com/" target="_blank" rel="noopener">hanbitkorean.gumroad.com</a></p>
+<a class="btn" href="https://hanbitkorean.gumroad.com/" target="_blank" rel="noopener">Browse the printable sets &rarr;</a>
+</aside>
+
+<h2>Questions readers send before they fly</h2>
+<dl class="faq">
+<dt>I booked Asiana. Do I go to Terminal 1?</dt>
+<dd>No. Asiana has operated its Incheon international flights from Terminal 2 since 14 January 2026, and from departures on 17 December 2026 its flights carry Korean Air flight numbers. Go to T2 and find the row for your cabin and destination: A&ndash;D for premium, elite and assisted; D and F for economy to the Americas, Southeast Asia and China; G, H and J for economy to Japan, Oceania, Europe and other Northeast Asia. Your six-character booking reference does not change.</dd>
+<dt>How early should I be at Incheon?</dt>
+<dd>Check-in counters open two to three hours before departure. Korean Air's airport counter closes 60 minutes before an international flight, online check-in closes 60 minutes before, and boarding closes 10 minutes before. Two and a half hours is a sane arrival for the morning peak, and longer if you have a bag to claim a tax refund on.</dd>
+<dt>Does duty-free bought at Incheon count toward the US$800?</dt>
+<dd>Yes. The general-goods allowance covers things bought abroad, gifts received and things bought at a Korean duty-free shop on the way out. Alcohol, tobacco and perfume sit outside the US$800 with their own limits &mdash; 2 litres and US$400 for alcohol, 100 ml perfume, one type of tobacco.</dd>
+<dt>Where do I pick up duty free in Terminal 2?</dt>
+<dd>Level 2, one floor below the concourse: east near Gate 274, west near Gate 225, down the escalator opposite the Korean Traditional Culture Center. Lotte and Shilla counters open from 05:00 to the last flight; the airport listing says round the clock. Since 17 December the counters are assigned by airline and destination, so check the counter named on your voucher &mdash; a US-bound Korean Air economy passenger checks in on the west side but collects on the east.</dd>
+<dt>Can I bring three bottles of liquor if they total under 2 litres?</dt>
+<dd>Yes. The two-bottle cap on alcohol was deleted on 21 March 2025; only total volume (2 litres) and total price (US$400) remain. Three 700 ml bottles total 2.1 litres and are over; four 500 ml bottles total 2 litres and pass if they cost US$400 or less. Alcohol sits outside the US$800 either way.</dd>
+<dt>What do I say if my bag doesn't arrive?</dt>
+<dd>Go to the airline's baggage service desk in the arrivals hall before you leave and say <em>가방이 안 나왔어요</em> (gabang-i an nawasseoyo &mdash; my bag hasn't come out). Give the baggage tag number from the sticker on your boarding pass and your contact address in Korea. The desk opens the search with the tag number, not the colour of the suitcase.</dd>
+</dl>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li>Incheon Terminal 2 was reshuffled on <strong>17 December 2026</strong>: A&ndash;D for premium, elite and assisted; <strong>D and F</strong> for economy to the Americas, Southeast Asia and China; <strong>G, H and J</strong> for Japan, Oceania, Europe and other Northeast Asia. No row I.</li>
+<li>Korean Air economy: <strong>1 &times; 23 kg</strong> checked on most international routes (2 to the Americas on Standard, Flex, Premium), carry-on 10 kg total; counter closes <strong>60 minutes</strong> before, boarding closes <strong>10 minutes</strong> before.</li>
+<li>Bringing it home: <strong>US$800</strong> general goods, <strong>2 L and US$400</strong> alcohol with no bottle limit, 100 ml perfume, one tobacco type &mdash; duty-free bought at departure counts inside the US$800.</li>
+<li>T2 duty-free pickup is on <strong>Level 2</strong>, east near Gate 274 or west near Gate 225; from 05:00 to the last flight, assigned by airline and destination on your voucher; the tax-refund kiosk is in the check-in hall near counters F and G, <strong>15,000 won</strong> minimum.</li>
+<li>AREX to Seoul Station: Express <strong>13,000 won</strong>, 43 min from T1 / 51 from T2; all-stop 4,750 / 5,350 won, 59 / 66 min.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 19 December 2026. Terminal 2 check-in layout: Incheon International Airport Corporation notice of 14 December 2026 on the integrated airline's launch of 17 December 2026, as reported 14&ndash;15 December 2026, and the airport's check-in-counter guidance. Baggage and check-in clocks: Korean Air's baggage and check-in pages checked November&ndash;December 2026 and the airline's 3 November 2026 update to boarding and carry-on rules. Duty-free pickup and hours: Incheon Airport's duty-free facility listing, the operators' pickup notices (Hyundai, Shilla 2 December 2026) and operator guides checked 8&ndash;18 December 2026. Customs allowance: Article 48 of the Enforcement Rule of the Customs Act, in force 31 July 2026, and the Korea Customs Service traveller-goods guidance checked December 2026. Tax refund: Korea Tourism Organization's tax-refund guidance and Incheon Airport Customs' refund procedure, checked November&ndash;December 2026. Airport Railroad: the AREX fare and service pages checked 2026. Nothing here was paid for; the printable shop linked above is our own. Photographs are original images generated for this guide.</footer>
+</div></div>
