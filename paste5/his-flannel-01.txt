@@ -1,0 +1,222 @@
+<style>
+.hie.hie{
+  --ink:#16181c; --muted:#5f6670; --line:#e3e6ea; --bg:#ffffff;
+  --accent:#22303f; --accent-soft:#eef1f4; --khaki:#5c5b46; --sand:#f4f4f1;
+}
+.hie.hie *{box-sizing:border-box}
+.hie.hie{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.8;
+  letter-spacing:.004em;overflow-wrap:break-word;padding:0 4px}
+.hie.hie h1{font-size:2.05em;line-height:1.24;letter-spacing:-.018em;margin:.1em 0 .45em;font-weight:800}
+.hie.hie h2{font-size:1.42em;line-height:1.32;margin:2.3em 0 .6em;padding-top:.4em;border-top:2px solid var(--ink);font-weight:800;letter-spacing:-.01em}
+.hie.hie h3{font-size:1.04em;letter-spacing:.04em;margin:1.9em 0 .45em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.hie.hie p{margin:1.02em 0}
+.hie.hie ul,.hie.hie ol{padding-left:1.3em;margin:1em 0}
+.hie.hie li{margin:.4em 0}
+.hie.hie a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hie.hie strong{font-weight:700;color:#1a56db}
+.hie.hie .meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.hie.hie .lede{font-size:1.1em;line-height:1.72;color:#2a2f36}
+.hie.hie .quick{background:var(--accent-soft);border-radius:12px;padding:20px 24px;margin:26px 0 30px}
+.hie.hie .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:.95em;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .quick ul{margin:.2em 0 0}
+.hie.hie .quick li{font-size:.96em}
+.hie.hie figure{margin:28px 0 30px}
+.hie.hie figure img{width:100%;height:auto;border-radius:10px;display:block}
+.hie.hie figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin-top:8px}
+.hie.hie .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:10px}
+.hie.hie table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.hie.hie th{background:var(--sand);text-align:left;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hie.hie td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hie.hie tr:last-child td{border-bottom:0}
+.hie.hie .tnote{font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hie.hie .item{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0;background:#fcfcfb}
+.hie.hie .item h3{margin:.05em 0 .35em}
+.hie.hie .item p{margin:.35em 0}
+.hie.hie .price{font-size:14.5px;color:var(--muted)}
+.hie.hie .callout{border-left:4px solid var(--khaki);background:#f6f6f2;border-radius:0 10px 10px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hie.hie .faq dt{font-weight:800;margin-top:1.3em;font-size:16.5px}
+.hie.hie .faq dd{margin:.35em 0 0;color:#2b3138}
+.hie.hie footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:640px){
+  .hie.hie{font-size:16.5px}
+  .hie.hie h1{font-size:1.66em}
+  .hie.hie h2{font-size:1.26em}
+}
+
+.hie.hie .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:14px;background:#f7f8fa;text-align:center}
+.hie.hie .promo a.pimg{display:block}
+.hie.hie .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.hie.hie .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#1a2230}
+.hie.hie .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hie.hie .promo .btn{display:inline-block;background:#1a56db;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hie.hie .summary{background:var(--accent-soft);border-radius:12px;padding:20px 24px 22px;margin:42px 0 8px}
+.hie.hie .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:.95em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hie.hie .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hie"><div class="wrap">
+<header class="site"><div class="brand">His Style Edit <span>Four flannel shirts for the cold stretch of January and February 2027: cloth weight, fit and cost per wear</span></div></header>
+
+<p class="meta">Updated 20 December 2026 &middot; 7 min read &middot; Flannel and brushed-cotton shirts for the coldest weeks &middot; Men 25&ndash;44 &middot; January to February 2027 &middot; US prices checked December 2026 &middot; six shirts, three weights, one arithmetic</p>
+<p class="disclaimer">This is an independent shopping guide, not a promotion. No brand named here paid for a placement or supplied a product. Prices, fabric weights, compositions, size ranges and review counts are the retailers' own published US figures as shown in December 2026 &mdash; they change with each markdown, and a sale price today may be list price tomorrow, so check the product page before you pay. Affiliate disclosure: this page links to our own printable shop, RoraNote; if you buy through it we earn a small commission at no extra cost to you. We have not worn every shirt in this piece; what follows is the published specification and the arithmetic you can do with it.</p>
+
+<p class="lede">There is a week or two in every January when a shirt alone is not enough and a jacket over a shirt is too much. That is the week flannel was invented for. A good flannel shirt is a shirt, a light jacket and a layer under a wool coat all at once, and the difference between a cheap one and a good one is not a logo. It is the <strong>weight of the cloth</strong>, the <strong>brushing</strong> and whether the shoulders let you move.</p>
+
+<p class="lede">Here are six flannel shirts for January and February 2027 &mdash; four to buy, plus the $30 budget pick and one that is on sale. Each comes with the cloth weight in ounces, the fit, the price and the cost per wear, so you can decide with a calculator instead of a hunch.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/01.jpg" alt="man, navy flannel shirt, cabin window, winter, brushed cotton">
+<figcaption>A 7.5-ounce chamois shirt by a winter window. Heavy flannel looks like a shirt and behaves like a light jacket. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The flannel edit in one page</h2>
+<ul>
+<li><strong>Best overall, $79.95:</strong> L.L.Bean Chamois Shirt, Traditional Fit &mdash; 7.5 oz Portuguese cotton flannel brushed eight times on each side, S&ndash;3XL in regular and tall, six colours, 8,430 reviews. Esquire's best overall flannel and GQ's best budget pick.</li>
+<li><strong>Best mid-weight, $129:</strong> Patagonia Fjord Flannel &mdash; 201 g/m&sup2; (about 5.9 oz) 100% organic cotton, 465 g in total, Fair Trade sewn, XS&ndash;XL, ten colours. Esquire's best mid-weight flannel.</li>
+<li><strong>Best classic office-and-weekend shirt, $129:</strong> Filson Rangeland Flannel &mdash; 5.5 oz 100% cotton, classic fit, XS&ndash;3XL, ten colours. GQ's best flannel overall for 2026.</li>
+<li><strong>Best overshirt, $168:</strong> Outerknown Blanket Shirt &mdash; heavyweight 100% organic cotton, XS&ndash;3XL, 17 colours, overshirt fit, palm-nut buttons. Esquire's best sustainable flannel.</li>
+<li><strong>Budget and sale:</strong> Wrangler Authentics Flannel Shirt Jacket <strong>$30</strong> (60% cotton / 40% recycled polyester, S&ndash;5XL incl. tall); J.Crew Wallace &amp; Barnes Flannel Workshirt <strong>$168 &rarr; $100</strong> (40% off, XS&ndash;2XL).</li>
+<li><strong>The arithmetic:</strong> at 25 wears this winter, $79.95 is <strong>$3.20 a wear</strong> and $168 is $6.72; over four winters at the same rate, $0.80 and $1.68.</li>
+</ul>
+</div>
+
+<h2>Read the cloth weight first</h2>
+
+<p>Flannel is cotton (sometimes a blend) that has been brushed on one or both sides to raise a soft nap. The weight is given in <strong>ounces per square yard</strong>: 5&ndash;6 oz is a mid-weight shirt that works indoors and under a jacket; <strong>7&ndash;8 oz</strong> is a heavyweight shirt-jacket for the coldest weeks; 201 g/m&sup2; is about 5.9 oz, and 7.5 oz is about 254 g/m&sup2;. Heavier cloth is warmer and hangs straighter, but it takes longer to dry and can feel like a coat at a heated dinner table.</p>
+
+<p>The brushing matters as much as the weight. L.L.Bean brushes its chamois eight times on each side; Patagonia uses a 201 g/m&sup2; brushed organic cotton; Filson's Rangeland is a 5.5 oz brushed cotton that GQ calls substantial but not suffocating. A flannel that feels stiff in the shop will soften after two washes &mdash; but check the shoulders and the collar first, because those do not change.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/02.jpg" alt="flannel fabric, brushed cotton, plaid, folded, red navy, texture">
+<figcaption>Brushed cotton plaid. Run your hand across the fold: the nap should feel soft and even, not hairy or thin enough to see through. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The shirts, and what each one is for</h2>
+
+<p><strong>1. L.L.Bean Chamois Shirt, Traditional Fit &mdash; $79.95.</strong> The reference shirt, introduced by L.L.Bean in 1927 and still the brand's heaviest flannel: 7.5 oz Portuguese cotton, brushed eight times on each side, with double-stitched seams, &ldquo;unbreakable&rdquo; buttons and the original angled chest pockets. It is cut roomy through the body with a little extra length, in regular and tall lengths, S&ndash;3XL, and it comes in solids and plaids. GQ makes it the best budget flannel and Esquire the best overall; with more than 8,400 reviews it is also the easiest to size. If you are between sizes and want a trimmer fit, size down, or try the slightly slimmer Slightly Fitted cut.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/03.jpg" alt="red plaid flannel shirt, wooden hanger, product, studio, winter">
+<figcaption>A red-and-black plaid on a hanger. The plaid is the fun part; the 7.5 oz chamois cloth underneath is the reason it lasts a decade. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>2. Filson Rangeland Flannel &mdash; $129.</strong> GQ's best flannel overall for 2026: a 5.5 oz 100% cotton brushed shirt in a classic fit, XS&ndash;3XL, ten colourways, with dual buttoned chest pockets and a collar GQ calls &ldquo;blessedly non-dinky&rdquo;. It is the one to wear to the office on a Friday and to the bar afterwards, because the lighter cloth does not look like outdoor gear indoors.</p>
+
+<p><strong>3. Patagonia Fjord Flannel &mdash; $129.</strong> The mid-weight staple from Esquire's list: 201 g/m&sup2; brushed 100% organic cotton, 465 g in total, two button-flap chest pockets, a shirttail hem and a relaxed fit, in XS&ndash;XL and about ten colours. The Fjord is Fair Trade Certified sewn (Vietnam) and made to be worn outdoors, then indoors, then again tomorrow. It is the softest of the three right out of the bag, and the one that looks best with a T-shirt and jeans.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/04.jpg" alt="flannel shirt button, chest pocket flap, macro, plaid, detail">
+<figcaption>Buttoned chest pockets, a proper collar and real buttons are the small details that make a flannel look like a shirt rather than pyjamas. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>4. Outerknown Blanket Shirt &mdash; $168.</strong> The one for people who want a shirt that feels like a blanket. It is 100% organic cotton in a lofty, textured weave, heavyweight at about 650 g, with fully flat-felled seams, pattern-matched pockets and buttons made from palm nuts gathered from the forest floor. The fit is an overshirt cut, XS&ndash;3XL, in 17 colours. Esquire named it the best sustainable flannel and GearJunkie scored it 8/10; reviewers on both sides note it is the priciest of the everyday options and best suited to casual wear. In a heated room it is a lot of shirt &mdash; open it over a white tee.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/05.jpg" alt="man, green plaid flannel shirt, white t-shirt, winter market, casual">
+<figcaption>Wear a heavyweight flannel open over a white tee on mild days, buttoned under a coat on cold ones. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>5. Wrangler Authentics Flannel Shirt Jacket &mdash; $30.</strong> The budget answer from Esquire's list: a relaxed-fit plaid shirt-jacket in 60% cotton and 40% recycled polyester, S&ndash;5XL including tall sizes, four colours. It is not the cloth of the L.L.Bean and it will pill sooner, but at $30 it is a perfectly sensible work shirt for the garage, the shovel and the Saturday errand. At 25 wears a winter it is <strong>$1.20 a wear</strong>.</p>
+
+<p><strong>6. J.Crew Wallace &amp; Barnes Flannel Workshirt &mdash; $168 &rarr; $100 (40% off).</strong> If you want a workwear look and the sale is still on: heavy-duty 100% cotton in two colours, XS&ndash;2XL. Esquire's best workwear flannel. The sale price is why it made this list; at full price the L.L.Bean is the better value.</p>
+
+<figure>
+<img width="1152" height="864" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/08.jpg" alt="folded flannel shirts, navy, red plaid, green plaid, shelf, winter">
+<figcaption>Three flannels cover the week: one solid for the office, one plaid for the weekend, one heavy for the cold snap. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The numbers: what a winter actually costs per wear</h2>
+
+<table>
+<tr><th>Shirt</th><th>Cloth weight</th><th>Fit and sizes</th><th>Price</th><th>Per wear, 25 wears this winter</th><th>Per wear, 100 wears over four winters</th></tr>
+<tr><td>L.L.Bean Chamois, Traditional</td><td>7.5 oz, 100% cotton</td><td>Roomy, S&ndash;3XL + tall</td><td><strong>$79.95</strong></td><td><strong>$3.20</strong></td><td>$0.80</td></tr>
+<tr><td>Filson Rangeland</td><td>5.5 oz, 100% cotton</td><td>Classic, XS&ndash;3XL</td><td>$129</td><td>$5.16</td><td>$1.29</td></tr>
+<tr><td>Patagonia Fjord</td><td>201 g/m&sup2; (&asymp;5.9 oz), organic cotton</td><td>Relaxed, XS&ndash;XL</td><td>$129</td><td>$5.16</td><td>$1.29</td></tr>
+<tr><td>Outerknown Blanket</td><td>Heavyweight, organic cotton</td><td>Overshirt, XS&ndash;3XL</td><td>$168</td><td>$6.72</td><td>$1.68</td></tr>
+<tr><td>Wrangler Authentics Shirt Jacket</td><td>Cotton / recycled poly blend</td><td>Relaxed, S&ndash;5XL + tall</td><td>$30</td><td>$1.20</td><td>$0.30</td></tr>
+<tr><td>J.Crew Wallace &amp; Barnes Workshirt</td><td>Heavy cotton</td><td>XS&ndash;2XL</td><td>$100 (from $168)</td><td>$4.00</td><td>$1.00</td></tr>
+</table>
+
+<p>One shirt at $80 worn 25 times a winter is a coffee a wear; the same shirt worn for four winters is eighty cents. The $30 Wrangler wins on paper and loses on years &mdash; a poly-blend flannel will pill at the cuffs long before 100 wears, while the chamois and the Fjord soften with age. Buy the L.L.Bean if you want one shirt for years; buy the Patagonia if you want the softest; buy the Blanket Shirt if you want a layer to live in on weekends; buy the Filson if you spend January in a heated office and outdoors only at lunch.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/06.jpg" alt="flannel shirt, jeans, leather boots, coffee, wooden bench, flat lay">
+<figcaption>The uniform: flannel, dark jeans or chinos, a leather boot. It works from January to March without thinking. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>How to wear it, and how to wash it</h2>
+
+<p><strong>Layering.</strong> A 5.5&ndash;6 oz shirt fits under a wool overcoat without bulk; a 7.5 oz chamois is better on its own or under a gilet. Leave the top button open unless you are wearing a tie &mdash; a buttoned flannel collar reads as a costume. Tuck the shirttail or leave it out depending on the hem: L.L.Bean's is curved, Outerknown's is straight and made to wear out.</p>
+
+<figure>
+<img width="864" height="1152" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/09.jpg" alt="man, plaid flannel shirt, wool overcoat, winter city street, layering">
+<figcaption>A mid-weight flannel under a wool overcoat: the plaid collar is the only thing anyone sees, and it is enough. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>Washing.</strong> Cotton flannel shrinks a little on the first wash, so if you are between sizes buy the larger one. Wash cold, inside out, gentle cycle, and tumble low or line dry; high heat is what makes flannel pill and lose its nap. Do not iron the face of the cloth &mdash; iron the back, or steam it.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-flannel/07.jpg" alt="man, flannel shirt, cafe, reading, coffee, winter daylight">
+<figcaption>Flannel and a book. The shirt is at its best on a slow Saturday, not only on a trail. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Questions readers send before they buy</h2>
+<dl class="faq">
+<dt>L.L.Bean chamois or Patagonia Fjord?</dt>
+<dd>L.L.Bean for warmth, length and a roomier roomy cut at $79.95 with 8,400+ reviews; Patagonia for a lighter, softer organic-cotton shirt that layers under a coat at $129 with Fair Trade certification. If your winters go below freezing, the chamois; if you are indoors most of the day, the Fjord.</dd>
+<dt>How does L.L.Bean's Traditional Fit size?</dt>
+<dd>Roomy through the body with extra length, designed for a sweater underneath. If you are between sizes and want a trimmer fit, size down or look at the Slightly Fitted cut. Tall lengths come in the same size numbers.</dd>
+<dt>Is a 7.5 oz flannel too warm for the office?</dt>
+<dd>Often, yes. A 5.5&ndash;6 oz shirt (Filson, Patagonia) is the office weight; 7.5 oz is for the cold commute and the weekend. If you run warm, buy the mid-weight and layer a vest over it outdoors.</dd>
+<dt>Do flannels shrink?</dt>
+<dd>100% cotton flannel shrinks a little, especially in a hot dryer. Wash cold and tumble low. Poly-blend flannels shrink less but pill sooner; the Wrangler is the practical budget choice and the L.L.Bean and Outerknown are the long-life choices.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">👔 A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a wardrobe cost-per-wear sheet with a column for the price, a column for the wears and a box for what you would replace it with, on A4 at home. Fill it in for one flannel &mdash; the weight, the fit, the wash &mdash; and the January markdown becomes a calculation instead of a mood.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Read the weight first:</strong> 5.5&ndash;6 oz is the office and layering flannel; 7&ndash;8 oz is a heavy shirt-jacket for the coldest weeks. Brushing and fit decide the rest.</li>
+<li><strong>Best overall: L.L.Bean Chamois, Traditional Fit, $79.95</strong> &mdash; 7.5 oz Portuguese cotton brushed eight times each side, S&ndash;3XL + tall, 8,430+ reviews; size down for a trimmer fit.</li>
+<li><strong>Mid-weight picks at $129:</strong> Filson Rangeland (5.5 oz, classic fit, XS&ndash;3XL, GQ's best overall) and Patagonia Fjord (201 g/m&sup2; organic cotton, relaxed, XS&ndash;XL, softest); <strong>overshirt: Outerknown Blanket, $168</strong> (17 colours, XS&ndash;3XL).</li>
+<li><strong>Budget and sale:</strong> Wrangler Authentics Shirt Jacket $30 (blend, S&ndash;5XL incl. tall); J.Crew Wallace &amp; Barnes Workshirt $168 &rarr; $100 (40% off, XS&ndash;2XL).</li>
+<li><strong>Cost per wear at 25 wears a winter:</strong> L.L.Bean $3.20, Filson $5.16, Patagonia $5.16, Outerknown $6.72, Wrangler $1.20, J.Crew $4.00; over four winters, $0.80, $1.29, $1.29, $1.68, $0.30 and $1.00.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 20 December 2026. Prices, weights, compositions and sizes are the retailers' published US product pages and reviews as shown in December 2026: L.L.Bean Men's Chamois Shirt, Traditional Fit ($79.95; 7.5 oz Portuguese cotton flannel, brushed eight times each side; S&ndash;3XL regular and tall; 8,430 reviews; introduced 1927); Filson Rangeland Flannel Shirt ($129; 5.5 oz 100% cotton; classic fit; XS&ndash;3XL; 10 colours); Patagonia Men's Fjord Flannel Shirt ($129; 201 g/m&sup2; 100% organic cotton brushed flannel; 465 g; XS&ndash;XL; Fair Trade Certified sewn, Vietnam); Outerknown Blanket Shirt ($168; 100% organic cotton; heavy weave; XS&ndash;3XL; 17 colours; palm-nut buttons); Wrangler Authentics Long Sleeve Flannel Shirt Jacket ($30; 60% cotton / 40% recycled polyester; S&ndash;5XL incl. tall); J.Crew Wallace &amp; Barnes Flannel Workshirt ($168, now $100; 100% cotton; XS&ndash;2XL). Reviews: GQ, &ldquo;13 Best Flannel Shirts for Men 2026&rdquo; (updated 27 October 2026); Esquire, &ldquo;The 15 Best Flannel Shirts for Men in 2026&rdquo; (14 October 2026); GearJunkie, &ldquo;The Best Men's Flannels of 2026&rdquo; (11 November 2026); Duluth Trading Free Swingin' Flannel ($55) and Vermont Flannel Classic ($89) from the same roundups. Weight conversions (1 oz/yd&sup2; = 33.9 g/m&sup2;) are our arithmetic, as are the cost-per-wear figures. No brand paid for placement or supplied a product. Photographs are original images generated for this guide. The printable shop linked above is our own.</footer>
+</div></div>
