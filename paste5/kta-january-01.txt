@@ -1,0 +1,234 @@
+<style>
+.klg.klg{
+  --ink:#1e2a3a; --muted:#5b6b80; --line:#e2e8f0; --bg:#ffffff;
+  --accent:#0e6f63; --accent-soft:#eef7f5; --warm:#b4451f; --warm-soft:#fdf2ed;
+}
+.klg.klg *{box-sizing:border-box}
+.klg.klg{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Naskh Arabic','Geeza Pro','Segoe UI',Tahoma,sans-serif;font-size:17.5px;line-height:1.95;
+  letter-spacing:.01em;overflow-wrap:break-word}
+.klg.klg .wrap{max-width:780px;margin:0 auto;padding:0 22px 72px}
+.klg.klg header.site{border-bottom:1px solid var(--line);margin-bottom:34px;padding:22px 0 18px}
+.klg.klg header.site .brand{font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.klg.klg header.site .brand span{color:var(--muted);font-weight:500;letter-spacing:.04em;text-transform:none;margin-inline-start:10px}
+.klg.klg h1{font-size:2.05em;line-height:1.28;margin:.1em 0 .5em;letter-spacing:-.01em}
+.klg.klg .meta{color:var(--muted);font-size:14.5px;margin:0 0 6px}
+.klg.klg .disclaimer{color:var(--muted);font-size:14px;border-inline-start:3px solid var(--line);padding-inline-start:12px;margin:18px 0 30px}
+.klg.klg h2{font-size:1.42em;line-height:1.35;margin:2.4em 0 .7em;padding-top:.2em;border-top:1px solid var(--line)}
+.klg.klg h3{font-size:1.12em;line-height:1.45;margin:1.9em 0 .55em;color:#243448}
+.klg.klg p{margin:1.05em 0}
+.klg.klg ul,
+.klg.klg ol{padding-inline-start:1.35em;margin:1.1em 0}
+.klg.klg li{margin:.45em 0}
+.klg.klg a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.klg.klg strong{font-weight:700}
+.klg.klg .quick{background:var(--accent-soft);border-radius:14px;padding:22px 24px;margin:28px 0 32px}
+.klg.klg .quick h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.klg.klg .quick ul{margin:.3em 0 0;padding-inline-start:1.2em}
+.klg.klg .quick li{margin:.55em 0}
+.klg.klg .toc{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:0 0 34px;background:#fcfdfe}
+.klg.klg .toc p{margin:0 0 .5em;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.klg.klg .toc ol{margin:0;padding-inline-start:1.2em;font-size:15.5px;line-height:1.7}
+.klg.klg .toc a{text-decoration:none}
+.klg.klg .tw{overflow-x:auto;margin:24px 0 10px;border:1px solid var(--line);border-radius:12px}
+.klg.klg table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.klg.klg th{background:#f6f9fb;text-align:start;font-weight:700;font-size:13.5px;letter-spacing:.03em;
+  padding:11px 13px;border-bottom:2px solid var(--line);white-space:nowrap}
+.klg.klg td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.klg.klg tr:last-child td{border-bottom:0}
+.klg.klg .tnote{font-size:14px;color:var(--muted);margin:.3em 0 1.4em}
+.klg.klg .callout{background:var(--warm-soft);border-inline-start:4px solid var(--warm);border-radius:0 12px 12px 0;
+  padding:16px 20px;margin:24px 0;font-size:16px}
+.klg.klg .cta{background:linear-gradient(135deg,#0e3b36,#124f47);color:#f4fbf9;border-radius:18px;
+  padding:28px 28px 26px;margin:48px 0 34px}
+.klg.klg .cta h2{border:0;margin:0 0 .5em;padding:0;color:#8ff0dc;font-size:1.2em}
+.klg.klg .cta p{color:#dff3ee;font-size:16px}
+.klg.klg .cta a{color:#ffffff;font-weight:700;text-decoration:none;border-bottom:2px solid #7fe3cd;padding-bottom:2px}
+.klg.klg .faq dt{font-weight:700;margin-top:1.4em}
+.klg.klg .faq dd{margin:.45em 0 0;color:#2b3a4d}
+.klg.klg footer{border-top:1px solid var(--line);margin-top:52px;padding-top:20px;font-size:14px;color:var(--muted)}
+@media(max-width:640px){
+.klg.klg{font-size:16.5px}
+.klg.klg h1{font-size:1.62em}
+.klg.klg h2{font-size:1.28em}
+.klg.klg table{font-size:14px}
+.klg.klg th,
+.klg.klg td{padding:9px 10px}
+.klg.klg .wrap{padding:0 16px 60px}
+}
+.klg.klg[dir="rtl"]{text-align:right}
+.klg.klg[dir="rtl"] .callout{border-radius:12px 0 0 12px}
+.klg.klg[dir="rtl"] th{text-align:right}
+.klg.klg[dir="rtl"] .toc ol{padding-inline-start:1.2em}
+
+.klg.klg figure{margin:24px 0 30px}
+.klg.klg figure img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 6px 18px rgba(20,30,45,.08)}
+.klg.klg figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.55}
+.klg.klg .promo{margin:46px 0 32px;padding:20px 20px 22px;border:1px solid var(--line);border-radius:16px;background:#fcfaf6;text-align:center}
+.klg.klg .promo a.pimg{display:block}
+.klg.klg .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.klg.klg .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 6px;font-weight:600;color:#243448}
+.klg.klg .promo .items{font-size:14px;color:var(--muted);margin:0 0 14px}
+.klg.klg .promo .btn{display:inline-block;background:#b4451f;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.klg.klg .summary{background:var(--accent-soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px}
+.klg.klg .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.klg.klg .summary ul{margin:0;padding-inline-start:1.15em;font-size:16px}
+.klg.klg .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="klg" dir="rtl" lang="ar"><div class="wrap" dir="rtl">
+<header class="site"><div class="brand">السفر إلى كوريا <span>يناير 2027 في كوريا مع العائلة: مهرجان سيول الشتوي، ومهرجان هواتشون الجليدي، وعطلة سيولال (6–9 فبراير)</span></div></header>
+
+<p class="meta">حُدِّث في 23 ديسمبر 2026 &middot; قراءة 6 دقائق &middot; يناير 2027 في كوريا &middot; مهرجانات الشتاء والعطلات الرسمية &middot; المواعيد والأسعار تحقّقنا منها في ديسمبر 2026</p>
+<p class="disclaimer">هذا دليل مستقل لا إعلان مدفوع. المواعيد من المصادر الرسمية المعلنة حتى 23 ديسمبر 2026: صفحة مهرجان سيول الشتوي في موقع مدينة سيول (تحديث 21 ديسمبر 2026)، وبلدية هواتشون، وتقويم العطلات الرسمية الكوري 2027، ومعدلات هيئة الأرصاد الجوية الكورية 1991–2020. المواعيد قد تتغيّر، فتحقّق منها يوم الزيارة. الصور منتجة لهذا الدليل.</p>
+
+<p class="lede">يناير هو أبرد شهور كوريا وأكثرها جفافاً، لكنه أيضاً شهر الأضواء والفوانيس والتزحلق على الجليد. إن كنت تخطط لرحلة عائلية في يناير 2027 فلديك ثلاثة أسباب للنزول إلى الشارع: مهرجان سيول الشتوي حتى 31 يناير، ومهرجان هواتشون على النهر المتجمّد من 9 إلى 31 يناير، وعطلة سيولال (رأس السنة القمرية) من 6 إلى 9 فبراير.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kta-january2027/01.jpg" alt="بوابة قصر كورية، مهرجان الضوء، الليل، الشتاء في سيول، عائلة">
+<figcaption>بوابة قصر كورية تتحول إلى لوحة ضوء في مهرجان سيول الشتوي، والمشاهدة مجانية. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>يناير 2027 في ثلاثة أسطر</h2>
+<ul>
+<li><strong>الطقس:</strong> سيول −1.9° في المعدل (العظمى 2.1 والصغرى −5.5)، وبوسان أدفأ بنحو 5.5° (3.6°)، وجيجو 6.1°؛ والهطول قليل: نحو 16.8 ملم في الشهر.</li>
+<li><strong>المهرجانات:</strong> مهرجان سيول الشتوي حتى 31 يناير (أضواء غوانغهوامون حتى 10 يناير، وفوانيس تشونغغي تشون حتى 31 يناير، وحلبة التزلج حتى 9 فبراير بـ1,000 وون)، ومهرجان هواتشون الجليدي من 9 إلى 31 يناير.</li>
+<li><strong>العطل:</strong> 1 يناير رأس السنة الميلادية، وسيولال من 6 إلى 9 فبراير (العيد 7 فبراير، والثلاثاء 9 فبراير عطلة بديلة)؛ كثير من المطاعم الصغيرة تُغلق حول العيد.</li>
+</ul>
+</div>
+
+<h2>طقس يناير بالأرقام: كم يكون البرد فعلاً؟</h2>
+
+<p>وفق معدلات هيئة الأرصاد الجوية الكورية للثلاثين سنة 1991–2020، يبلغ متوسط حرارة سيول في يناير −1.9 درجة: العظمى 2.1 والصغرى −5.5، مع نحو 16.8 ملم فقط من الهطول طوال الشهر. الشتاء هنا جاف وبارد وسماءه صافية غالباً، والمشكلة ليست الثلج الكثير بل الرياح وموجات البرد القصيرة.</p>
+
+<p>بقية المدن أدفأ: بوسان 3.6 درجة، وجيجو 6.1، وغانغنيونغ على الساحل الشرقي 0.9. أما هواتشون والمناطق الجبلية فأبرد بكثير، فاصطحب القفازات والمعطف الطويل حتى في النهار.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kta-january2027/02.jpg" alt="مهرجان الفوانيس، تشونغغي تشون، أضواء الليل، سيول، عائلة في الشتاء">
+<figcaption>مهرجان الفوانيس على تشونغغي تشون: مضاء من 18:00 إلى 23:00 حتى 31 يناير، والمشي مجاني. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>ماذا نلبس مع الأطفال؟</h2>
+
+<p>القاعدة ثلاث طبقات: طبقة أولى حرارية، وطبقة وسطى من الصوف أو الفليس، ومعطف منفوخ طويل إلى الركبة. أضف قبعة وربطة رقبة وقفازات وجوارب سميكة وحذاءً بنعل مانع للانزلاق. أكياس التدفئة الصغيرة تُباع في كل متجر تقريباً.</p>
+
+<p>داخل المتاحف والمقاهي التدفئة قوية والهواء جاف، فخفف الطبقة الوسطى واشرب ماءً أكثر. وفي فعاليات الليل تكون الرياح هي العدو الأكبر، فالمعطف الطويل بغطاء رأس أفضل من وشاحين.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kta-january2027/03.jpg" alt="حلبة تزلج، ساحة سيول، مبنى البلدية، تزلج العائلة، شتاء كوريا">
+<figcaption>حلبة التزلج في ساحة سيول أمام مبنى البلدية: 1,000 وون تشمل الحذاء والخوذة وواقي الركبة. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>مهرجان سيول الشتوي: إلى 31 يناير</h2>
+
+<p>يُقام مهرجان سيول الشتوي من 11 ديسمبر 2026 إلى 31 يناير 2027 في مواقع متفرقة: ساحة غوانغهوامون، وتشونغغي تشون، وساحة سيول، وDDP، وبوسينغاك. أكثر البرامج مجانية للمشاهدة، وحلبة التزلج وحدها بألف وون.</p>
+
+<div class="tw"><table>
+<thead><tr><th>البرنامج</th><th>المدة</th><th>الأوقات</th><th>المكان</th></tr></thead>
+<tbody>
+<tr><td>سيول لايت غوانغهوامون</td><td>11 ديسمبر – 10 يناير</td><td>18:00–23:00</td><td>ساحة غوانغهوامون</td></tr>
+<tr><td>سوق غوانغهوامون</td><td>11 ديسمبر – 10 يناير</td><td>الأحد–الخميس 17:30–22:00، الجمعة–السبت 17:30–22:30</td><td>ساحة غوانغهوامون</td></tr>
+<tr><td>مهرجان الفوانيس</td><td>11 ديسمبر – 31 يناير</td><td>18:00–23:00</td><td>تشونغغي تشون</td></tr>
+<tr><td>حلبة التزلج في ساحة سيول</td><td>18 ديسمبر – 9 فبراير</td><td>الأحد–الخميس 10:00–21:30، الجمعة–السبت 10:00–00:30</td><td>ساحة سيول</td></tr>
+<tr><td>سيول لايت DDP</td><td>11 ديسمبر – 31 يناير</td><td>18:00–22:00</td><td>DDP</td></tr>
+<tr><td>حفل جرس بوسينغاك</td><td>31 ديسمبر – 1 يناير</td><td>23:15–00:25</td><td>بوسينغاك</td></tr>
+</tbody></table></div>
+
+<p>أفضل وقت للعائلة ما بعد السادسة مساءً: أضواء غوانغهوامون تُعرض كل نصف ساعة حتى 10 يناير، والفوانيس على تشونغغي تشون تستمر إلى 31 يناير. الاثنان في الهواء الطلق.</p>
+
+<p>حلبة التزلج في ساحة سيول تعمل من 18 ديسمبر إلى 9 فبراير، وسعرها <strong>1,000 وون</strong> فقط ويشمل تأجير الحذاء والخوذة وواقي الركبة. الحجز عبر الإنترنت أو الشراء في الموقع، وللأطفال الصغار حلبة أصغر.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kta-january2027/04.jpg" alt="هواتشون، مهرجان الجليد، صيد السمك، خيام على النهر المتجمد، غانغوون">
+<figcaption>خيام العائلات على نهر هواتشون المتجمّد: المهرجان من 9 إلى 31 يناير. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>مهرجان هواتشون الجليدي: 9–31 يناير</h2>
+
+<p>في محافظة هواتشون بمقاطعة غانغوون يُقام مهرجان هواتشون لصيد السمك الجليدي من 9 إلى 31 يناير 2027، ثلاثة وعشرين يوماً. البرنامج: الصيد من ثقوب في الجليد، والصيد باليد المجرّدة، والتزحلق، وألعاب الأطفال. التذاكر مدفوعة عبر موقع المهرجان.</p>
+
+<p>الساعات من 09:00 إلى 18:00، والصيد الليلي من 18:00 إلى 21:00. وهناك أيضاً قاعة جليد مسقوفة بمنحوتات ضخمة فتحت في 26 ديسمبر، وهي بديل دافئ إذا كانت الرياح قوية.</p>
+
+<p>المهرجان رحلة يوم واحد من سيول بالحافلة أو السيارة. مع الأطفال الصغار خصّصوا له يوماً كاملاً، فالطريق والصفوف تأخذ وقتاً في نهاية الأسبوع.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kta-january2027/05.jpg" alt="منحوتات جليدية، قاعة مسقوفة، هواتشون، أطفال، رحلة شتوية">
+<figcaption>قاعة المنحوتات الجليدية المسقوفة: مكان دافئ نسبياً ومناسب للأطفال في يوم بارد. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>عطلة سيولال 2027: 6 إلى 9 فبراير</h2>
+
+<p>سيولال هو رأس السنة القمرية وأهم عطلة عائلية في كوريا. في 2027 يصادف العيد الأحد 7 فبراير. العطلة الرسمية 6 فبراير (السبت) و7 و8 فبراير، ثم الثلاثاء 9 فبراير عطلة بديلة لأن العيد وقع يوم أحد، فتصبح أربعة أيام متصلة. ويوم 1 يناير عطلة رسمية أيضاً.</p>
+
+<p>وماذا يعني ذلك للزائر؟ كثير من المطاعم والمحلات الصغيرة تُغلق يوم العيد أو حوله، بينما تبقى المتاجر الكبيرة ومتاجر الحي مفتوحة عادة. القطارات بين المدن تكتظ في هذه الأيام، فاحجز مبكراً إن كنت ستسافر بين 5 و10 فبراير.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kta-january2027/06.jpg" alt="قصر كوري، ثلج، ساحة، عائلة في الشتاء، سيول، زيارة شتوية">
+<figcaption>ساحة قصر في يوم ثلجي صافٍ: في العيد اذهبوا صباحاً قبل الازدحام. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>أين تصلّي وتأكل حلالاً في يناير؟</h2>
+
+<p>أماكن الصلاة والطعام الحلال لا تتغيّر في الشتاء: الجامع المركزي في إيتايوان، وغرف الصلاة في المولات الكبيرة والمطار، والمطاعم الحلال حول إيتايوان وميونغدونغ وهونغداي. عناوينها بالتفصيل في دليلنا <a href="https://koreatravelar.blogspot.com/2026/12/16.html" target="_blank" rel="noopener">المساجد والمصليات والحلال في كوريا (1/6): سيول</a>، وخطة الأيام الدافئة مع الأطفال في مقال <a href="https://koreatravelar.blogspot.com/2026/12/2027_0419393196.html" target="_blank" rel="noopener">سيول في الشتاء مع العائلة</a>.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/kta-january2027/07.jpg" alt="مقهى دافئ، عائلة، مشروبات ساخنة، نافذة شتوية، أطفال">
+<figcaption>استراحة في مقهى بين فعاليتين: الطريقة الأبسط لتمشية يوم شتوي كامل مع الأطفال. <small>&mdash; صورة أُنتجت لهذا الدليل</small></figcaption>
+</figure>
+
+<h2>أسئلة يرسلها القرّاء قبل السفر في يناير</h2>
+<dl class="faq">
+<dt>هل نحتاج حجزاً لمشاهدة مهرجان سيول الشتوي؟</dt>
+<dd>لا، العروض في الشوارع والساحات مجانية بلا حجز. الحجز يلزم فقط لحلبة التزلج (يمكن الشراء في الموقع أيضاً)، ومهرجان هواتشون مدفوع التذاكر.</dd>
+<dt>ماذا نفعل في الأيام 6–9 فبراير؟</dt>
+<dd>اجعلوا يوم 7 فبراير للعائلة والمتحف أو المقهى، وتوقّعوا إغلاق كثير من المطاعم الصغيرة؛ المولات ومتاجر الحي تعمل عادة والقطارات مزدحمة جداً.</dd>
+<dt>هل يكفي معطف واحد للأطفال؟</dt>
+<dd>في سيول لا؛ ثلاث طبقات ومعطف طويل وقبعة وقفازات وحذاء مانع للانزلاق، وفي هواتشون أضيفوا طبقة رابعة.</dd>
+</dl>
+
+<p>وإن أردت أن تحمل القائمة مطبوعة في حقيبة يدك، فنسخة <a href="https://noornote.gumroad.com/" target="_blank" rel="noopener">NoorNote</a> بالعربية تجمع أسماء أماكن الصلاة والمطاعم الحلال والعبارات، وهي متاحة على <a href="https://noornote.gumroad.com/" target="_blank" rel="noopener">noornote.gumroad.com</a>.</p>
+
+<aside class="promo">
+<p class="copy">🧭 قائمة بالعربية تطبعها وتحملها معك في يناير.</p>
+<p class="items">في <strong>NoorNote</strong> نصنع مطبوعات بالعربية للعائلة المسلمة في كوريا: أدلة تشمل أسماء أماكن الصلاة والمطاعم الحلال وعبارات الطلب، جاهزة للطباعة على A4.</p>
+<p class="links"><a href="https://noornote.gumroad.com/" target="_blank" rel="noopener">noornote.gumroad.com</a></p>
+<a class="btn" href="https://noornote.gumroad.com/" target="_blank" rel="noopener">اطّلع على المطبوعات &larr;</a>
+</aside>
+
+<section class="summary">
+<h2>في خمسة أسطر</h2>
+<ul>
+<li><strong>طقس يناير:</strong> سيول −1.9° (عظمى 2.1، صغرى −5.5، هطول 16.8 ملم)، بوسان 3.6°، جيجو 6.1°؛ الشتاء بارد وجاف والرياح هي المشكلة.</li>
+<li><strong>مهرجان سيول الشتوي حتى 31 يناير:</strong> أضواء غوانغهوامون حتى 10 يناير، وفوانيس تشونغغي تشون حتى 31 يناير، وسيول لايت DDP حتى 31 يناير.</li>
+<li><strong>حلبة ساحة سيول:</strong> حتى 9 فبراير، 1,000 وون تشمل الحذاء والخوذة وواقي الركبة.</li>
+<li><strong>هواتشون الجليدي:</strong> 9–31 يناير، 09:00–18:00 والصيد الليلي 18:00–21:00، تذاكر مدفوعة، وقاعة مسقوفة من 26 ديسمبر.</li>
+<li><strong>سيولال:</strong> العيد 7 فبراير، والعطلة 6–9 فبراير (4 أيام)؛ إغلاق كثير من المطاعم وازدحام القطارات.</li>
+</ul>
+</section>
+
+<footer>حُدِّث في 23 ديسمبر 2026. المصادر: صفحة مهرجان سيول الشتوي في موقع مدينة سيول (تحديث 21 ديسمبر 2026)؛ بلدية هواتشون (المهرجان من 9 إلى 31 يناير، وافتتاح قاعة الجليد في 26 ديسمبر)؛ تقويم العطلات الرسمية الكوري 2027 (سيولال 7 فبراير، والعطلة 6–9 فبراير)؛ هيئة الأرصاد الجوية الكورية، المعدلات المناخية 1991–2020. الصور منتجة لهذا الدليل.</footer>
+</div></div>
