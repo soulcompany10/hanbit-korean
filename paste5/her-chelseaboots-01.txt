@@ -1,0 +1,229 @@
+<style>
+.hse.hse{
+  --ink:#1d1a17; --muted:#6b625a; --line:#e7e0d7; --bg:#fffdfa;
+  --accent:#7a2f27; --accent-soft:#f7ece8; --olive:#3f4a36; --sand:#f3ede3;
+}
+.hse.hse *{box-sizing:border-box}
+.hse.hse{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:Georgia,'Times New Roman',-apple-system,'Segoe UI',sans-serif;font-size:18px;line-height:1.78;
+  letter-spacing:.002em;overflow-wrap:break-word;padding:0 4px}
+.hse.hse h1{font-family:'Didot','Bodoni MT',Georgia,serif;font-size:2.15em;line-height:1.22;letter-spacing:-.012em;margin:.1em 0 .45em;font-weight:600}
+.hse.hse h2{font-family:'Didot','Bodoni MT',Georgia,serif;font-size:1.5em;line-height:1.3;margin:2.3em 0 .65em;padding-top:.35em;border-top:1px solid var(--line);font-weight:600}
+.hse.hse h3{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:1.02em;letter-spacing:.06em;text-transform:uppercase;margin:1.9em 0 .5em;color:var(--accent);font-weight:700}
+.hse.hse p{margin:1.02em 0}
+.hse.hse ul,.hse.hse ol{padding-left:1.3em;margin:1em 0}
+.hse.hse li{margin:.42em 0}
+.hse.hse a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hse.hse strong{font-weight:700;color:#c2185b}
+.hse.hse .meta{color:var(--muted);font-size:15px;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0 0 8px}
+.hse.hse .lede{font-size:1.12em;line-height:1.7;color:#332c26}
+.hse.hse .quick{background:var(--accent-soft);border-radius:14px;padding:20px 24px;margin:26px 0 30px}
+.hse.hse .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:1.05em;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hse.hse .quick ul{margin:.2em 0 0}
+.hse.hse .quick li{font-size:.96em}
+.hse.hse figure{margin:28px 0 30px}
+.hse.hse figure img{width:100%;height:auto;border-radius:12px;display:block}
+.hse.hse figcaption{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:14px;line-height:1.55;
+  color:var(--muted);margin-top:9px}
+.hse.hse .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:12px}
+.hse.hse table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.6;
+  font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.hse.hse th{background:var(--sand);text-align:left;font-weight:700;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hse.hse td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hse.hse tr:last-child td{border-bottom:0}
+.hse.hse .tnote{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hse.hse .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:18px 0}
+.hse.hse .card h3{margin:.05em 0 .4em}
+.hse.hse .card p{margin:.4em 0}
+.hse.hse .callout{border-left:4px solid var(--olive);background:#f6f5ef;border-radius:0 12px 12px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hse.hse .faq dt{font-weight:700;margin-top:1.35em;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:16.5px}
+.hse.hse .faq dd{margin:.4em 0 0;color:#2f2a25}
+.hse.hse footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);
+  font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6}
+@media(max-width:640px){
+  .hse.hse{font-size:17px}
+  .hse.hse h1{font-size:1.72em}
+  .hse.hse h2{font-size:1.3em}
+}
+
+.hse.hse .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#fcf9f5;text-align:center}
+.hse.hse .promo a.pimg{display:block}
+.hse.hse .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.hse.hse .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#3a2420}
+.hse.hse .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hse.hse .promo .btn{display:inline-block;background:#c2185b;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hse.hse .summary{background:var(--accent-soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px}
+.hse.hse .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.hse.hse .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hse.hse .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hse"><div class="wrap">
+<header class="site"><div class="brand">Her Style Edit <span>Winter leather Chelsea boots and weatherproof ankle boots for January 2027: heel height, waterproofing and cost per wear</span></div></header>
+
+<p class="meta">Updated 25 December 2026 &middot; 6 min read &middot; Leather Chelsea and weatherproof ankle boots for January &middot; Women 25&ndash;44 &middot; US prices checked December 2026</p>
+<p class="disclaimer">Independent shopping guide, not a promotion. No brand paid for a placement. Prices, materials, heel heights and review counts are the retailers' US figures as of December 2026 and change with each markdown. This page links to our own printable shop, RoraNote. Specifications and arithmetic only.</p>
+
+<p class="lede">January makes the shoe question simple. The pavement is wet, the salt is down, and canvas sneakers look wrong on the way to the office. A leather Chelsea boot or a weatherproof ankle boot gets through the commute and still looks deliberate at a desk.</p>
+
+<p class="lede">Two things separate a good pair: how the leather handles water, and what the sole and heel do for a twenty-block walk. Here are seven pairs, $125.99 to $238.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/01.jpg" alt="woman, black leather Chelsea boots, dark jeans, wet pavement, winter commute">
+<figcaption>A leather Chelsea boot on wet pavement is the January uniform. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The winter boot edit in one page</h2>
+<ul>
+<li><strong>Best under $150:</strong> J.Crew Chelsea pull-on in leather, $125.99 (from $278, 55% off, 4.3/19 reviews); J.Crew lug-sole Chelsea, $147.99 (from $268, 4.7/11 reviews).</li>
+<li><strong>Best for wet weather:</strong> Sorel Revel RD Chelsea Waterproof, $140, seam-sealed full-grain leather; Sorel Joan Now, $190, 2-inch block heel; Sam Edelman Laguna, $170.</li>
+<li><strong>The long-run pair:</strong> Blundstone Classic 550, $219.95, water-resistant leather, leather lining, TPU outsole. Everlane The Lug Chelsea Boot, $238, for a platform sole.</li>
+</ul>
+</div>
+
+<h2>Three things a winter boot has to do</h2>
+
+<p><strong>Keep water out.</strong> Waterproof means a seam-sealed or membrane build, like the Sorel Revel RD and Joan Now. Water-resistant means treated leather that sheds rain and slush, which is what Blundstone promises on the 550. A spray helps both; neither is a rubber rain boot.</p>
+
+<p><strong>Keep you upright.</strong> A flat sole with a low heel walks all day. A lug sole adds grip on wet stone and salt, at the cost of weight. A 2-inch block heel is dressy enough for work and still stable.</p>
+
+<p><strong>Keep the price honest.</strong> Cost per wear is the only comparison that matters: a $126 pair worn 100 times costs $1.26 a wear; a $238 pair, $2.38.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/02.jpg" alt="brown Chelsea boot, leather grain, elastic gore, close up, texture">
+<figcaption>Elastic gore is what makes a Chelsea a slip-on. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Seven pairs for January, with the numbers</h2>
+
+<table>
+<tr><th>Boot</th><th>Price</th><th>Upper and sole</th><th>Heel</th><th>Cost per wear, 100 / 200</th></tr>
+<tr><td>Sorel Revel RD Chelsea Waterproof</td><td><strong>$140</strong></td><td>Full-grain leather or suede, seam-sealed; EVERTREAD rubber outsole</td><td>Not listed</td><td>$1.40 / $0.70</td></tr>
+<tr><td>J.Crew Chelsea pull-on, leather</td><td><strong>$125.99</strong> (from $278)</td><td>Polished leather, stretch side panels; low block heel</td><td>Low</td><td>$1.26 / $0.63</td></tr>
+<tr><td>J.Crew Lug-sole Chelsea, leather</td><td><strong>$147.99</strong> (from $268)</td><td>98% leather, 2% polyester, leather lining; rubber lug sole</td><td>0.8 in</td><td>$1.48 / $0.74</td></tr>
+<tr><td>Sam Edelman Laguna Weatherproof</td><td><strong>$170</strong></td><td>Water-resistant leather; heavily lugged rubber outsole</td><td>1.5 in</td><td>$1.70 / $0.85</td></tr>
+<tr><td>Sorel Joan Now Waterproof Chelsea</td><td><strong>$190</strong></td><td>Waterproof leather or suede; rubber welt, EVERTREAD outsole</td><td>2 in block</td><td>$1.90 / $0.95</td></tr>
+<tr><td>Blundstone Classic 550</td><td><strong>$219.95</strong></td><td>Water-resistant leather, leather lined; TPU outsole</td><td>1 in</td><td>$2.20 / $1.10</td></tr>
+<tr><td>Everlane The Lug Chelsea Boot</td><td><strong>$238</strong> (final sale $71)</td><td>Leather with water-resistant spray; chunky lug platform sole</td><td>Platform</td><td>$2.38 / $1.19</td></tr>
+</table>
+<p class="tnote">Prices and specifications: retailer product pages, December 2026 (Sorel, J.Crew, Sam Edelman via Zappos, Blundstone via Zappos, Everlane). Cost per wear is our arithmetic. The J.Crew pull-on is $2.78 a wear at $278; the lug-sole, $2.68 at $268.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/03.jpg" alt="brown leather Chelsea boots, folded jeans, wool socks, wooden bench, flat lay">
+<figcaption>Try January boots with the socks you will wear. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Under $150: the two J.Crew pairs</h2>
+
+<p><strong>J.Crew Chelsea pull-on boots in leather, $125.99.</strong> From $278, 55% off in the Peppercorn colour. Nineteen reviews give it 4.3 for a polished boot that walks all day on a low heel. Two recent reviews warn of a tight fit and one heel coming off after a wear.</p>
+
+<p><strong>J.Crew Lug-sole Chelsea boots in leather, $147.99.</strong> The more substantial pair: 98% leather, a full leather lining, a 100% rubber lug sole and a 0.8-inch heel. It rates 4.7 from 11 reviews, which call the sole sturdy without being clunky. One reviewer found her usual 8 too big and the 7.5 too small.</p>
+
+<h2>Weatherproof: Sorel and Sam Edelman</h2>
+
+<p><strong>Sorel Revel RD Chelsea Waterproof, $140.</strong> Full-grain leather or suede over a seam-sealed waterproof build, canvas lining, a removable EVA footbed and the EVERTREAD rubber outsole. The cheapest genuine waterproof boot here.</p>
+
+<p><strong>Sam Edelman Laguna Weatherproof, $170.</strong> Leather from a Leather Working Group tannery, dual side gore and a heavily lugged outsole. The heel is 1.5 inches, the shaft 5.75 inches. Zappos rates it 4.0 from 42 reviews.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/04.jpg" alt="woman, camel wool coat, black lug sole Chelsea boots, snowy sidewalk, winter">
+<figcaption>A lug sole earns its weight on salted sidewalks. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>Sorel Joan Now Waterproof Chelsea, $190.</strong> The dressier Sorel: waterproof leather or suede, a rubber welt, a leather-wrapped 2-inch block heel and a molded EVERTREAD outsole. Zappos lists $190; some retailers have marked select colours to $119.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/05.jpg" alt="black rubber lug sole, Chelsea boot, wet stones, grip, close up">
+<figcaption>Grip is the whole point of the lug sole in January. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The long-run pair: Blundstone Classic 550</h2>
+
+<p><strong>Blundstone Classic 550, $219.95.</strong> The Classic version of the original 500: water-resistant leather, leather lining, an elastic side and a 1-inch heel. Inside are a removable XRD footbed and the SPS Max Comfort midsole; the outsole is thermoplastic polyurethane. Each boot weighs about 1 lb 8 oz.</p>
+
+<p>Blundstone sizes are Australian; the brand suggests going up half a size for a wide fit. The classic models are water-resistant, not fully waterproof. For slush on a city sidewalk, the 550 is enough.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/06.jpg" alt="woman, ankle boot, window bench, cafe, pulling on boot, winter light">
+<figcaption>Pull-on boots are quicker on a wet morning. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The platform option: Everlane The Lug Chelsea Boot</h2>
+
+<p><strong>Everlane The Lug Chelsea Boot, $238.</strong> A chunky lug platform sole, pull tabs and leather with a water-resistant spray, from a Leather Working Group Gold-rated tannery in Brazil. It rates 4.3 from 71 reviews, true to size; some call the leather stiff. Final sale at $71.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/07.jpg" alt="water droplets, black leather waterproof boot, toe, overcast light, close up">
+<figcaption>Beaded water means treated leather, not waterproof leather. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>How to buy a January boot without regret</h2>
+
+<p><strong>Read the word waterproof literally.</strong> Water-resistant means rain for twenty minutes. Waterproof should mean the elastic is sealed too.</p>
+
+<p><strong>Check the final-sale flag.</strong> Everlane's $71 and J.Crew's deepest markdowns are often final sale. A boot that does not fit is worth nothing.</p>
+
+<p><strong>Order your true size.</strong> Thick wool socks take up room, several of these pairs run tight for some reviewers, and leather stretches little across the instep.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-chelseaboots/08.jpg" alt="woman, wool coat, dark Chelsea boots, streetcar, winter, city">
+<figcaption>A flat Chelsea gets on and off faster than a lace-up. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Questions readers send before they buy</h2>
+<dl class="faq">
+<dt>Is a Chelsea boot warm enough for January?</dt>
+<dd>With wool socks, yes. For snow and puddles, a seam-sealed pair like the Sorel Revel RD is the better call.</dd>
+<dt>Blundstone 550 or Sorel Joan Now?</dt>
+<dd>For walking and casual days, the 550. For a work outfit with a heel, the Joan Now is waterproof and dressier at $190.</dd>
+<dt>Are the J.Crew boots waterproof?</dt>
+<dd>No. Both handle dry cold, salt and light rain. Treat them with a protector and dry them away from a radiator.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">🥾 A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a wardrobe cost-per-wear sheet with a column for the price and a column for the wears, on A4 at home.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Waterproof:</strong> Sorel Revel RD $140 and Joan Now $190 and Sam Edelman Laguna $170. <strong>Water-resistant:</strong> Blundstone 550 and both J.Crew pairs.</li>
+<li><strong>Under $150:</strong> J.Crew Chelsea pull-on $125.99 (from $278, 4.3 from 19 reviews); J.Crew lug-sole $147.99 (from $268, 4.7 from 11 reviews, 0.8-inch heel).</li>
+<li><strong>Best for wet weather:</strong> Sorel Revel RD $140, seam-sealed full-grain leather, EVERTREAD rubber outsole.</li>
+<li><strong>The long-run pair:</strong> Blundstone Classic 550 $219.95, water-resistant leather, leather lining, TPU outsole, 1-inch heel.</li>
+<li><strong>Cost per wear at 100:</strong> $1.26 J.Crew pull-on, $1.40 Revel RD, $1.48 J.Crew lug, $1.70 Laguna, $1.90 Joan Now, $2.20 Blundstone, $2.38 Everlane; at 200, $0.63 to $1.19.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 25 December 2026. Retailer figures of December 2026: Sorel ($140; $190 on Zappos), J.Crew ($278 to $125.99; $268 to $147.99), Sam Edelman ($170 via Zappos), Blundstone ($219.95; $229.95 Claret on Zappos), Everlane ($238, final sale $71). Cost-per-wear figures are our arithmetic. No brand paid for placement. Images are original, generated for this guide. The shop linked above is our own.</footer>
+</div></div>
