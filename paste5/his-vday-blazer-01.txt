@@ -1,0 +1,231 @@
+<style>
+.hie.hie{
+  --ink:#16181c; --muted:#5f6670; --line:#e3e6ea; --bg:#ffffff;
+  --accent:#22303f; --accent-soft:#eef1f4; --khaki:#5c5b46; --sand:#f4f4f1;
+}
+.hie.hie *{box-sizing:border-box}
+.hie.hie{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.8;
+  letter-spacing:.004em;overflow-wrap:break-word;padding:0 4px}
+.hie.hie h1{font-size:2.05em;line-height:1.24;letter-spacing:-.018em;margin:.1em 0 .45em;font-weight:800}
+.hie.hie h2{font-size:1.42em;line-height:1.32;margin:2.3em 0 .6em;padding-top:.4em;border-top:2px solid var(--ink);font-weight:800;letter-spacing:-.01em}
+.hie.hie h3{font-size:1.04em;letter-spacing:.04em;margin:1.9em 0 .45em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.hie.hie p{margin:1.02em 0}
+.hie.hie ul,.hie.hie ol{padding-left:1.3em;margin:1em 0}
+.hie.hie li{margin:.4em 0}
+.hie.hie a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hie.hie strong{font-weight:700;color:#1a56db}
+.hie.hie .meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.hie.hie .lede{font-size:1.1em;line-height:1.72;color:#2a2f36}
+.hie.hie .quick{background:var(--accent-soft);border-radius:12px;padding:20px 24px;margin:26px 0 30px}
+.hie.hie .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:.95em;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .quick ul{margin:.2em 0 0}
+.hie.hie .quick li{font-size:.96em}
+.hie.hie figure{margin:28px 0 30px}
+.hie.hie figure img{width:100%;height:auto;border-radius:10px;display:block}
+.hie.hie figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin-top:8px}
+.hie.hie .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:10px}
+.hie.hie table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.hie.hie th{background:var(--sand);text-align:left;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hie.hie td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hie.hie tr:last-child td{border-bottom:0}
+.hie.hie .tnote{font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hie.hie .item{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0;background:#fcfcfb}
+.hie.hie .item h3{margin:.05em 0 .35em}
+.hie.hie .item p{margin:.35em 0}
+.hie.hie .price{font-size:14.5px;color:var(--muted)}
+.hie.hie .callout{border-left:4px solid var(--khaki);background:#f6f6f2;border-radius:0 10px 10px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hie.hie .faq dt{font-weight:800;margin-top:1.3em;font-size:16.5px}
+.hie.hie .faq dd{margin:.35em 0 0;color:#2b3138}
+.hie.hie footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:640px){
+  .hie.hie{font-size:16.5px}
+  .hie.hie h1{font-size:1.66em}
+  .hie.hie h2{font-size:1.26em}
+}
+
+.hie.hie .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:14px;background:#f7f8fa;text-align:center}
+.hie.hie .promo a.pimg{display:block}
+.hie.hie .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.hie.hie .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#1a2230}
+.hie.hie .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hie.hie .promo .btn{display:inline-block;background:#1a56db;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hie.hie .summary{background:var(--accent-soft);border-radius:12px;padding:20px 24px 22px;margin:42px 0 8px}
+.hie.hie .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:.95em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hie.hie .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hie"><div class="wrap">
+<header class="site"><div class="brand">His Style Edit <span>Valentine's Day 2027 blazers and dress shirts: hopsack and wool jackets, poplin and Oxford shirts, with real prices and cost per wear</span></div></header>
+
+<p class="meta">Updated 28 December 2026 &middot; 6 min read &middot; Valentine's Day blazers and dress shirts for February 2027 &middot; Men 25&ndash;44 &middot; US prices checked December 2026</p>
+<p class="disclaimer">Independent shopping guide, not a promotion. No brand paid for placement. Prices, fabrics and review counts are the retailers' US figures as of 27 to 28 December 2026. This page links to our own printable shop, RoraNote.</p>
+
+<p class="lede">Valentine's Day 2027 is Sunday 14 February, with Presidents' Day the next day. For a man going to dinner, it means one blazer and one dress shirt, worn again all spring.</p>
+
+<p class="lede">Four blazers, $399 to $550, and four dress shirts, $44.99 to $98.50. Two weaves do the work: a hopsack or wool blazer and a poplin or Oxford shirt.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/01.jpg" alt="man, navy wool hopsack blazer, light blue dress shirt, restaurant doorway, evening">
+<figcaption>A navy blazer and a blue shirt cover the night and the next ten dinners. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The February dinner edit in one page</h2>
+<ul>
+<li><strong>Blazers:</strong> Suitsupply Tailored Fit Havana blazer in navy pure wool, $399 (half canvas); Banana Republic Signature Italian Hopsack Suit Jacket, $450, Reda wool hopsack.</li>
+<li><strong>Shirts:</strong> J.Crew poplin shirt with button-down collar, $44.99 (from $89.50, 4.7 from 97 reviews); Uniqlo Oxford Shirt, $49.90, 100% cotton.</li>
+<li><strong>The long run:</strong> Spier &amp; Mackay Navy Hopsack Neo 2 Sportcoat, $498, Hardy Minnis wool, 370 g/m; Brooks Brothers Original Polo Oxford, $98.50.</li>
+</ul>
+</div>
+
+<h2>Two fabrics for a February dinner</h2>
+
+<p><strong>Hopsack</strong> is a basket weave: an open, textured wool cloth that lets air through, hangs straight and resists wrinkles. At 270 to 370 g/m it is warm enough for February and not too heavy indoors.</p>
+
+<p><strong>Worsted wool</strong> is smoother and dressier: a sharp press and a narrow lapel. Hopsack looks relaxed with jeans, worsted wool reads sharper with trousers.</p>
+
+<p><strong>Poplin</strong> is the smooth, matte shirting weave, crisp and slightly formal. <strong>Oxford</strong> is heavier and textured, almost always with a button-down collar.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/02.jpg" alt="navy blue hopsack wool fabric, blazer lapel, open weave, texture, close up">
+<figcaption>Hopsack is the basket weave you can see at arm's length. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The hopsack and wool blazers</h2>
+
+<p><strong>Banana Republic Signature Italian Hopsack Suit Jacket, $450.</strong> Wool hopsack from Italy's Reda mill, tailored slim with a soft Italian shoulder, notch lapel, two-button front, single back vent and full lining. It carries 270 ratings and fell to $252 in the July 2026 sale.</p>
+
+<p><strong>Suitsupply Tailored Fit Havana Blazer, $399.</strong> 100% wool woven by Reda in Italy, half canvas, natural shoulder, notch lapel, jetted pockets; slim through the chest and waist.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/03.jpg" alt="flat lay, navy blazer, white dress shirt, grey wool trousers, leather belt, wooden bench">
+<figcaption>One navy blazer, one white shirt, one grey trouser: the dinner uniform. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>Spier &amp; Mackay Navy Hopsack Neo 2 Sportcoat, $498.</strong> 100% Hardy Minnis wool from England at 370 g/m, half canvas, unpadded Spalla Camicia shoulders, 3-roll-2 front, patch pockets and a hand sewn Milanese lapel buttonhole. Warehouse sale price $199.99, final sale.</p>
+
+<p><strong>J.Crew Ludlow Slim-fit suit jacket in Italian wool, $550.</strong> 100% Italian wool, narrow lapel, two-button, double vent and Bemberg lining, rated 4.7 from 323 reviews. Select colors were $250 to $298.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/04.jpg" alt="man, grey wool blazer, white poplin shirt, cuff, side view, indoor light">
+<figcaption>Show half an inch of cuff. It is the cheapest tailoring trick there is. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The dress shirts</h2>
+
+<p><strong>Uniqlo Oxford Shirt, $49.90.</strong> 100% cotton from triple-twisted yarn, with an S-shaped collar roll and a washed texture. It went to $39.90 in the June 2026 sale.</p>
+
+<p><strong>J.Crew poplin shirt with button-down collar, $44.99.</strong> Down from $89.50, 50% off, rated 4.7 from 97 reviews. Crisp poplin, true to size, and the collar sits well under a blazer without a tie.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/05.jpg" alt="light blue oxford button-down shirt, collar, cuff, cotton texture, folded">
+<figcaption>Oxford cloth is heavier and softer than poplin, and it warms up the look. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>Brooks Brothers Original Polo Button-Down Oxford, $98.50.</strong> 100% cotton, the button-down collar Brooks Brothers invented in 1900, with its roll and six-pleat cuff shirring. Select colors were $39.99 in December 2026.</p>
+
+<p><strong>Charles Tyrwhitt Non-Iron Stretch Poplin Shirt, $129, or $74.75 on the multibuy.</strong> 100% cotton with natural stretch and a non-iron finish, in classic, slim and extra slim fit. Kamakura's Tokyo Slim Fit oxford is $140 to $150.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/06.jpg" alt="man, navy blazer, seen from behind, picking a tie, wooden dresser, warm light">
+<figcaption>No tie is needed with a button-down collar. A poplin spread collar takes one. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Cost per wear for the jacket and the shirt</h2>
+
+<table>
+<tr><th>Item</th><th>Price</th><th>Cloth</th><th>Fit and detail</th><th>Per wear</th></tr>
+<tr><td>Suitsupply Havana blazer, navy</td><td><strong>$399</strong></td><td>100% wool, Reda, half canvas</td><td>Natural shoulder, jetted pockets</td><td>$19.95 / $6.65 (20 / 60)</td></tr>
+<tr><td>Banana Republic Signature Italian Hopsack Suit Jacket</td><td><strong>$450</strong></td><td>Reda wool hopsack</td><td>Slim, soft shoulder, 2-button</td><td>$22.50 / $7.50 (20 / 60)</td></tr>
+<tr><td>Spier &amp; Mackay Navy Hopsack Neo 2 Sportcoat</td><td><strong>$498</strong></td><td>Hardy Minnis wool, 370 g/m</td><td>Half canvas, 3-roll-2, patch pockets</td><td>$24.90 / $8.30 (20 / 60)</td></tr>
+<tr><td>J.Crew Ludlow Slim-fit suit jacket, Italian wool</td><td><strong>$550</strong></td><td>100% Italian wool</td><td>Narrow lapel, double vent</td><td>$27.50 / $9.17 (20 / 60)</td></tr>
+<tr><td>Uniqlo Oxford Shirt</td><td><strong>$49.90</strong></td><td>100% cotton Oxford</td><td>Slim fit, S-shaped collar roll</td><td>$1.66 / $0.50 (30 / 100)</td></tr>
+<tr><td>J.Crew poplin shirt, button-down collar</td><td><strong>$44.99</strong> (from $89.50)</td><td>Cotton poplin</td><td>Button-down collar</td><td>$1.50 / $0.45 (30 / 100)</td></tr>
+<tr><td>Charles Tyrwhitt Non-Iron Stretch Poplin</td><td><strong>$74.75</strong> multibuy ($129)</td><td>100% cotton, non-iron</td><td>Classic, slim or extra slim fit</td><td>$2.49 / $0.75 (30 / 100)</td></tr>
+<tr><td>Brooks Brothers Original Polo Button-Down Oxford</td><td><strong>$98.50</strong></td><td>100% cotton Oxford</td><td>Button-down collar, 6-pleat cuff</td><td>$3.28 / $0.98 (30 / 100)</td></tr>
+</table>
+<p class="tnote">Prices and fabrics: retailer pages, 27 to 28 December 2026. Cost per wear is our arithmetic. Jackets at 20 and 60 wears; shirts at 30 and 100 wears.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/07.jpg" alt="candlelit dinner table, folded napkin, water glasses, navy blazer on chair, evening">
+<figcaption>A blazer over the chair at a candlelit table is the whole point. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Poplin or Oxford, and which collar</h2>
+
+<p><strong>Poplin for a tie, Oxford for no tie.</strong> A poplin spread collar frames a knot; a button-down Oxford collar stays put without one.</p>
+
+<p><strong>Blue is the safe shirt color.</strong> Light blue or white against a navy hopsack blazer is the most reliable pairing; keep the pattern out for this night.</p>
+
+<p><strong>A white shirt with a grey blazer</strong> is the second option if navy reads too close to a work suit.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-blazer/08.jpg" alt="man, navy blazer, walking away, city street, night, dinner date">
+<figcaption>A navy blazer is the one jacket you can wear every week of the year. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Three fit checks before the night</h2>
+
+<p><strong>1. The sleeve.</strong> With the jacket on, half an inch of shirt cuff should show. If none shows, the jacket sleeve is long.</p>
+
+<p><strong>2. The button.</strong> Button the top button standing, leave the bottom one open, and check the jacket pulls lightly at the waist.</p>
+
+<p><strong>3. The collar.</strong> A finger should slide between collar and neck. If it is tight, size up half an inch.</p>
+
+<h2>Questions readers send before they buy</h2>
+<dl class="faq">
+<dt>What should I wear to a Valentine's Day dinner in February 2027?</dt>
+<dd>A navy or grey wool blazer over a light blue or white dress shirt, with dark trousers. A tie is optional.</dd>
+<dt>Is a hopsack blazer too casual for dinner?</dt>
+<dd>No. Hopsack is textured but tailored, so it reads sharp with trousers and relaxes with jeans.</dd>
+<dt>Which shirt is the best value?</dt>
+<dd>The J.Crew poplin at $44.99 is the lowest price here, and the Uniqlo Oxford at $49.90 is the cheapest Oxford.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">👔 A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a wardrobe cost-per-wear sheet with a column for the price and a column for the wears, on A4 to print.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Blazer:</strong> Suitsupply Tailored Fit Havana in navy pure wool, $399 (half canvas); Banana Republic Signature Italian Hopsack Suit Jacket, $450, Reda wool hopsack.</li>
+<li><strong>Upmarket:</strong> Spier &amp; Mackay Navy Hopsack Neo 2 Sportcoat, $498; J.Crew Ludlow Slim-fit jacket in Italian wool, $550 (4.7 from 323 reviews).</li>
+<li><strong>Shirt:</strong> J.Crew poplin shirt with button-down collar, $44.99 (from $89.50); Uniqlo Oxford Shirt, $49.90; Brooks Brothers Original Polo Oxford, $98.50.</li>
+<li><strong>Poplin or Oxford:</strong> poplin with a spread collar takes a tie; an Oxford button-down collar stays put without one.</li>
+<li><strong>Cost per wear:</strong> blazers $19.95 to $27.50 at 20 wears ($6.65 to $9.17 at 60); shirts $1.50 to $3.28 at 30 wears ($0.45 to $0.98 at 100).</li>
+</ul>
+</section>
+
+<footer>Written and checked on 28 December 2026. Retailer figures, 27 to 28 December 2026: Suitsupply ($399), Banana Republic ($450), Spier &amp; Mackay ($498), J.Crew ($550; $44.99), Uniqlo ($49.90), Charles Tyrwhitt ($129; $74.75 multibuy), Brooks Brothers ($98.50), Kamakura ($140 to $150). Cost per wear is our arithmetic. No brand paid. Images are original. The shop above is our own.</footer>
+</div></div>
