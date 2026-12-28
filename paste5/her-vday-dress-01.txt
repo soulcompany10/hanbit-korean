@@ -1,0 +1,238 @@
+<style>
+.hse.hse{
+  --ink:#1d1a17; --muted:#6b625a; --line:#e7e0d7; --bg:#fffdfa;
+  --accent:#7a2f27; --accent-soft:#f7ece8; --olive:#3f4a36; --sand:#f3ede3;
+}
+.hse.hse *{box-sizing:border-box}
+.hse.hse{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:Georgia,'Times New Roman',-apple-system,'Segoe UI',sans-serif;font-size:18px;line-height:1.78;
+  letter-spacing:.002em;overflow-wrap:break-word;padding:0 4px}
+.hse.hse h1{font-family:'Didot','Bodoni MT',Georgia,serif;font-size:2.15em;line-height:1.22;letter-spacing:-.012em;margin:.1em 0 .45em;font-weight:600}
+.hse.hse h2{font-family:'Didot','Bodoni MT',Georgia,serif;font-size:1.5em;line-height:1.3;margin:2.3em 0 .65em;padding-top:.35em;border-top:1px solid var(--line);font-weight:600}
+.hse.hse h3{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:1.02em;letter-spacing:.06em;text-transform:uppercase;margin:1.9em 0 .5em;color:var(--accent);font-weight:700}
+.hse.hse p{margin:1.02em 0}
+.hse.hse ul,.hse.hse ol{padding-left:1.3em;margin:1em 0}
+.hse.hse li{margin:.42em 0}
+.hse.hse a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hse.hse strong{font-weight:700;color:#c2185b}
+.hse.hse .meta{color:var(--muted);font-size:15px;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0 0 8px}
+.hse.hse .lede{font-size:1.12em;line-height:1.7;color:#332c26}
+.hse.hse .quick{background:var(--accent-soft);border-radius:14px;padding:20px 24px;margin:26px 0 30px}
+.hse.hse .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:1.05em;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hse.hse .quick ul{margin:.2em 0 0}
+.hse.hse .quick li{font-size:.96em}
+.hse.hse figure{margin:28px 0 30px}
+.hse.hse figure img{width:100%;height:auto;border-radius:12px;display:block}
+.hse.hse figcaption{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:14px;line-height:1.55;
+  color:var(--muted);margin-top:9px}
+.hse.hse .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:12px}
+.hse.hse table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.6;
+  font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.hse.hse th{background:var(--sand);text-align:left;font-weight:700;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hse.hse td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hse.hse tr:last-child td{border-bottom:0}
+.hse.hse .tnote{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hse.hse .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:18px 0}
+.hse.hse .card h3{margin:.05em 0 .4em}
+.hse.hse .card p{margin:.4em 0}
+.hse.hse .callout{border-left:4px solid var(--olive);background:#f6f5ef;border-radius:0 12px 12px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hse.hse .faq dt{font-weight:700;margin-top:1.35em;font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:16.5px}
+.hse.hse .faq dd{margin:.4em 0 0;color:#2f2a25}
+.hse.hse footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);
+  font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.6}
+@media(max-width:640px){
+  .hse.hse{font-size:17px}
+  .hse.hse h1{font-size:1.72em}
+  .hse.hse h2{font-size:1.3em}
+}
+
+.hse.hse .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#fcf9f5;text-align:center}
+.hse.hse .promo a.pimg{display:block}
+.hse.hse .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.hse.hse .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#3a2420}
+.hse.hse .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hse.hse .promo .btn{display:inline-block;background:#c2185b;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hse.hse .summary{background:var(--accent-soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px}
+.hse.hse .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:1.06em;letter-spacing:.02em;color:var(--accent)}
+.hse.hse .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hse.hse .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hse"><div class="wrap">
+<header class="site"><div class="brand">Her Style Edit <span>Valentine's Day 2027 date-night dresses: silk slips, blazer dresses and knit wraps, with real prices and cost per wear</span></div></header>
+
+<p class="meta">Updated 28 December 2026 &middot; 6 min read &middot; Valentine's Day date-night dresses for February 2027 &middot; Women 25&ndash;44 &middot; US prices checked December 2026</p>
+<p class="disclaimer">Independent shopping guide, not a promotion. No brand paid for placement. Prices, fabrics and review counts are the retailers' US figures as of 27 to 28 December 2026. This page links to our own printable shop, RoraNote.</p>
+
+<p class="lede">Valentine's Day 2027 falls on Sunday 14 February, with Presidents' Day on the 15th. That makes one of two evenings: a dinner on the Saturday or the Sunday.</p>
+
+<p class="lede">Three dresses cover the night: a silk slip, a blazer dress and a knit wrap. Here are eight, $59.90 to $378, with what each is made of and what it costs a wear.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/01.jpg" alt="woman, satin slip dress, blazer, restaurant doorway, evening, date night outfit">
+<figcaption>A slip dress with a blazer over the shoulders is the February answer. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The Valentine's dress edit in one page</h2>
+<ul>
+<li><strong>Under $100:</strong> Quince 100% Washable Silk Slip Dress, $89.90, 100% mulberry silk, bias cut; Quince Tencel Jersey Midi Wrap Dress, $59.90.</li>
+<li><strong>Tailored:</strong> Mango blazer-style dress with belt, $129.99; J.Crew double-breasted blazer-dress in Italian stretch wool, $337.99 (4.3 from 13 reviews).</li>
+<li><strong>Statement:</strong> L'AGENCE Jodie silk slip, $288 (from $575), silk charmeuse; Reformation Jillian silk maxi, $378, 19mm silk charmeuse, open back.</li>
+</ul>
+</div>
+
+<h2>Three dresses, three moods</h2>
+
+<p><strong>The slip dress</strong> is the softest: a bias cut that skims, thin straps and a hem from knee to floor. Check the strap adjusters, lining and length.</p>
+
+<p><strong>The blazer dress</strong> is the tailored one: it carries its own shape through the shoulder and lapel, so it needs only tights and a heel.</p>
+
+<p><strong>The knit wrap dress</strong> is the comfortable one: a tie at the waist defines the shape and a stretch knit forgives a long dinner.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/02.jpg" alt="pink satin fabric, silk folds, sheen, evening light, dress material">
+<figcaption>Satin is the weave that catches candlelight. Silk is the fiber under it. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Silk and satin slip dresses</h2>
+
+<p><strong>Quince 100% Washable Silk Slip Dress, $89.90.</strong> 100% mulberry silk in a satin finish, bias cut at midi length with adjustable straps. Oeko-Tex certified, machine washable, 4,767 reviews, listed against a $228 traditional retail price.</p>
+
+<p><strong>L'AGENCE Jodie Silk Slip Dress, $288</strong> (from $575). 100% silk charmeuse, bias cut, soft V-neck, adjustable spaghetti straps and about 38 inches from shoulder to hem at knee length. Rated 5.0 from 24 reviews.</p>
+
+<p><strong>Reformation Jillian Silk Dress, $378.</strong> A maxi in 19mm silk charmeuse with an adjustable halter-style neckline, contrast paneling at the waist and an open back, lined in viscose. Reviewers say it runs large.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/03.jpg" alt="flat lay, pink slip dress, black blazer, heels, clutch, wooden bench">
+<figcaption>One dress, one blazer, one heel. Most nights need nothing else. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Blazer dresses</h2>
+
+<p><strong>J.Crew Collection double-breasted blazer-dress, $337.99.</strong> An Italian stretch wool blend, double-breasted, black, rated 4.3 from 13 reviews. Shoppers describe a polished cut that sits above the knee, with real pockets.</p>
+
+<p><strong>Mango blazer-style dress with belt, $129.99.</strong> Notched lapels, wrap front, double-breasted closure and a buckle belt in a cropped, fully lined length. Mango also lists a straight blazer-style dress at $89.99 (from $129.99).</p>
+
+<p>A blazer dress replaces the jacket: sheer black tights, a pointed heel and a small bag, and you are done.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/04.jpg" alt="black blazer dress, belt, city street dusk, structured shoulders, date night">
+<figcaption>Shoulders and lapels do the work, so the rest stays simple. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Knit wrap dresses</h2>
+
+<p><strong>Banana Republic Knit Wrap Midi Dress, $159.99</strong> (from $198). 51% viscose rayon, 42% nylon and 7% spandex, with a tie at the hip and a high crew neck, in XXS to XXL plus petite.</p>
+
+<p><strong>Quince Tencel Jersey Midi Wrap Dress, $59.90.</strong> 95% Tencel and 5% spandex, with a surplice neckline, turn-back collar, elbow-length sleeves and an asymmetric hem, in 1,219 reviews. Quince also lists a 100% silk jersey midi wrap dress at $149.90, rated 4.7.</p>
+
+<p>Knit is the warmest of the three in February. Tie it at the narrowest part of the waist and keep the neckline open with a fine necklace.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/05.jpg" alt="knit wrap dress, tie waist, raspberry pink, ribbed knit, close up">
+<figcaption>The tie is what makes a wrap dress a wrap dress. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Cost per wear for a dress worn 10 times</h2>
+
+<table>
+<tr><th>Dress</th><th>Price</th><th>Fabric</th><th>Length and fit</th><th>Per wear, 10 / 30</th></tr>
+<tr><td>Quince Tencel Jersey Midi Wrap Dress</td><td><strong>$59.90</strong></td><td>95% Tencel, 5% spandex</td><td>Midi, surplice neck, elbow sleeve</td><td>$5.99 / $2.00</td></tr>
+<tr><td>Quince 100% Washable Silk Slip Dress</td><td><strong>$89.90</strong></td><td>100% mulberry silk, satin</td><td>Midi, bias cut, adjustable straps</td><td>$8.99 / $3.00</td></tr>
+<tr><td>Mango blazer-style dress with belt</td><td><strong>$129.99</strong></td><td>Polyester blend, lined</td><td>Cropped, double-breasted, belt</td><td>$13.00 / $4.33</td></tr>
+<tr><td>Quince 100% Silk Jersey Midi Wrap Dress</td><td><strong>$149.90</strong></td><td>100% silk jersey</td><td>Midi wrap, 4.7 rating</td><td>$14.99 / $5.00</td></tr>
+<tr><td>Banana Republic Knit Wrap Midi Dress</td><td><strong>$159.99</strong> (from $198)</td><td>Viscose, nylon, spandex</td><td>Midi, tie at hip, crew neck</td><td>$16.00 / $5.33</td></tr>
+<tr><td>L'AGENCE Jodie Silk Slip Dress</td><td><strong>$288</strong> (from $575)</td><td>100% silk charmeuse</td><td>Knee length, about 38 in</td><td>$28.80 / $9.60</td></tr>
+<tr><td>J.Crew double-breasted blazer-dress</td><td><strong>$337.99</strong></td><td>Italian stretch wool blend</td><td>Above the knee, 4.3 from 13 reviews</td><td>$33.80 / $11.27</td></tr>
+<tr><td>Reformation Jillian Silk Dress</td><td><strong>$378</strong></td><td>19mm silk charmeuse, lined</td><td>Maxi, halter neck, open back</td><td>$37.80 / $12.60</td></tr>
+</table>
+<p class="tnote">Prices and fabrics: retailer product pages, 27 to 28 December 2026. Cost per wear is our arithmetic. The 30 wear column counts dinners through 2027.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/06.jpg" alt="woman, knit wrap dress, candlelit dinner table, restaurant, evening, seen from behind">
+<figcaption>The cheapest dress here costs $5.99 a night across ten dates. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>How to spend less on the night itself</h2>
+
+<p><strong>Buy one dress, not three.</strong> Pick the silhouette you will wear again in March: a slip under a jacket, a blazer dress for work events, a knit wrap for brunch.</p>
+
+<p><strong>Check the final sale flag.</strong> Some of the deepest markdowns, including the L'AGENCE slip at $288, are final sale in certain colors.</p>
+
+<p><strong>Reuse the shoes and the coat.</strong> A slip wants a strappy sandal; a blazer dress a pointed pump. Add tights and a wool coat and the outfit handles a cold Sunday.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/07.jpg" alt="long silk dress hem, strappy heeled sandal, stone step, night, street light">
+<figcaption>Hem length decides the shoe. A maxi hides most of it. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Getting ready for a cold February evening</h2>
+
+<p><strong>Book the table before the dress.</strong> Valentine's Day 2027 is a Sunday, and many restaurants run their set menu on the Saturday night.</p>
+
+<p><strong>Layer for the walk.</strong> A blazer over a slip, a long coat over a wrap, opaque tights under the blazer dress. February evenings in most of the US are below 40 degrees.</p>
+
+<p><strong>Keep the jewelry simple.</strong> A slip shows shoulders, so small earrings and a fine necklace are enough. A blazer dress already has lapels.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/her-vday-dress/08.jpg" alt="woman, long silk dress, walking away, city sidewalk, evening, date night">
+<figcaption>One silk dress in a deep shade will look right from February into spring. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Questions readers send before they buy</h2>
+<dl class="faq">
+<dt>What should I wear to a Valentine's Day dinner in February 2027?</dt>
+<dd>Any of the three: a silk slip under a blazer, a blazer dress with tights, or a knit wrap dress.</dd>
+<dt>Is a slip dress warm enough in February?</dt>
+<dd>Not on its own. Wear it under a blazer or a long coat, add tights, and plan the walk from the car to the door.</dd>
+<dt>Which dress is the best value?</dt>
+<dd>The Quince Tencel wrap at $59.90 is the cheapest, and the Quince washable silk slip at $89.90 is the lowest priced real silk here.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">👗 A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a cost-per-wear sheet with a column for the price and a column for the wears, on A4.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Silk slip:</strong> Quince 100% Washable Silk Slip Dress, $89.90, mulberry silk bias midi; L'AGENCE Jodie, $288 (from $575); Reformation Jillian maxi, $378.</li>
+<li><strong>Blazer dress:</strong> Mango blazer-style dress with belt, $129.99; J.Crew double-breasted blazer-dress, $337.99 (4.3 from 13 reviews).</li>
+<li><strong>Knit wrap:</strong> Quince Tencel Jersey Midi Wrap Dress, $59.90 (1,219 reviews); Banana Republic Knit Wrap Midi Dress, $159.99 (from $198).</li>
+<li><strong>Cost per wear at 10 nights:</strong> $5.99 Quince Tencel, $8.99 Quince silk slip, $13.00 Mango, $14.99 Quince silk wrap, $16.00 Banana Republic, $28.80 L'AGENCE, $33.80 J.Crew, $37.80 Reformation.</li>
+<li><strong>Practical:</strong> Valentine's Day 2027 is Sunday 14 February. Book the table first, check the final sale flag, and layer for the walk.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 28 December 2026. Retailer figures, 27 to 28 December 2026: Quince ($89.90; $59.90; $149.90), L'AGENCE ($288, from $575), Reformation ($378), J.Crew ($337.99), Mango ($129.99), Banana Republic ($159.99). Cost per wear is our arithmetic. No brand paid. Images are original. The shop above is our own.</footer>
+</div></div>
