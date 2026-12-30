@@ -1,0 +1,200 @@
+<style>
+.sgk{--ink:#241c15;--muted:#7a6a56;--line:#e6dbc4;--gold:#a88248;--gold2:#c9ab74;--soft:#f8f2e6;--accent:#7a5522;
+ background:#fdfbf6;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ line-height:1.72;font-size:17.5px}
+.sgk .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.sgk header.site{border-bottom:3px solid var(--gold);padding:14px 0 12px;margin-bottom:22px}
+.sgk .brand{font-family:Georgia,"Times New Roman",serif;font-weight:800;font-size:21px;letter-spacing:.02em;color:var(--gold)}
+.sgk .brand span{display:block;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:500;font-size:12.5px;letter-spacing:.04em;color:var(--muted);margin-top:6px}
+.sgk p{margin:0 0 1.05em}
+.sgk .meta{font-size:13px;letter-spacing:.02em;color:var(--muted);margin-bottom:14px}
+.sgk .disclaimer{font-size:14px;line-height:1.65;color:#6a5b47;background:var(--soft);border-left:3px solid var(--gold2);padding:13px 16px;margin:0 0 28px}
+.sgk h2{font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1.3;margin:44px 0 14px;font-weight:700;color:#1f1710;letter-spacing:-.005em}
+.sgk a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.sgk strong{font-weight:700;color:#1a130d}
+.sgk .quick{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:0 0 30px;border:1px solid var(--line)}
+.sgk .quick h2{margin:0 0 .5em;font-size:21px;color:var(--gold)}
+.sgk .quick ul{margin:0;padding-left:1.2em}
+.sgk .quick li{margin:.5em 0;font-size:16.5px}
+.sgk .banner{margin:26px 0 30px;text-align:center}
+.sgk .banner a{display:block}
+.sgk .banner img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:2px;border:1px solid var(--line)}
+.sgk figure{margin:28px 0 34px}
+.sgk figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(40,30,15,.10)}
+.sgk figcaption{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px}
+.sgk ul{padding-left:1.2em}
+.sgk li{margin:.45em 0}
+.sgk .tw{overflow-x:auto;margin:24px 0 26px}
+.sgk table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.sgk th{background:#8f6b34;color:#fff;text-align:left;padding:10px 12px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.sgk td{border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top}
+.sgk tr:nth-child(even) td{background:#faf6ec}
+.sgk .tnote{font-size:13px;line-height:1.6;color:var(--muted);margin:-14px 0 26px}
+.sgk .faq dt{font-weight:700;margin-top:16px;color:#1a130d}
+.sgk .faq dd{margin:6px 0 0;padding-bottom:2px}
+.sgk .promo{margin:30px 0 28px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--soft);text-align:center}
+.sgk .promo .copy{font-size:16.5px;line-height:1.6;margin:0 0 8px;font-weight:700;color:#4a3416}
+.sgk .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 14px}
+.sgk .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px}
+.sgk .promo .links a{color:var(--accent);text-decoration:underline}
+.sgk .promo .btn{display:inline-block;background:#231c16;color:#faf6ee;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:2px;font-size:15px}
+.sgk blockquote.samenvatting{margin:34px 0 12px;padding:20px 24px;background:var(--soft);border-left:4px solid var(--gold);border-radius:10px;font-size:16px;line-height:1.65;color:#241c15}
+.sgk blockquote.samenvatting p{margin:0 0 .4em}
+.sgk blockquote.samenvatting p:last-child{margin-bottom:0}
+.sgk footer{font-size:12.5px;line-height:1.65;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.sgk{font-size:16.5px}.sgk h2{font-size:22px}.sgk table{font-size:13.5px}}
+</style>
+<div class="sgk"><div class="wrap">
+<header class="site"><div class="brand">Slim Geld &amp; Kalender <span>2027 Slim Plannen in 3 Stappen: Maandbudget, Feestdagen en Verjaardagen Overzichtelijk Houden</span></div></header>
+
+<p class="meta">Bijgewerkt 30 december 2026 &middot; 6 min leestijd &middot; 2027 plannen &middot; cijfers gecontroleerd in december 2026</p>
+<p class="disclaimer">Onafhankelijke gids, geen persoonlijk financieel advies. Cijfers: Rijksoverheid, CBS en Nibud. De winkel hieronder is van onszelf.</p>
+
+<p class="lede">Elk jaar neem je je voor om het bij te houden: een huishoudboekje, feestdagen en verjaardagen. Na twee weken ligt het weer in een la.</p>
+
+<p class="lede">Dat ligt niet aan jou. Je probeert drie dingen op drie plekken bij te houden. Hier zet je ze in drie stappen op één plek, en kost het je daarna tien minuten per maand.</p>
+
+<figure>
+<img width="1000" height="760" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/nl-2027-plan/01-maandbudget.jpg" alt="Maandbudget 2027, huishoudboekje, vaste lasten, inkomsten, sparen, printable pdf">
+<figcaption>Maandbudget 2027: één pagina per maand. <small>&mdash; foto: RoraNote</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>De 3 stappen in één oogopslag</h2>
+<ul>
+<li><strong>Stap 1 &middot; Maandbudget:</strong> netto-inkomen, vaste lasten en variabele kosten op één pagina. Zet 10% apart voor je buffer.</li>
+<li><strong>Stap 2 &middot; Feestdagen:</strong> elf officiële feestdagen en drie schoolvakantieregio's in 2027.</li>
+<li><strong>Stap 3 &middot; Verjaardagen:</strong> schrijf ze één keer op in een ongedateerde verjaardagskalender.</li>
+</ul>
+</div>
+
+<p class="banner"><a href="https://roranote.gumroad.com/l/de-kern-vier-2027-bundel" target="_blank" rel="noopener"><img width="1200" height="360" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/nl-banner-2026-12-30/nl-banner-bundel.png" alt="Bundle De Kern Vier 2027, verjaardagskalender, feestdagen, maandbudget, printable pdf, $12.99"></a></p>
+
+<h2>Stap 1: Maandbudget. Kijk eerst wat er echt binnenkomt</h2>
+
+<p>Begin met je netto-inkomen. Kijk in je bankapp naar je salaris of uitkering van de laatste drie maanden. Alleen netto telt: belasting en premies kun je niet uitgeven.</p>
+
+<p>Daarna de vaste lasten: huur of hypotheek, energie, water, zorgverzekering, gemeentelijke belastingen, internet en tv, telefoon, vervoer en abonnementen. Elk bedrag op een eigen regel.</p>
+
+<p>Variabele kosten zijn het lastigst: boodschappen, kleding, uitgaan, sport en kleine aankopen. Tel ze op met je afschriften van de vorige maand erbij.</p>
+
+<p>De inflatie helpt niet mee: in november 2026 waren prijzen 3,4 procent hoger dan een jaar eerder (CBS), energie 11,0 procent. Kijk daarom je energietarief en abonnementen na.</p>
+
+<p>Zet ook een potje neer voor zorgkosten. Het verplichte eigen risico is in 2027 €400 (2026: €385), ongeveer €34 per maand. De huisarts valt er niet onder, de meeste ziekenhuiszorg wel.</p>
+
+<p>Wat overblijft, is voor je buffer. Het Nibud adviseert ongeveer 10 procent van je netto-inkomen apart te zetten, met drie tot zes maanden vaste lasten als vuistregel: bij €1.642 is dat €4.926 tot €9.852.</p>
+
+<p>Een voorbeeldbudget voor €3.200 netto per maand (ons rekenvoorbeeld):</p>
+
+<div class="tw"><table>
+<tr><th>Post</th><th>Voorbeeld per maand</th></tr>
+<tr><td>Netto-inkomen</td><td>€3.200</td></tr>
+<tr><td>Vaste lasten (huur 1.100, energie 160, water 22, zorg 140, belastingen 40, internet 55, telefoon 20, vervoer 70, abonnementen 35)</td><td>€1.642</td></tr>
+<tr><td>Variabele kosten (boodschappen 420, kleding 60, uitgaan 80, sport 35, overig 60)</td><td>€655</td></tr>
+<tr><td>Buffer (10% van netto)</td><td>€320</td></tr>
+<tr><td>Potjes (eigen risico 34, vakantie 100, cadeaus 40, onvoorzien 60)</td><td>€234</td></tr>
+<tr><td>Extra aflossen</td><td>€183</td></tr>
+<tr><td>Sparen voor een doel</td><td>€166</td></tr>
+<tr><td>Totaal</td><td>€3.200</td></tr>
+</table></div>
+<p class="tnote">Ons rekenvoorbeeld: €1.642 + €655 + €320 + €234 + €183 + €166 = €3.200.</p>
+
+<h2>Stap 2: Feestdagen en schoolvakanties van 2027</h2>
+
+<p>Nederland heeft in 2027 elf officiële feestdagen. Zeven vallen op maandag tot en met vrijdag.</p>
+
+<div class="tw"><table>
+<tr><th>Datum</th><th>Feestdag</th></tr>
+<tr><td>Vr 1 januari</td><td>Nieuwjaarsdag</td></tr>
+<tr><td>Vr 26 maart</td><td>Goede Vrijdag</td></tr>
+<tr><td>Zo 28 en ma 29 maart</td><td>Eerste en tweede paasdag</td></tr>
+<tr><td>Di 27 april</td><td>Koningsdag</td></tr>
+<tr><td>Wo 5 mei</td><td>Bevrijdingsdag</td></tr>
+<tr><td>Do 6 mei</td><td>Hemelvaartsdag</td></tr>
+<tr><td>Zo 16 en ma 17 mei</td><td>Eerste en tweede pinksterdag</td></tr>
+<tr><td>Za 25 en zo 26 december</td><td>Eerste en tweede kerstdag</td></tr>
+</table></div>
+<p class="tnote">Bron: Rijksoverheid, officiële feestdagen 2027.</p>
+
+<p>Let op: geen wet regelt een vrije dag op een feestdag; dat staat in je cao of arbeidsovereenkomst. Goede Vrijdag en Bevrijdingsdag zijn voor veel werknemers gewone werkdagen.</p>
+
+<p>Bevrijdingsdag (wo 5 mei) en Hemelvaartsdag (do 6 mei) liggen naast elkaar. Met vrijdag 7 mei erbij is het een lang weekend.</p>
+
+<p>De schoolvakanties verschillen per regio. Meivakantie: 24 april tot en met 2 mei, overal. Zomervakantie (zes weken): vanaf 10 juli (Noord), 17 juli (Midden) of 24 juli (Zuid). Voorjaarsvakantie (advies): 13 tot en met 21 februari in Zuid, 20 tot en met 28 februari in Noord en Midden. Kerstvakantie: 25 december tot en met 9 januari. Kijk voor afwijkingen in de schoolgids.</p>
+
+<figure>
+<img width="1000" height="760" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/nl-2027-plan/02-feestdagen.jpg" alt="Feestdagen 2027, schoolvakanties, Nederlandse feestdagen, officiële feestdagen, kalender 2027, printable">
+<figcaption>Feestdagen en schoolvakanties 2027 op twee bladen. <small>&mdash; foto: RoraNote</small></figcaption>
+</figure>
+
+<h2>Stap 3: Verjaardagen. Schrijf ze één keer op</h2>
+
+<p>Een verjaardagskalender is een oer-Hollands ding: twaalf maanden, dagen 1 tot en met 31, geen enkel jaar erin. Je schrijft een naam één keer op en gebruikt hem elk jaar opnieuw.</p>
+
+<p>Hang hem op een plek waar je elke dag langskomt: de keuken, de gang of de toiletdeur.</p>
+
+<p>Zo verzamel je alle data in een kwartier:</p>
+<ul>
+<li>Loop je telefooncontacten of de familiegroepsapp na; kijk eerst wat je al hebt.</li>
+<li>Zet namen op de juiste maand en dag; bij ouders ook hun kinderen.</li>
+<li>Zet in de maand vóór de verjaardag een streepje: dan heb je tijd voor een cadeau.</li>
+<li>Maak een potje cadeaus in je maandbudget (in het voorbeeld €40 per maand).</li>
+</ul>
+
+<p>De A4-versie hang je aan de muur. De WC-formaat A5 heeft twee kolommen per maand (1 tot 16 en 17 tot 31), zodat de regels ruim blijven.</p>
+
+<figure>
+<img width="1000" height="760" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/nl-2027-plan/03-verjaardagskalender-a4.jpg" alt="Verjaardagskalender 2027, verjaardagskalender A4, Nederlandse verjaardagskalender, wit en goud, printable pdf">
+<figcaption>Verjaardagskalender 2027 op A4: twaalf ongedateerde maanden, wit met goud. <small>&mdash; foto: RoraNote</small></figcaption>
+</figure>
+
+<figure>
+<img width="1000" height="760" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/nl-2027-plan/04-verjaardagskalender-a5.jpg" alt="Verjaardagskalender WC-formaat, A5 verjaardagskalender, verjaardagskalender 2027, compact, printable pdf">
+<figcaption>WC-formaat A5: compact voor de toiletdeur of een smalle muur. <small>&mdash; foto: RoraNote</small></figcaption>
+</figure>
+
+<h2>De tienminutengewoonte: één vast moment per maand</h2>
+
+<p>Plan één vast moment per maand, bijvoorbeeld de eerste maandagochtend, en houd het op tien minuten.</p>
+
+<p><strong>2 minuten:</strong> vul in je maandbudget in wat je echt hebt uitgegeven naast wat je begrootte.</p>
+<p><strong>3 minuten:</strong> kijk welke verjaardagen en feestdagen er deze en volgende maand aankomen.</p>
+<p><strong>2 minuten:</strong> zet het bedrag voor je buffer over (Nibud: ongeveer 10 procent van je netto-inkomen).</p>
+<p><strong>3 minuten:</strong> loop je vaste lasten na: is er een abonnement opgezegd of een tarief veranderd? Pas het aan.</p>
+
+<p>Twaalf keer per jaar en je hebt zicht op je geld, je vrije dagen en je agenda.</p>
+
+<h2>Vragen die lezers stellen</h2>
+<dl class="faq">
+<dt>Wanneer zijn de officiële feestdagen in 2027?</dt>
+<dd>Nieuwjaarsdag 1 januari, Goede Vrijdag 26 maart, Pasen 28 en 29 maart, Koningsdag 27 april, Bevrijdingsdag 5 mei, Hemelvaartsdag 6 mei, Pinksteren 16 en 17 mei, Kerstmis 25 en 26 december: elf officiële feestdagen.</dd>
+<dt>Heb ik op een officiële feestdag altijd vrij?</dt>
+<dd>Nee. Geen wet regelt een vrije dag; je cao of arbeidsovereenkomst bepaalt of je vrij bent. Goede Vrijdag en Bevrijdingsdag zijn voor veel werknemers gewone werkdagen.</dd>
+<dt>Hoeveel geld moet ik achter de hand houden?</dt>
+<dd>Het Nibud adviseert maandelijks ongeveer 10 procent van je netto-inkomen te sparen. Een vuistregel is drie tot zes maanden vaste lasten: bij €1.642 is dat €4.926 tot €9.852.</dd>
+</dl>
+
+<figure>
+<img width="880" height="1000" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/nl-2027-plan/05-bundel.jpg" alt="De Kern Vier 2027, bundel, verjaardagskalender, feestdagen, maandbudget, printable pdf">
+<figcaption>De vier kernproducten samen. <small>&mdash; foto: RoraNote</small></figcaption>
+</figure>
+
+<aside class="promo">
+<p class="copy">🗓️ Vier printbare plannen voor 2027 die je thuis op A4 print en invult.</p>
+<p class="items">Bij <strong>RoraNote</strong>: de <strong>Verjaardagskalender 2027</strong> (A4 en WC-formaat A5), <strong>Feestdagen &amp; Schoolvakanties 2027</strong> en <strong>Maandbudget 2027</strong>. Samen in de bundel <em>De Kern Vier 2027</em> voor <strong>$12.99</strong> in plaats van $19.96, direct als PDF.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; verjaardagskalenders nu <strong>40% korting</strong> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://roranote.gumroad.com/l/de-kern-vier-2027-bundel" target="_blank" rel="noopener">Bekijk De Kern Vier 2027 &rarr;</a>
+</aside>
+
+<p class="banner"><a href="https://roranote.gumroad.com/l/verjaardagskalender-2027-a4" target="_blank" rel="noopener"><img width="1200" height="360" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/nl-banner-2026-12-30/nl-banner-verjaardag.png" alt="Verjaardagskalender 2027 A4, Nederlandse verjaardagskalender, wit en goud, printable pdf, $4.99"></a></p>
+
+<blockquote class="samenvatting">
+<p><strong>In 5 regels</strong></p>
+<p>1. <strong>Maandbudget:</strong> netto-inkomen op, vaste lasten eronder en 10% van je netto naar je buffer (Nibud).</p>
+<p>2. <strong>Feestdagen:</strong> elf officiële feestdagen in 2027, zeven op maandag tot en met vrijdag.</p>
+<p>3. <strong>Schoolvakanties:</strong> meivakantie 24 april tot en met 2 mei; zomervakantie per regio vanaf 10, 17 of 24 juli.</p>
+<p>4. <strong>Verjaardagen:</strong> schrijf ze één keer op in een ongedateerde kalender en houd elke eerste maandag tien minuten vrij voor geld en agenda.</p>
+</blockquote>
+
+<footer>Geschreven en gecontroleerd op 30 december 2026. Bronnen: Rijksoverheid, CBS (november 2026), Nibud (mei 2026). Rekenvoorbeeld is van onszelf. Algemene informatie, geen persoonlijk financieel advies.</footer>
+</div></div>
