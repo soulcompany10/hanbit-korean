@@ -1,0 +1,237 @@
+<style>
+.hie.hie{
+  --ink:#16181c; --muted:#5f6670; --line:#e3e6ea; --bg:#ffffff;
+  --accent:#22303f; --accent-soft:#eef1f4; --khaki:#5c5b46; --sand:#f4f4f1;
+}
+.hie.hie *{box-sizing:border-box}
+.hie.hie{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.8;
+  letter-spacing:.004em;overflow-wrap:break-word;padding:0 4px}
+.hie.hie h1{font-size:2.05em;line-height:1.24;letter-spacing:-.018em;margin:.1em 0 .45em;font-weight:800}
+.hie.hie h2{font-size:1.42em;line-height:1.32;margin:2.3em 0 .6em;padding-top:.4em;border-top:2px solid var(--ink);font-weight:800;letter-spacing:-.01em}
+.hie.hie h3{font-size:1.04em;letter-spacing:.04em;margin:1.9em 0 .45em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.hie.hie p{margin:1.02em 0}
+.hie.hie ul,.hie.hie ol{padding-left:1.3em;margin:1em 0}
+.hie.hie li{margin:.4em 0}
+.hie.hie a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hie.hie strong{font-weight:700;color:#1a56db}
+.hie.hie .meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.hie.hie .lede{font-size:1.1em;line-height:1.72;color:#2a2f36}
+.hie.hie .quick{background:var(--accent-soft);border-radius:12px;padding:20px 24px;margin:26px 0 30px}
+.hie.hie .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:.95em;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .quick ul{margin:.2em 0 0}
+.hie.hie .quick li{font-size:.96em}
+.hie.hie figure{margin:28px 0 30px}
+.hie.hie figure img{width:100%;height:auto;border-radius:10px;display:block}
+.hie.hie figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin-top:8px}
+.hie.hie .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:10px}
+.hie.hie table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.hie.hie th{background:var(--sand);text-align:left;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hie.hie td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hie.hie tr:last-child td{border-bottom:0}
+.hie.hie .tnote{font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hie.hie .item{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0;background:#fcfcfb}
+.hie.hie .item h3{margin:.05em 0 .35em}
+.hie.hie .item p{margin:.35em 0}
+.hie.hie .price{font-size:14.5px;color:var(--muted)}
+.hie.hie .callout{border-left:4px solid var(--khaki);background:#f6f6f2;border-radius:0 10px 10px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hie.hie .faq dt{font-weight:800;margin-top:1.3em;font-size:16.5px}
+.hie.hie .faq dd{margin:.35em 0 0;color:#2b3138}
+.hie.hie footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:640px){
+  .hie.hie{font-size:16.5px}
+  .hie.hie h1{font-size:1.66em}
+  .hie.hie h2{font-size:1.26em}
+}
+
+.hie.hie .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:14px;background:#f7f8fa;text-align:center}
+.hie.hie .promo a.pimg{display:block}
+.hie.hie .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.hie.hie .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#1a2230}
+.hie.hie .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hie.hie .promo .btn{display:inline-block;background:#1a56db;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hie.hie .summary{background:var(--accent-soft);border-radius:12px;padding:20px 24px 22px;margin:42px 0 8px}
+.hie.hie .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:.95em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hie.hie .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hie"><div class="wrap">
+<header class="site"><div class="brand">His Style Edit <span>Valentine's Day 2027 Men's Dress Watches Under $500: Quartz vs. Automatic, Case Sizes (36&ndash;40mm), Strap Rules and Real Prices</span></div></header>
+
+<p class="meta">Updated 30 December 2026 &middot; 7 min read &middot; Valentine's Day 2027 men's dress watches under $500 &middot; Men 25&ndash;44 &middot; US prices checked December 2026</p>
+<p class="disclaimer">Independent shopping guide, not a promotion. No brand paid for placement. Prices and specs are the makers' and retailers' US figures as of 26 to 30 December 2026. This page links to our own shop, RoraNote.</p>
+
+<p class="lede">Valentine's Day 2027 falls on Sunday 14 February, with Presidents' Day on the 15th. A dress watch under $500 can look like a $2,000 one if the case fits the wrist and the strap matches the shoes.</p>
+
+<p class="lede">Here is quartz vs automatic, how 36 to 40 mm really wears, the strap rules, and eight dress watches under $500 with real prices.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/01.jpg" alt="men's dress watch, black leather strap, leather tray, shirt cuff">
+<figcaption>A white dial, a black strap, a clean cuff: the whole dress code. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>Dress watches under $500 in one page</h2>
+<ul>
+<li><strong>Size:</strong> 36 to 40 mm; keep lug to lug under your wrist width, about 47 mm on a 6.5 inch wrist.</li>
+<li><strong>Quartz vs automatic:</strong> quartz is under 15 seconds a month on a battery; a Seiko 4R35 automatic is rated &minus;35 to +45 seconds a day and needs a $176 service.</li>
+<li><strong>Under $300:</strong> Orient Bambino 38 mm, $239.98; Timex Marlin hand-wound, $259; Citizen Eco-Drive Garrison, $295; Bulova 96B107, $176.98 on sale.</li>
+</ul>
+</div>
+
+<h2>Quartz or automatic in the $500 window</h2>
+
+<p>A <strong>quartz</strong> watch runs on a battery: Seiko rates its 6N52 at under 15 seconds a month, and a battery costs $20 to $50 every two to three years.</p>
+
+<p>An <strong>automatic</strong> winds itself from wrist motion. Seiko specifies the 4R35 and 4R36 at &minus;35 to +45 seconds a day, with 41 hours of reserve; stop wearing it for two days and you reset it.</p>
+
+<p>Service is the real cost: Seiko recommends an inspection about every three years, and Seiko Service USA lists a 4R service at $176 and a 6R at $296 (29 October 2026). A $240 Orient with a $176 service in year three costs $416; a $295 solar Citizen with one battery costs $325.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/02.jpg" alt="steel watch case, crown, black leather strap, desk, macro">
+<figcaption>Quartz tells time; automatic keeps it. The difference is in the service bill. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Case size: 36 to 40 mm, and lug to lug</h2>
+
+<p>The dress range is 36 to 40 mm: Timex's Marlin hand-wound 34 mm, Citizen Garrison 37 mm, Orient Bambino 38.4 mm, Timex Marlin Automatic, Seiko 5 SRPE53 and Tissot PRX 40 mm, Seiko Presage 40.5 mm, Bulova Classic a 29 by 41 mm rectangle.</p>
+
+<p>Fit is decided by lug to lug, tip to tip along the wrist. Keep it under your wrist width: 47 mm on a 6.5 inch wrist, 50 mm on 7.5 inches. The Seiko 5 SRPE53 is 44.6 mm.</p>
+
+<p>Thickness: under 12 mm for dress. The Tissot Everytime is 7.07 mm, the Marlin hand-wound 10 mm, the Presage 11.8 mm. Lug width is 18 mm on 34 and 37 mm cases, 20 mm on most 38 to 40 mm watches, 22 mm on the Presage.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/03.jpg" alt="dress watch, brown leather strap, grey wool sleeve, trouser cuff">
+<figcaption>A 38 to 40 mm case disappears under a shirt cuff. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The strap rules</h2>
+
+<p><strong>Match shoes and belt:</strong> black shoes and belt take a black strap, brown shoes a brown strap. A navy suit takes black or dark brown.</p>
+
+<p><strong>Match the lug width:</strong> a 20 mm watch takes a 20 mm strap. A spare strap costs $20 to $40.</p>
+
+<p><strong>Match texture to the hour:</strong> smooth calf for office, black croc for evening, suede for daylight. White or silver dial is the most versatile.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/04.jpg" alt="tan calfskin watch strap, leather grain, stitching, macro">
+<figcaption>One cheap strap swap changes the whole watch. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Eight dress watches under $500</h2>
+
+<p><strong>Orient Bambino 38 mm (RA-AC0M), $239.98</strong> on Amazon, 30 December 2026. 38.4 mm, 12.5 mm thick, F6724 automatic, hand-winding and hacking, 40 hours, mineral crystal, 30 m, 20 mm lugs.</p>
+
+<p><strong>Timex Marlin 1965 Reissue Hand-Wound 34 mm, $259</strong> list (timex.com, 19 September 2026). 34 mm, 10 mm thick, 30 m, acrylic, 18 mm lugs, about 40 hours.</p>
+
+<p><strong>Timex Marlin Automatic 40 mm, $299</strong> list, $185.99 on sale in December 2026. 40 mm, 13 mm thick, 50 m, acrylic, 20 mm lugs, 21-jewel automatic.</p>
+
+<p><strong>Seiko 5 Sports SRPE53, $319</strong> (CB Watches). 40 mm, 11.5 mm thick, 44.6 mm lug to lug, 4R36 automatic, Hardlex, 100 m.</p>
+
+<p><strong>Tissot PRX Quartz 40 mm, $395</strong> list. 40 mm, sapphire crystal, 100 m, quartz, date, steel bracelet.</p>
+
+<p><strong>Seiko Presage Cocktail Time SRPB41, $475</strong> retail, $399 sale (NYC Pilot Shop); pre-owned $321 (WatchCharts, 28 December 2026). 40.5 mm, 11.8 mm thick, 4R35 automatic, mineral crystal, 50 m, 22 mm lugs.</p>
+
+<p><strong>Citizen Eco-Drive Garrison BM8180-03E, $295</strong> list, about $236 on sale. 37 mm, 100 m, mineral, 18 mm lugs, solar movement.</p>
+
+<p><strong>Bulova Classic 96B107, $295</strong> list, $176.98 on Amazon, 30 December 2026. 29 by 41 mm steel rectangle, quartz, mineral crystal, 30 m, white dial, Roman numerals, black croc strap.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/05.jpg" alt="two men's dress watches, marble desk, quartz and automatic case">
+<figcaption>A thin quartz case, a thicker automatic: both under $500. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Cost per wear at 500 wears</h2>
+
+<p>Five hundred wears is a year and a half of daily wear; halve these at a thousand.</p>
+
+<table>
+<tr><th>Watch</th><th>Movement</th><th>Case</th><th>Crystal</th><th>Price</th><th>At 500 wears</th></tr>
+<tr><td>Orient Bambino 38 mm</td><td>Automatic F6724, 40 h</td><td>38.4 mm</td><td>Mineral</td><td>$239.98</td><td>$0.48</td></tr>
+<tr><td>Timex Marlin 1965 Hand-Wound 34</td><td>Hand-wound, ~40 h</td><td>34 mm</td><td>Acrylic</td><td>$259</td><td>$0.52</td></tr>
+<tr><td>Timex Marlin Automatic 40</td><td>Automatic, 21 jewels</td><td>40 mm</td><td>Acrylic</td><td>$299 ($186 street)</td><td>$0.60 ($0.37)</td></tr>
+<tr><td>Seiko 5 Sports SRPE53</td><td>Automatic 4R36, 41 h</td><td>40 mm</td><td>Hardlex</td><td>$319</td><td>$0.64</td></tr>
+<tr><td>Tissot PRX Quartz 40</td><td>Quartz</td><td>40 mm</td><td>Sapphire</td><td>$395</td><td>$0.79</td></tr>
+<tr><td>Seiko Presage SRPB41</td><td>Automatic 4R35, 41 h</td><td>40.5 mm</td><td>Mineral</td><td>$475 ($399 sale)</td><td>$0.95 ($0.80)</td></tr>
+<tr><td>Citizen Eco-Drive Garrison</td><td>Solar quartz</td><td>37 mm</td><td>Mineral</td><td>$295 ($236 sale)</td><td>$0.59 ($0.47)</td></tr>
+<tr><td>Bulova Classic 96B107</td><td>Quartz</td><td>29 x 41 mm</td><td>Mineral</td><td>$295 ($176.98 sale)</td><td>$0.59 ($0.35)</td></tr>
+</table>
+<p class="tnote">Our arithmetic: price divided by 500 wears.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/06.jpg" alt="black leather watch, black oxford shoes, navy suit, wooden bench">
+<figcaption>Black shoes, black belt, black strap: the whole rule. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Ordering for 14 February, and the box check</h2>
+
+<p>Valentine's Day is Sunday 14 February 2027; Presidents' Day is Monday the 15th. Order by Thursday 4 February for standard shipping and Tuesday 9 February for express; engraving adds three to five days.</p>
+
+<p>In the box, check the strap size (about 6.1 to 7.5 inches), the buckle pin and spring bars, the warranty card (Tissot two years, Bulova three), and the return window.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/07.jpg" alt="dress watch, leather tray, wine glass, candle, dinner table, evening">
+<figcaption>On the table or on the wrist, it should stay quiet. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-vday-watch/08.jpg" alt="watch gift box, navy ribbon, walnut tray, wool scarf, morning">
+<figcaption>Box, ribbon, warranty card: check all three before the 14th. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Questions readers send before February</h2>
+<dl class="faq">
+<dt>Quartz or automatic for a first dress watch?</dt>
+<dd>Quartz if he wears it once or twice a week: an automatic stops within two days and needs resetting. Automatic for a daily watch; solar to forget batteries.</dd>
+<dt>What size watch for a 6.5 inch wrist?</dt>
+<dd>36 to 38 mm, or 40 mm only when lug to lug is 47 mm or less. The Seiko 5 SRPE53 is 44.6 mm; the Timex Marlin hand-wound 34 mm.</dd>
+<dt>Which strap goes with a navy suit?</dt>
+<dd>Black or dark brown, matched to the shoes. Lug width: 20 mm on most 38 to 40 mm watches, 22 mm on the Presage.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">👔 A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a cost-per-wear sheet with a column for price and a column for wears.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Quartz:</strong> under 15 seconds a month (Seiko 6N52 spec); a battery costs $20 to $50 every two to three years.</li>
+<li><strong>Automatic:</strong> Seiko 4R35 rated &minus;35 to +45 seconds a day, 41 hours reserve; 4R factory service $176.</li>
+<li><strong>Size:</strong> 36 to 40 mm; keep lug to lug under your wrist width, about 47 mm on a 6.5 inch wrist.</li>
+<li><strong>Strap:</strong> match shoes and belt; 18, 20 or 22 mm lug width; black or dark brown with navy.</li>
+<li><strong>Prices:</strong> Orient $239.98; Timex hand-wound $259; Timex Automatic $299 ($186 street); Seiko 5 $319; Tissot PRX $395; Presage $475 ($399); Citizen $295 ($236); Bulova $176.98.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 30 December 2026. Retailers and makers, 26 to 30 December 2026. Service prices: Seiko Service USA, 29 October 2026. Cost per wear is our arithmetic. No brand paid. Images are original. The shop above is our own.</footer>
+</div></div>
