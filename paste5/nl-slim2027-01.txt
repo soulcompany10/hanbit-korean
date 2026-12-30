@@ -38,7 +38,7 @@
 .sgk .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px}
 .sgk .promo .links a{color:var(--accent);text-decoration:underline}
 .sgk .promo .btn{display:inline-block;background:#231c16;color:#faf6ee;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:2px;font-size:15px}
-.sgk blockquote.samenvatting{margin:34px 0 12px;padding:20px 24px;background:var(--soft);border-left:4px solid var(--gold);border-radius:10px;font-size:16px;line-height:1.65;color:#241c15}
+.sgk blockquote.samenvatting{margin:34px 0 12px;padding:20px 24px;background:var(--soft);border-left:4px solid var(--gold);border-radius:10px;font-size:16px;line-height:1.65;color:#241c15;text-align:left;font-style:normal;font-weight:400}
 .sgk blockquote.samenvatting p{margin:0 0 .4em}
 .sgk blockquote.samenvatting p:last-child{margin-bottom:0}
 .sgk footer{font-size:12.5px;line-height:1.65;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
