@@ -1,0 +1,218 @@
+<style>
+.smh{--ink:#1e2624;--muted:#5f6b68;--line:#dde5e2;--accent:#0f6b5c;--accent2:#0b4f45;--soft:#eef5f2;
+ background:#fbfcfb;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ line-height:1.72;font-size:17.5px}
+.smh .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.smh header.site{border-bottom:3px solid var(--accent);padding:14px 0 12px;margin-bottom:22px}
+.smh .brand{font-weight:800;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.smh .brand span{display:block;font-weight:500;font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:6px;text-transform:none}
+.smh p{margin:0 0 1.05em}
+.smh .meta{font-size:13px;letter-spacing:.03em;color:var(--muted);margin-bottom:16px}
+.smh .disclaimer{font-size:14px;line-height:1.65;color:#566360;background:#f1f6f4;border-left:3px solid var(--line);padding:13px 16px;margin:0 0 30px}
+.smh h2{font-size:25px;line-height:1.3;margin:44px 0 14px;font-weight:800;color:#141d1b;letter-spacing:-.005em}
+.smh h3{font-size:19px;margin:30px 0 10px;font-weight:700;color:var(--accent2)}
+.smh a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.smh strong{font-weight:700;color:#101917}
+.smh .quick{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:0 0 34px;border:1px solid #d8e6e0}
+.smh .quick h2{margin:0 0 .5em;font-size:21px;color:var(--accent)}
+.smh .quick ol{margin:0;padding-left:1.25em}
+.smh .quick li{margin:.5em 0;font-size:16.5px}
+.smh figure{margin:28px 0 34px}
+.smh figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,28,.10)}
+.smh figcaption{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px}
+.smh ul{padding-left:1.2em}
+.smh li{margin:.45em 0}
+.smh .tw{overflow-x:auto;margin:24px 0 26px}
+.smh table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.smh th{background:var(--accent);color:#fff;text-align:left;padding:10px 12px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.smh td{border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top}
+.smh tr:nth-child(even) td{background:#f5f9f7}
+.smh .promo{margin:30px 0 28px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#f4f9f7;text-align:center}
+.smh .promo a.pimg{display:block}
+.smh .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.smh .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:700;color:#14332d}
+.smh .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.smh .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;font-family:'Helvetica Neue',Arial,sans-serif}
+.smh .promo .links a{color:var(--accent2);text-decoration:underline}
+.smh .promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;font-size:15px}
+.smh .faq p{border-top:1px solid var(--line);padding-top:14px}
+.smh .summary{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px;border:1px solid #d8e6e0}
+.smh .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:20px;color:var(--accent)}
+.smh .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.smh .summary li{margin:.4em 0}
+.smh .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.smh{font-size:16.5px}.smh h2{font-size:22px}.smh table{font-size:13.5px}}
+
+.smh figure figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.smh .summary ul{padding-left:1.2em}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="smh"><div class="wrap">
+<header class="site"><div class="brand">Smart Money Habits <span>2027 Monthly Budget Reset: 50/30/20 vs. Zero-Based Budgeting on a $5,000 Take-Home Paycheck, Plus a 30-Minute January Bill Audit</span></div></header>
+
+<p class="meta">Updated 30 December 2026 &middot; 7 min read &middot; 2027 budget reset &middot; US figures checked December 2026</p>
+<p class="disclaimer">Independent guide, not individual financial advice. No lender paid for placement. Figures: BLS Consumer Expenditure Survey 2025; Zillow Rent Index, November 2026; doxo 2026 bill report; CNET 2026 survey; Deloitte 2026.</p>
+
+<p class="lede">A $5,000 monthly take-home check sounds comfortable. Then January arrives with rent, the phone bill, insurance, four streaming services and a subscription you forgot you renewed.</p>
+
+<p class="lede">Here is the reset: what 50/30/20 gives on $5,000, what zero-based budgeting does with the same money, and a 30-minute January bill audit.</p>
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-budget2027/01.jpg" alt="January budget reset, notebook, pie chart, calculator, desk">
+<figcaption>Three buckets, one page, one honest look at January. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The 2027 budget reset in one page</h2>
+<ul>
+<li><strong>50/30/20:</strong> on $5,000 take-home, $2,500 needs, $1,500 wants and $1,000 saved.</li>
+<li><strong>Zero-based:</strong> every dollar gets a line. Our $5,000 example: $2,941 needs, $529 wants, $1,530 to savings and debt.</li>
+<li><strong>The squeeze:</strong> median rent is $1,453 (doxo, 2026) and the typical asking rent $1,893 (Zillow, November 2026), 37.9% of $5,000 before utilities.</li>
+</ul>
+</div>
+
+<h2>What the 50/30/20 rule actually says</h2>
+
+<p>The rule comes from <em>All Your Worth</em> (2005) by Elizabeth Warren and Amelia Warren Tyagi. It uses after-tax income: 50% for needs, 30% for wants and 20% for savings and debt payments above the minimum.</p>
+
+<p>On $5,000 a month that is $2,500, $1,500 and $1,000, or $12,000 a year.</p>
+
+<p>Needs are rent, utilities, groceries, insurance, transport and minimum payments. Wants are what you could cut without losing the roof.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-budget2027/02.jpg" alt="three glass jars, coins, savings, budget categories, wooden table">
+<figcaption>Needs, wants, savings: three jars, three rules. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>What the bills add up to in December 2026</h2>
+
+<p>The Bureau of Labor Statistics released its 2025 spending survey on 29 October 2026. The average household spent $81,905: housing $27,790 (33.9%), food $10,633 (groceries $6,491) and utilities $4,931, including $1,886 for electricity. Internet service ran about $720 a year, or $60 a month.</p>
+
+<p>doxo's 2026 bill-pay data gives median monthly bills: rent $1,453, auto loan $480, electricity $125, auto insurance $108, mobile phone $100, water and sewer $87, health insurance $80 and gasoline $71.</p>
+
+<p>Zillow put the typical US asking rent at $1,893 in November 2026, up 3.1% in a year. Over 40% of listings offered a concession such as a free month.</p>
+
+<p>Subscriptions are the quiet line. CNET's 2026 survey put average US subscription spending at $111 a month, or $1,332 a year. Deloitte's 2026 report, fielded in late 2025, found 90% of households pay for streaming video and spend $69 a month across four services.</p>
+
+<p>People underestimate. In a 2022 C+R Research survey, consumers guessed $86 a month, then itemized $219, and 42% still paid for a subscription they had stopped using.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-budget2027/03.jpg" alt="household bills, statements, calculator, tea, kitchen table">
+<figcaption>Five minutes with two statements beats one hour of guessing. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Zero-based on the same $5,000</h2>
+
+<p>Zero-based budgeting flips the order. You give every dollar of take-home pay a job until income minus the plan equals zero, which shows exactly which bill is eating the savings.</p>
+
+<p>Here is a $5,000 example built from the medians above. Needs: rent $1,450, electricity $125, gas $71, water $87, internet $60, mobile phone $100, groceries $540, auto insurance $108, gasoline $70, auto loan $250 and health insurance $80. That totals $2,941.</p>
+
+<p>Wants: streaming $69, dining out $250, fun $150 and personal care $60. That totals $529.</p>
+
+<p>Savings and extra debt: emergency fund $500, Roth IRA $300, sinking fund $200, extra card payment $300 and a goal fund $230. That totals $1,530. Everything adds up to $5,000.</p>
+
+<table>
+<tr><th>On $5,000 take-home</th><th>50/30/20</th><th>Zero-based example</th><th>What changes</th></tr>
+<tr><td>Needs</td><td>$2,500 (50%)</td><td>$2,941 (58.8%)</td><td>+$441; median bills do not fit in half</td></tr>
+<tr><td>Wants</td><td>$1,500 (30%)</td><td>$529 (10.6%)</td><td>-$971</td></tr>
+<tr><td>Savings and debt</td><td>$1,000 (20%)</td><td>$1,530 (30.6%)</td><td>+$530</td></tr>
+<tr><td>Total</td><td>$5,000</td><td>$5,000</td><td>$0 left to assign</td></tr>
+</table>
+<p class="tnote">Our arithmetic, using doxo 2026 median bills and BLS 2025 food figures.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-budget2027/04.jpg" alt="laptop, notebook, green bar chart, desk, budget plan">
+<figcaption>Every dollar has a job, and the total ends at zero. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>When rent is $1,893, the 50% line breaks</h2>
+
+<p>Swap the $1,450 rent for Zillow's $1,893 typical asking rent and needs jump to $3,384, or 67.7% of take-home pay. Only $1,616 is left for wants and savings.</p>
+
+<p>A 60/20/20 split gives $3,000 for needs, still $384 short. The honest answer is one of two moves: lower the rent, or cap wants near $600 and hold $1,000 for savings.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-budget2027/05.jpg" alt="grocery bag, vegetables, receipt, kitchen counter, food budget">
+<figcaption>Groceries are the line most budgets get wrong. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Where the leak usually is</h2>
+
+<p>Groceries run $541 a month for the average household. Subscriptions are smaller per line but easier to cut: Netflix Standard is $19.99 a month in December 2026 (up $2 on 26 March 2026) and the ad tier is $8.99, saving $11 a month, or $132 a year.</p>
+
+<p>Disney+ and Hulu raised prices on 23 September 2026 to $21.49 without ads and $12.49 with ads. The ad bundle stays at $12.99, $11.99 less than the two ad tiers, or $143.88 a year.</p>
+
+<h2>The 30-minute January bill audit</h2>
+
+<p><strong>Minutes 0 to 5.</strong> Open two bank statements and one card statement. Write down every recurring charge, even ones you recognize.</p>
+
+<p><strong>Minutes 5 to 15.</strong> Next to each charge, write four things: amount, due date, renewal date and the last day to cancel. Mark each as need or want.</p>
+
+<p><strong>Minutes 15 to 22.</strong> Attack the five biggest. The median phone bill is $100; a prepaid line at $35 saves $65 a month, or $780 a year. Re-shop insurance at renewal, check when the internet promo ends, and pick a streaming bundle or an ad tier.</p>
+
+<p><strong>Minutes 22 to 28.</strong> Set autopay for every bill and reminders 30 days before annual renewals. In January 2027, banks close on Friday 1 January and Monday 18 January (Martin Luther King Jr. Day), and W-2 forms are due by Sunday 31 January.</p>
+
+<p><strong>Minutes 28 to 30.</strong> Move what you cut into savings. In our example, $65 for the phone plus $11 for Netflix and $9 for Disney+ is $85 a month, or $1,020 a year.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-budget2027/06.jpg" alt="calendar, red circle, calculator, pen, January bill date">
+<figcaption>Circle the renewal date 30 days early. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Which method should you use?</h2>
+
+<p>Pick 50/30/20 for steady income and a budget in 20 minutes. Pick zero-based if income changes month to month or the 30% bucket keeps leaking.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-budget2027/07.jpg" alt="evening desk, laptop, tea, planner, monthly budget review">
+<figcaption>One review on the last Sunday of each month keeps the plan alive. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Questions readers send before January</h2>
+<dl class="faq">
+<dt>Is 50/30/20 based on gross or take-home pay?</dt>
+<dd>After-tax income, as the book sets it out. If retirement or HSA money comes out of your paycheck, add it back and count it inside the 20%; do not count an employer match.</dd>
+<dt>What if my needs are over 50 percent?</dt>
+<dd>Housing is usually the cause. On Zillow's $1,893 typical rent, needs on $5,000 reach $3,384. Either lower the rent or run a 60/20/20 and keep $1,000 a month in savings.</dd>
+<dt>How much can a 30-minute bill audit save?</dt>
+<dd>On our example, $85 a month: $65 on the phone, $11 on Netflix and $9 on Disney+, or $1,020 a year. C+R also found 42% paying for something they stopped using.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">🧾 A one-page 2027 monthly budget sheet you can print and fill in by hand.</p>
+<p class="items">At <strong>RoraNote</strong> we print the paper side of a budget: printable budget sheets and trackers on A4 to print at home and fill in by hand.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>50/30/20:</strong> on $5,000 take-home, $2,500 needs, $1,500 wants and $1,000 for savings and extra debt.</li>
+<li><strong>Zero-based:</strong> the same check runs $2,941 needs, $529 wants and $1,530 to savings and debt, ending at $0.</li>
+<li><strong>Median bills:</strong> rent $1,453 (doxo, 2026), electricity $125, phone $100, groceries $541 (BLS 2025); Zillow's typical asking rent was $1,893 in November 2026.</li>
+<li><strong>Subscriptions:</strong> $111 a month in CNET's 2026 survey; $69 a month on streaming video (Deloitte); C+R found 42% paying for something unused.</li>
+<li><strong>January audit:</strong> list every recurring charge, mark need or want, cap the top five, autopay the rest; our example saves $85 a month, $1,020 a year.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 30 December 2026. Sources: BLS Consumer Expenditure Survey 2025 (29 October 2026); Zillow Observed Rent Index, November 2026; doxo 2026 Household Bill Pay Report; CNET 2026; Deloitte 2026; C+R Research 2022. Our own arithmetic. General information, not financial advice. The shop above is our own.</footer>
+</div></div>
