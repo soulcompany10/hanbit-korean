@@ -1,0 +1,237 @@
+<style>
+.smh{--ink:#1e2624;--muted:#5f6b68;--line:#dde5e2;--accent:#0f6b5c;--accent2:#0b4f45;--soft:#eef5f2;
+ background:#fbfcfb;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ line-height:1.72;font-size:17.5px}
+.smh .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.smh header.site{border-bottom:3px solid var(--accent);padding:14px 0 12px;margin-bottom:22px}
+.smh .brand{font-weight:800;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.smh .brand span{display:block;font-weight:500;font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:6px;text-transform:none}
+.smh p{margin:0 0 1.05em}
+.smh .meta{font-size:13px;letter-spacing:.03em;color:var(--muted);margin-bottom:16px}
+.smh .disclaimer{font-size:14px;line-height:1.65;color:#566360;background:#f1f6f4;border-left:3px solid var(--line);padding:13px 16px;margin:0 0 30px}
+.smh h2{font-size:25px;line-height:1.3;margin:44px 0 14px;font-weight:800;color:#141d1b;letter-spacing:-.005em}
+.smh h3{font-size:19px;margin:30px 0 10px;font-weight:700;color:var(--accent2)}
+.smh a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.smh strong{font-weight:700;color:#101917}
+.smh .quick{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:0 0 34px;border:1px solid #d8e6e0}
+.smh .quick h2{margin:0 0 .5em;font-size:21px;color:var(--accent)}
+.smh .quick ol{margin:0;padding-left:1.25em}
+.smh .quick li{margin:.5em 0;font-size:16.5px}
+.smh figure{margin:28px 0 34px}
+.smh figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,28,.10)}
+.smh figcaption{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px}
+.smh ul{padding-left:1.2em}
+.smh li{margin:.45em 0}
+.smh .tw{overflow-x:auto;margin:24px 0 26px}
+.smh table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.smh th{background:var(--accent);color:#fff;text-align:left;padding:10px 12px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.smh td{border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top}
+.smh tr:nth-child(even) td{background:#f5f9f7}
+.smh .promo{margin:30px 0 28px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#f4f9f7;text-align:center}
+.smh .promo a.pimg{display:block}
+.smh .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.smh .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:700;color:#14332d}
+.smh .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.smh .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;font-family:'Helvetica Neue',Arial,sans-serif}
+.smh .promo .links a{color:var(--accent2);text-decoration:underline}
+.smh .promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;font-size:15px}
+.smh .faq p{border-top:1px solid var(--line);padding-top:14px}
+.smh .summary{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px;border:1px solid #d8e6e0}
+.smh .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:20px;color:var(--accent)}
+.smh .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.smh .summary li{margin:.4em 0}
+.smh .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.smh{font-size:16.5px}.smh h2{font-size:22px}.smh table{font-size:13.5px}}
+
+.smh figure figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.smh .summary ul{padding-left:1.2em}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="smh"><div class="wrap">
+<header class="site"><div class="brand">Smart Money Habits <span>2027 Grocery Bill and Meal Planning Reset: USDA Food Plan Costs, November 2026 Grocery Prices, and a Two-Hour Sunday Prep Routine</span></div></header>
+
+<p class="meta">Updated 31 December 2026 &middot; 7 min read &middot; 2027 grocery bill reset &middot; US figures checked December 2026</p>
+<p class="disclaimer">Independent guide, not financial advice. Figures: USDA Food Plans and BLS prices, November 2026; USDA ERS Food Price Outlook, December 2026.</p>
+
+<p class="lede">Three 2026 surveys put weekly grocery spending at $128 (Purdue), $150 (ReFED median) and $169 (FMI). They disagree on the number and agree on the line: the weekly shop is where a 2027 budget is won or lost.</p>
+
+<p class="lede">Here is what the USDA says a healthy diet costs, what staples cost in November 2026, and a two-hour Sunday routine.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-grocery2027/01.jpg" alt="grocery bag, fresh vegetables, eggs, bread, kitchen counter, receipt">
+<figcaption>One bag, one receipt, one number. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The 2027 grocery reset in one page</h2>
+<ul>
+<li><strong>USDA Thrifty plan, November 2026:</strong> $237.10 a week and $1,027.60 a month for the reference family of four; the Liberal plan is $1,695.10.</li>
+<li><strong>Prices moved apart:</strong> food at home rose 3.1% in the year to November 2026, food away from home 3.9%. Eggs fell 19.5% to $2.301 a dozen; tomatoes rose 38.5% to $2.532.</li>
+<li><strong>2027 forecast:</strong> USDA expects groceries up 2.3% and restaurant prices up 3.8%, about $24 more a month on the Thrifty basket.</li>
+</ul>
+</div>
+
+<p style="text-align:center;margin:28px 0;">
+  <a href="https://roranote.gumroad.com/l/de-kern-vier-2027-bundel" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/blog-house-ads-2026-12-30/banner1-smartmoney-gumroad.png" alt="RoraNote 2027 bundle: birthday calendar, holidays and monthly budget - 4 PDFs for $12.99, instant download" width="1200" height="360" style="max-width:100%;height:auto;display:block;margin:0 auto;" />
+  </a>
+</p>
+<p style="text-align:center;font-size:13.5px;line-height:1.6;margin:-18px 0 30px;"><a href="https://roranote.gumroad.com/l/de-kern-vier-2027-bundel" target="_blank" rel="noopener">RoraNote 2027 bundle on Gumroad: 4 PDFs for $12.99</a></p>
+
+<h2>What the USDA food plans say groceries cost</h2>
+
+<p>USDA's Food and Nutrition Administration publishes four plans every month: Thrifty, Low-Cost, Moderate-Cost and Liberal. The November 2026 report was issued on 16 December 2026.</p>
+
+<p>For a man aged 20 to 50 the four plans cost $73.90, $73.70, $92.40 and $112.90 a week; for a woman of the same age, $58.80, $64.10, $78.20 and $99.90.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-grocery2027/02.jpg" alt="supermarket aisle, pasta shelf, canned goods, price tags">
+<figcaption>A shelf tag is a weekly average. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p>For the reference family, a man and a woman 20 to 50 with children 6 to 8 and 9 to 11: Thrifty $237.10 a week, $1,027.60 a month; Low-Cost about $1,133.70; Moderate $1,400.50; Liberal $1,695.10.</p>
+
+<p>Those costs assume a four-person household. USDA says to add 20% for one person living alone: a woman 20 to 50 on Thrifty is $305.50 a month, a man $384.00.</p>
+
+<h2>What fifteen staples cost in November 2026</h2>
+
+<p>BLS U.S. city average prices, November 2026, with the change from a year earlier:</p>
+
+<ul>
+<li><strong>Eggs</strong> $2.301 a dozen, down 19.5%; <strong>milk</strong> $4.187 a gallon, up 4.8%; <strong>butter</strong> $3.727 a pound, down 13.5%; <strong>cheddar</strong> $5.783, up 2.6%</li>
+<li><strong>White bread</strong> $1.875 a pound, up 4.7%; <strong>white rice</strong> $1.115; <strong>ground coffee</strong> $9.329, up 93.7% since 2021</li>
+<li><strong>Ground beef</strong> $6.761 a pound, up 3.4%; <strong>sirloin steak</strong> $13.934; <strong>whole chicken</strong> $2.014, down 1.5%; <strong>chicken breast</strong> $4.021; <strong>pork chops</strong> $4.226</li>
+<li><strong>Bacon</strong> $6.359, down 8.2%; <strong>bananas</strong> 64.5 cents a pound; <strong>tomatoes</strong> $2.532, up 38.5%</li>
+</ul>
+
+<p>The index tells it another way. In the 12 months to November 2026 food at home rose 3.1% and food away from home 3.9%. Fruits and vegetables rose 6.7%, meat, poultry and eggs 1.0%, dairy 1.1%, cereals and bakery 2.4%.</p>
+
+<h2>What 2027 will cost</h2>
+
+<p>USDA's Economic Research Service published its December outlook on 23 December. It expects all food up 3.2% in 2027, groceries 2.3% (range: a 2.3% fall to a 7.3% rise) and restaurant prices 3.8%.</p>
+
+<p>Beef is forecast up 3.7%, fresh vegetables 3.8%, pork down 2.4%, eggs down 2.1%. On the Thrifty basket, 2.3% is about $24 a month.</p>
+
+<h2>Five habits that lower the bill</h2>
+
+<p><strong>1. Read the unit price.</strong> Coffee at $9.329 a pound is 58 cents an ounce; a 2.5-pound club bag at $16.99 to $21.99 is 42 to 55 cents. A 25-pound bag of rice is 80 cents to $1.08.</p>
+
+<p><strong>2. Price protein per pound.</strong> Whole chicken at $2.01 a pound and eggs at 19 cents each are the cheapest; chicken breast $4.02, ground beef $6.76 and steak $13.93 step up.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-grocery2027/05.jpg" alt="kitchen scale, ground beef portion, cutting board, knife">
+<figcaption>Weigh once, and the price per plate is no guess. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>3. Store it so it gets eaten.</strong> Clear containers on the middle shelf, leftovers at eye level, half of every pot frozen that night.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-grocery2027/04.jpg" alt="open refrigerator, clear containers, jars, milk, fruit bowl">
+<figcaption>A fridge you can read at a glance. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>4. Cook one pot, portion five.</strong> Lentils, carrots, onion and canned tomatoes make six bowls and taste better on day two.</p>
+
+<p><strong>5. Shop once a week, to a list.</strong> FMI counts 2.8 household grocery trips a week; each extra trip is a chance to buy off-list.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-grocery2027/03.jpg" alt="five glass meal prep containers, rice, chicken, broccoli, wooden table">
+<figcaption>Five containers on Sunday, five weekday lunches. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Warehouse club or supermarket: unit prices side by side</h2>
+
+<table>
+<tr><th>Item</th><th>Supermarket</th><th>Warehouse club</th><th>Read</th></tr>
+<tr><td>Ground coffee</td><td>$0.62&ndash;0.87/oz</td><td>$0.42&ndash;0.55/oz</td><td>Club</td></tr>
+<tr><td>Rice, 25 lb bag</td><td>$1.20&ndash;1.50/lb</td><td>$0.80&ndash;1.08/lb</td><td>Club</td></tr>
+<tr><td>Shredded cheese</td><td>$0.31&ndash;0.46/oz</td><td>$0.21&ndash;0.25/oz</td><td>Club, frozen</td></tr>
+<tr><td>Eggs, 5-dozen tray</td><td>$1.70&ndash;2.50/doz</td><td>$1.60&ndash;1.80/doz</td><td>Small win</td></tr>
+<tr><td>Butter, 4 lb</td><td>$3.48&ndash;4.28/lb</td><td>$3.75&ndash;4.50/lb</td><td>Store</td></tr>
+<tr><td>Milk, 2 gallons</td><td>$2.76&ndash;3.65/gal</td><td>$2.75&ndash;3.50/gal</td><td>Even</td></tr>
+<tr><td>Ground beef, 80/20</td><td>$4.98&ndash;5.48/lb</td><td>$5.00&ndash;5.50/lb</td><td>Even</td></tr>
+<tr><td>Bulk produce</td><td>Buy what you use</td><td>Spoils first</td><td>Club loses</td></tr>
+</table>
+<p class="tnote">Unit prices: GroceryBudget benchmark, August 2026; BLS averages, November 2026: eggs $2.301 a dozen, ground beef $6.761 a pound. Our arithmetic.</p>
+
+<p>A $65 annual club fee, at 20% to 35% off shelf-stable bulk, breaks even after about $250 to $450 of buying a year. The $4.99 rotisserie chicken is the loss leader.</p>
+
+<h2>A two-hour Sunday routine</h2>
+
+<ol>
+<li><strong>0 to 15 minutes:</strong> open the fridge and the ad; circle three proteins, three vegetables, two grains.</li>
+<li><strong>15 to 25:</strong> write the list and the ceiling: $150 a week is the ReFED median, $59.28 a person the Thrifty plan.</li>
+<li><strong>25 to 50:</strong> shop once, list only, with produce for four or five days.</li>
+<li><strong>50 to 95:</strong> one pot of lentil soup, one tray of chicken and rice, eggs for breakfast.</li>
+<li><strong>95 to 120:</strong> five containers to the fridge, half the pot to the freezer, the week written on the planner.</li>
+</ol>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-grocery2027/06.jpg" alt="lentil soup pot, stove, wooden ladle, steam, kitchen">
+<figcaption>One pot on Sunday carries lunch to Wednesday. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p>Then the week runs itself: soup Monday and Tuesday, chicken and rice Wednesday, frozen soup Thursday, fried rice Friday.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-grocery2027/07.jpg" alt="refrigerator door, weekly planner, magnets, dry erase marker">
+<figcaption>Five boxes, five dinners, one number at the top. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Questions readers send before January</h2>
+<dl class="faq">
+<dt>How much should one person spend on groceries a month?</dt>
+<dd>USDA's November 2026 Thrifty plan: a woman 20 to 50 $254.60 a month, a man $320.00. For one person alone add 20%: about $305.50 and $384.00.</dd>
+<dt>Is cooking at home cheaper than eating out?</dt>
+<dd>Food at home rose 3.1% in the year to November 2026, eating out 3.9%. The Thrifty plan feeds four for $1,027.60 a month, about $8.50 a day each.</dd>
+<dt>Will groceries get more expensive in 2027?</dt>
+<dd>USDA forecasts 2.3% for food at home, with a range from a 2.3% fall to a 7.3% rise, and 3.8% for restaurant prices.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">🧾 A weekly meal plan and grocery list you print and fill in by hand.</p>
+<p class="items">At <strong>RoraNote</strong> we print budget sheets, meal planners and grocery lists on A4 to fill in by hand.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>USDA Thrifty plan, November 2026:</strong> $237.10 a week, $1,027.60 a month for four; about $305.50 for a woman living alone.</li>
+<li><strong>Prices:</strong> eggs $2.301 a dozen (down 19.5%), milk $4.187, bread $1.875, ground beef $6.761, chicken $2.014, coffee $9.329, tomatoes $2.532.</li>
+<li><strong>Inflation:</strong> food at home 3.1%, food away from home 3.9%; USDA sees 2.3% and 3.8% in 2027, about $24 more a month.</li>
+<li><strong>Unit price:</strong> the club wins on coffee, rice and cheese; butter, milk and ground beef are even; bulk produce spoils.</li>
+<li><strong>Sunday:</strong> 15 minutes on the fridge and the ad, 10 on the list, 25 in the store, 45 at the stove, 25 portioning.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 31 December 2026. Sources: USDA Food Plans, November 2026; BLS CPI and average prices, November 2026; USDA ERS Food Price Outlook, 23 December 2026; Purdue Consumer Food Insights, February 2026; FMI 2026; ReFED 2026; GroceryBudget, August 2026. Our arithmetic. Not financial advice. The shop above is our own.</footer>
+
+<p style="text-align:center;margin:28px 0;">
+  <a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/blog-house-ads-2026-12-30/banner4-smartmoney-etsy.png" alt="RoraNote 2027 wall calendars on Etsy - A4 and US Letter, sale up to 40% off" width="1200" height="360" style="max-width:100%;height:auto;display:block;margin:0 auto;" />
+  </a>
+</p>
+<p style="text-align:center;font-size:13.5px;line-height:1.6;margin:-18px 0 30px;"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">RoraNote 2027 wall calendars on Etsy: up to 40% off</a></p>
+<p style="text-align:center;font-size:13.5px;line-height:1.65;margin:12px 0 30px;">RoraNote makes instant-download printable wall art, postcards, calendars, planners and holiday cards (PDF; sizes include A4, A5 and US Letter), plus ceramic mugs. Shop on Etsy at <a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> and on Gumroad at <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a>.</p>
+</div></div>
