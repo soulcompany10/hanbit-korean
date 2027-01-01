@@ -1,0 +1,239 @@
+<style>
+.smh{--ink:#1e2624;--muted:#5f6b68;--line:#dde5e2;--accent:#0f6b5c;--accent2:#0b4f45;--soft:#eef5f2;
+ background:#fbfcfb;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ line-height:1.72;font-size:17.5px}
+.smh .wrap{max-width:760px;margin:0 auto;padding:6px 20px 44px}
+.smh header.site{border-bottom:3px solid var(--accent);padding:14px 0 12px;margin-bottom:22px}
+.smh .brand{font-weight:800;font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.smh .brand span{display:block;font-weight:500;font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:6px;text-transform:none}
+.smh p{margin:0 0 1.05em}
+.smh .meta{font-size:13px;letter-spacing:.03em;color:var(--muted);margin-bottom:16px}
+.smh .disclaimer{font-size:14px;line-height:1.65;color:#566360;background:#f1f6f4;border-left:3px solid var(--line);padding:13px 16px;margin:0 0 30px}
+.smh h2{font-size:25px;line-height:1.3;margin:44px 0 14px;font-weight:800;color:#141d1b;letter-spacing:-.005em}
+.smh h3{font-size:19px;margin:30px 0 10px;font-weight:700;color:var(--accent2)}
+.smh a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.smh strong{font-weight:700;color:#101917}
+.smh .quick{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:0 0 34px;border:1px solid #d8e6e0}
+.smh .quick h2{margin:0 0 .5em;font-size:21px;color:var(--accent)}
+.smh .quick ol{margin:0;padding-left:1.25em}
+.smh .quick li{margin:.5em 0;font-size:16.5px}
+.smh figure{margin:28px 0 34px}
+.smh figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,28,.10)}
+.smh figcaption{font-size:13.5px;line-height:1.6;color:var(--muted);margin-top:9px}
+.smh ul{padding-left:1.2em}
+.smh li{margin:.45em 0}
+.smh .tw{overflow-x:auto;margin:24px 0 26px}
+.smh table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.smh th{background:var(--accent);color:#fff;text-align:left;padding:10px 12px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.smh td{border-bottom:1px solid var(--line);padding:11px 12px;vertical-align:top}
+.smh tr:nth-child(even) td{background:#f5f9f7}
+.smh .promo{margin:30px 0 28px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:16px;background:#f4f9f7;text-align:center}
+.smh .promo a.pimg{display:block}
+.smh .promo img{width:100%;height:auto;display:block;border-radius:12px}
+.smh .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:700;color:#14332d}
+.smh .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.smh .promo .links{font-size:12.5px;line-height:1.7;color:var(--muted);margin:0 0 16px;font-family:'Helvetica Neue',Arial,sans-serif}
+.smh .promo .links a{color:var(--accent2);text-decoration:underline}
+.smh .promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;font-size:15px}
+.smh .faq p{border-top:1px solid var(--line);padding-top:14px}
+.smh .summary{background:var(--soft);border-radius:14px;padding:20px 24px 22px;margin:42px 0 8px;border:1px solid #d8e6e0}
+.smh .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:20px;color:var(--accent)}
+.smh .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.smh .summary li{margin:.4em 0}
+.smh .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:34px}
+@media(max-width:560px){.smh{font-size:16.5px}.smh h2{font-size:22px}.smh table{font-size:13.5px}}
+
+.smh figure figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.smh .summary ul{padding-left:1.2em}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="smh"><div class="wrap">
+<header class="site"><div class="brand">Smart Money Habits <span>2027 Subscription Audit and Utility Bill Reset: January Streaming, Phone and Internet Prices, a Retention Script and a 30-Minute Checklist</span></div></header>
+
+<p class="meta">Updated 1 January 2027 &middot; 7 min read &middot; 2027 subscription audit &middot; US figures checked 30 December 2026</p>
+<p class="disclaimer">Independent guide, not financial advice. Figures: provider US plan pages, 13 to 31 December 2026; Reviews.org; Deloitte; Bango. This page links to our own shop, RoraNote.</p>
+
+<p class="lede">The average US household pays $283.39 a month for internet, mobile, TV and streaming, $3,400.68 a year (Reviews.org, October 2026). Streaming rose 19% to $61.28; internet fell 8% to $62.72.</p>
+
+<p class="lede">As of 30 December, no major streaming service had announced a 2027 US price rise. The January audit is three decisions: what to keep, which tier, and what to ask retention.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-bills2027/01.jpg" alt="kitchen table, envelopes, calculator, coffee mug, notebook, January light">
+<figcaption>Everything that renews. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The 2027 bill reset in one page</h2>
+<ul>
+<li><strong>Average household:</strong> $283.39 a month, $3,400.68 a year: streaming $61.28, mobile $57.60, internet $62.72, TV $101.79 (Reviews.org).</li>
+<li><strong>January prices:</strong> Netflix $8.99 to $26.99, HBO Max $10.99 to $22.99, Disney+ and Hulu $21.49 ad-free, Prime Video $8.99, Apple TV $14.99, Spotify $12.99.</li>
+<li><strong>The reset:</strong> ad tier, annual plan, bundle, a $25 phone plan and one retention call. Our example cuts $85.93 a month, $1,031.16 a year.</li>
+</ul>
+</div>
+
+<p style="text-align:center;margin:28px 0;">
+  <a href="https://roranote.gumroad.com/l/de-kern-vier-2027-bundel" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/blog-house-ads-2026-12-30/banner1-smartmoney-gumroad.png" alt="RoraNote 2027 bundle: birthday calendar, holidays and monthly budget - 4 PDFs for $12.99, instant download" width="1200" height="360" style="max-width:100%;height:auto;display:block;margin:0 auto;" />
+  </a>
+</p>
+<p style="text-align:center;font-size:13.5px;line-height:1.6;margin:-18px 0 30px;"><a href="https://roranote.gumroad.com/l/de-kern-vier-2027-bundel" target="_blank" rel="noopener">RoraNote 2027 bundle on Gumroad: 4 PDFs for $12.99</a></p>
+
+<h2>What a household pays each month</h2>
+
+<p>Reviews.org puts the 2026 total at $283.39 a month: internet $62.72, mobile on the big three $57.60, TV $101.79, streaming $61.28. Median streaming spend rose from $31.41 to $50.00.</p>
+
+<p>Deloitte put streaming video at $76 a month across four services in May 2026; Bango found 5.2 subscriptions per person at $69 a month. Deloitte reports 41% had cancelled a paid video service in the previous six months.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-bills2027/02.jpg" alt="wall-mounted flat screen, soft glow, lamp, living room, dusk">
+<figcaption>A screen is a subscription. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Every major streaming price, January 2027</h2>
+
+<p>US list prices on the providers' pages, read 21 to 31 December 2026, before tax:</p>
+
+<ul>
+<li><strong>Netflix:</strong> $8.99 with ads, $19.99 Standard, $26.99 Premium.</li>
+<li><strong>HBO Max:</strong> $10.99 with ads, $18.49 Standard, $22.99 Premium; yearly $109.99 to $229.99.</li>
+<li><strong>Disney+ and Hulu:</strong> $12.49 with ads, $21.49 ad-free each; with HBO Max, a bundle is $21.99 with ads or $34.99 ad-free.</li>
+<li><strong>Prime Video</strong> $8.99 alone, or with Amazon Prime at $14.99 a month or $139 a year; <strong>Apple TV</strong> $14.99; <strong>Paramount+</strong> $8.99 or $13.99; <strong>Peacock</strong> $8.99 to $16.99.</li>
+<li><strong>YouTube Premium</strong> $15.99 ($159.99 a year), <strong>Spotify</strong> $12.99; YouTube TV $89.99 from 3 December 2026 for new members, 6 January 2027 for existing.</li>
+</ul>
+
+<p>Cheapest tiers for all eight: $72.94 a month, $875.28 a year; top tiers $130.93, $1,571.16 (Newsweek, 30 December). None has posted a 2027 increase; HBO Max and Paramount+ plan a bundle.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-bills2027/03.jpg" alt="hand holding smartphone, blank white screen, wooden desk">
+<figcaption>The list is longer than the budget. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Three switches that cost nothing</h2>
+
+<p><strong>Ad tier.</strong> Netflix Standard $19.99 to $8.99 with ads saves $11 a month, $132 a year; HBO Max $18.49 to $10.99 saves $7.50; Hulu or Disney+ $21.49 to $12.49 saves $9 each. All four: $36.50 a month, $438 a year.</p>
+
+<p><strong>Bundle.</strong> Disney+, Hulu and HBO Max cost $35.97 with ads and $61.47 ad-free separately; the bundle is $21.99 and $34.99, saving $13.98 or $26.48 a month.</p>
+
+<p><strong>Annual.</strong> YouTube Premium $159.99 against $191.88 saves $31.89; Amazon Prime $139 against $179.88 saves $40.88; Apple TV $119.99 against $179.88 saves $59.89; HBO Max with ads $109.99 against $131.88 saves $21.89. Nothing is saved if you cancel in March.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-bills2027/04.jpg" alt="white wifi router, bookshelf, books, plant, cables">
+<figcaption>The quietest line on the bill. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The phone bill: $57.60 to $25</h2>
+
+<p>Reviews.org's average big-three mobile bill is $57.60 a month, $691.20 a year. December 2026 prepaid prices: US Mobile Unlimited Starter $25 (taxes included, 20GB hotspot; $270 a year); Visible $25 (taxes included, 5 Mbps hotspot; $275 a year); Mint Unlimited $30 on a 12-month prepay; Google Fi $35 to $65, taxes 10% to 20% extra. One line from $57.60 to $25 is $32.60 a month, $391.20 a year. Check coverage first.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-bills2027/05.jpg" alt="blank smartphone, two SIM cards, paper clip, cardboard box">
+<figcaption>Two SIM cards, one decision. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The internet bill: promo today, higher later</h2>
+
+<p>The average internet bill is $62.72. Most advertised prices last 12 months, then the regular price applies: Xfinity 300 Mbps $40 with AutoPay, $80 after; 1 Gig $50 then $110. Spectrum 100 Mbps $30 then $50; 1 Gig $60 then $105. AT&amp;T Fiber 300 is $45 for 12 months, then $60; 1 Gig $70 then $90. Flat deals: Verizon Fios 300 is $40 locked for three years, Fios 1 Gig $90 for five; Google Fiber 1 Gig $70; Frontier 200 Mbps $39.99. Spectrum raised legacy plans $10 in mid-2026, AT&amp;T $5 on 16 August.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-bills2027/06.jpg" alt="wall calendar, empty grid, red pen, kitchen, January light">
+<figcaption>Every promo has an end date. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The retention call, word for word</h2>
+
+<p>Typical internet saving: $10 to $40 a month, success near 70% (2026 guides).</p>
+
+<ol>
+<li>"I would like to speak with the retention or loyalty department about my internet bill."</li>
+<li>"I pay $95 for 500 Mbps. New customers pay $45, and a competitor quotes $40. What can you do for a customer of four years?"</li>
+<li>"Is that with equipment and taxes? How long does it last, what comes after, and is there a contract?"</li>
+<li>"Please email me the plan and price today, with a confirmation number."</li>
+</ol>
+
+<p>CutMyBill's table ranks Xfinity at 40% to 49% of callers getting a lower price, Spectrum 50% to 59%, AT&amp;T 60% to 69%, Verizon Fios 30% to 39%. A modem you own often saves $10 to $15 a month.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/smh-bills2027/07.jpg" alt="notebook, checklist boxes, pen, coffee mug, kitchen counter">
+<figcaption>Six lines, thirty minutes. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>A 30-minute January checklist</h2>
+
+<ol>
+<li><strong>0 to 5 minutes:</strong> list every recurring charge from two statements, annual ones included.</li>
+<li><strong>5 to 10:</strong> mark each used weekly, monthly or never; unused for 60 days means cancel.</li>
+<li><strong>10 to 15:</strong> compare ad tier and annual price for each keeper.</li>
+<li><strong>15 to 20:</strong> price a $25 prepaid plan and check coverage.</li>
+<li><strong>20 to 25:</strong> find the promo end date and make the retention call.</li>
+<li><strong>25 to 30:</strong> put every end date in the calendar, with a two-week reminder.</li>
+</ol>
+
+<h2>Four bills, four reset moves</h2>
+
+<table>
+<tr><th>Bill</th><th>2026 average</th><th>Reset target</th><th>Save a month</th><th>Save a year</th></tr>
+<tr><td>Streaming</td><td>$61.28</td><td>$32.47</td><td>$28.81</td><td>$345.72</td></tr>
+<tr><td>Mobile</td><td>$57.60</td><td>$25.00</td><td>$32.60</td><td>$391.20</td></tr>
+<tr><td>Internet</td><td>$62.72</td><td>$50.00</td><td>$12.72</td><td>$152.64</td></tr>
+<tr><td>TV</td><td>$101.79</td><td>$89.99</td><td>$11.80</td><td>$141.60</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>$283.39</strong></td><td><strong>$197.46</strong></td><td><strong>$85.93</strong></td><td><strong>$1,031.16</strong></td></tr>
+</table>
+<p class="tnote">Averages: Reviews.org, October 2026. Targets are our example: three ad tiers at $32.47, a $25 prepaid line, a $50 1 Gig promo, YouTube TV $89.99. Our arithmetic.</p>
+
+<h2>Questions readers send in January</h2>
+<dl class="faq">
+<dt>Will streaming cost more in 2027?</dt>
+<dd>As of 30 December 2026, none of the eight major services had announced a US increase. HBO Max and Paramount+ plan a bundle early in 2027, no price yet.</dd>
+<dt>How much can one retention call save?</dt>
+<dd>$10 to $40 a month is the typical internet range in 2026 guides, with success near 70%. It depends on the provider and the competing offer.</dd>
+<dt>Is an annual plan always cheaper?</dt>
+<dd>Only if you keep the service all year. YouTube Premium saves $31.89, Amazon Prime $40.88, Apple TV $59.89, HBO Max with ads $21.89.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">🧾 A monthly bill tracker you print and fill in by hand.</p>
+<p class="items">At <strong>RoraNote</strong> we print subscription trackers, monthly budget sheets and planner pages on A4 to fill in by hand.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Average household:</strong> $283.39 a month, $3,400.68 a year: internet $62.72, mobile $57.60, TV $101.79, streaming $61.28.</li>
+<li><strong>Streaming prices:</strong> Netflix $8.99 to $26.99, HBO Max $10.99 to $22.99, Disney+ and Hulu $21.49 ad-free, Prime Video $8.99, Apple TV $14.99.</li>
+<li><strong>No 2027 hike yet:</strong> none of the eight majors had announced one as of 30 December 2026.</li>
+<li><strong>Cheapest switches:</strong> ad tiers up to $36.50 a month, the bundle $13.98 with ads, annual plans $21.89 to $59.89.</li>
+<li><strong>The reset:</strong> $25 phone plan, one retention call, $85.93 a month in our table, $1,031.16 a year, in 30 minutes.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 1 January 2027. Sources: provider US plan pages, 13 to 31 December 2026; Reviews.org, 9 November 2026; Deloitte, Bango, Newsweek, CutMyBill and Pallie, 2026. Our arithmetic. Not financial advice. The shop above is our own.</footer>
+
+<p style="text-align:center;margin:28px 0;">
+  <a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/blog-house-ads-2026-12-30/banner4-smartmoney-etsy.png" alt="RoraNote 2027 wall calendars on Etsy - A4 and US Letter, sale up to 40% off" width="1200" height="360" style="max-width:100%;height:auto;display:block;margin:0 auto;" />
+  </a>
+</p>
+<p style="text-align:center;font-size:13.5px;line-height:1.6;margin:-18px 0 30px;"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">RoraNote 2027 wall calendars on Etsy: up to 40% off</a></p>
+<p style="text-align:center;font-size:13.5px;line-height:1.65;margin:12px 0 30px;">RoraNote makes instant-download printable wall art, postcards, calendars, planners and holiday cards (PDF; sizes include A4, A5 and US Letter), plus ceramic mugs. Shop on Etsy at <a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> and on Gumroad at <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a>.</p>
+</div></div>
