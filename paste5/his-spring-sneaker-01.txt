@@ -1,0 +1,239 @@
+<style>
+.hie.hie{
+  --ink:#16181c; --muted:#5f6670; --line:#e3e6ea; --bg:#ffffff;
+  --accent:#22303f; --accent-soft:#eef1f4; --khaki:#5c5b46; --sand:#f4f4f1;
+}
+.hie.hie *{box-sizing:border-box}
+.hie.hie{margin:0 auto;max-width:820px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:17.5px;line-height:1.8;
+  letter-spacing:.004em;overflow-wrap:break-word;padding:0 4px}
+.hie.hie h1{font-size:2.05em;line-height:1.24;letter-spacing:-.018em;margin:.1em 0 .45em;font-weight:800}
+.hie.hie h2{font-size:1.42em;line-height:1.32;margin:2.3em 0 .6em;padding-top:.4em;border-top:2px solid var(--ink);font-weight:800;letter-spacing:-.01em}
+.hie.hie h3{font-size:1.04em;letter-spacing:.04em;margin:1.9em 0 .45em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.hie.hie p{margin:1.02em 0}
+.hie.hie ul,.hie.hie ol{padding-left:1.3em;margin:1em 0}
+.hie.hie li{margin:.4em 0}
+.hie.hie a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hie.hie strong{font-weight:700;color:#1a56db}
+.hie.hie .meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.hie.hie .lede{font-size:1.1em;line-height:1.72;color:#2a2f36}
+.hie.hie .quick{background:var(--accent-soft);border-radius:12px;padding:20px 24px;margin:26px 0 30px}
+.hie.hie .quick h2{border:0;margin:0 0 .45em;padding:0;font-size:.95em;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .quick ul{margin:.2em 0 0}
+.hie.hie .quick li{font-size:.96em}
+.hie.hie figure{margin:28px 0 30px}
+.hie.hie figure img{width:100%;height:auto;border-radius:10px;display:block}
+.hie.hie figcaption{font-size:14px;line-height:1.55;color:var(--muted);margin-top:8px}
+.hie.hie .tw{overflow-x:auto;margin:22px 0 8px;border:1px solid var(--line);border-radius:10px}
+.hie.hie table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6}
+.hie.hie th{background:var(--sand);text-align:left;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;
+  padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hie.hie td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+.hie.hie tr:last-child td{border-bottom:0}
+.hie.hie .tnote{font-size:14px;color:var(--muted);margin:.35em 0 1.4em}
+.hie.hie .item{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0;background:#fcfcfb}
+.hie.hie .item h3{margin:.05em 0 .35em}
+.hie.hie .item p{margin:.35em 0}
+.hie.hie .price{font-size:14.5px;color:var(--muted)}
+.hie.hie .callout{border-left:4px solid var(--khaki);background:#f6f6f2;border-radius:0 10px 10px 0;padding:15px 20px;margin:24px 0;font-size:16.5px}
+.hie.hie .faq dt{font-weight:800;margin-top:1.3em;font-size:16.5px}
+.hie.hie .faq dd{margin:.35em 0 0;color:#2b3138}
+.hie.hie footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:14px;color:var(--muted);line-height:1.6}
+@media(max-width:640px){
+  .hie.hie{font-size:16.5px}
+  .hie.hie h1{font-size:1.66em}
+  .hie.hie h2{font-size:1.26em}
+}
+
+.hie.hie .promo{margin:46px 0 30px;padding:22px 22px 24px;border:1px solid var(--line);border-radius:14px;background:#f7f8fa;text-align:center}
+.hie.hie .promo a.pimg{display:block}
+.hie.hie .promo img{width:100%;height:auto;display:block;border-radius:10px}
+.hie.hie .promo .copy{font-size:16.5px;line-height:1.6;margin:16px 0 8px;font-weight:600;color:#1a2230}
+.hie.hie .promo .items{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.hie.hie .promo .btn{display:inline-block;background:#1a56db;color:#fff;text-decoration:none;font-weight:700;padding:11px 24px;border-radius:999px;font-size:15px;letter-spacing:.02em}
+.hie.hie .summary{background:var(--accent-soft);border-radius:12px;padding:20px 24px 22px;margin:42px 0 8px}
+.hie.hie .summary h2{border:0;margin:0 0 .5em;padding:0;font-size:.95em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hie.hie .summary ul{margin:0;padding-left:1.15em;font-size:16px}
+.hie.hie .summary li{margin:.4em 0}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+
+.lead{margin:2.2rem 0 0;padding:0}
+.lead a{display:block;text-decoration:none}
+.lead img{width:100%;height:auto;display:block;border:1px solid #e6ddc6;border-radius:2px}
+.lead figcaption{font-size:.78rem;color:#6b6455;margin-top:.5rem;text-align:center}
+</style>
+<div class="hie"><div class="wrap">
+<header class="site"><div class="brand">His Style Edit <span>Spring 2027 Men's Minimalist Leather Court Sneakers: Full-Grain Calfskin vs. Synthetic, Stitched vs. Bonded Cupsole, Resoling, Eight Real Prices and Cost per Wear</span></div></header>
+
+<p class="meta">Updated 1 January 2027 &middot; 7 min read &middot; Spring 2027 men's court sneakers &middot; Men 25&ndash;44 &middot; US prices checked 31 December 2026</p>
+<p class="disclaimer">Independent shopping guide. No brand paid. Prices and specs are the makers' and retailers' US figures, 28 to 31 December 2026; sales change weekly. Cost per wear is our arithmetic. This page links to our own shop, RoraNote.</p>
+
+<p class="lede">Spring 2027 menswear went quiet at the ankle. Vogue's 20 October report named the minimalist derby a trend of the season, citing Celine's white lace-up and pared-back styles at Auralee and Jil Sander. Nordstrom's Jian DeLeon told WWD he sees a minimal sneaker resurgence.</p>
+
+<p class="lede">A white or neutral leather court sneaker is the low-risk version of that trend. Here are the leather, the sole, resoling, eight real prices and the cost per wear.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/01.jpg" alt="white leather court sneaker, wooden bench, plaster wall, spring light">
+<figcaption>One clean line from toe to heel. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<div class="quick">
+<h2>The spring 2027 court sneaker edit in one page</h2>
+<ul>
+<li><strong>Trend:</strong> Vogue named the minimalist derby a Spring 2027 trend; Nordstrom reports a minimal sneaker resurgence.</li>
+<li><strong>Build:</strong> full-grain leather and a stitched cupsole. Synthetic uppers peel; bonded soles are hard to repair.</li>
+<li><strong>Prices:</strong> Thursday $135, Beckett Simonon $179, Oliver Cabell $179.99, Greats $199, Koio $275, Axel Arigato $285, Crown Northampton $461, Common Projects $565. At 300 wears, 45 cents to $1.88.</li>
+</ul>
+</div>
+
+<p style="text-align:center;margin:28px 0;">
+  <a href="https://roranote.gumroad.com/l/2027-wall-calendar-mother-of-pearl-western-art" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/blog-house-ads-2026-12-30/banner3-hisstyle-gumroad.png" alt="RoraNote Mother of Pearl and Gold 2027 calendar, A4 and US Letter - $3.99 instant PDF" width="1200" height="360" style="max-width:100%;height:auto;display:block;margin:0 auto;" />
+  </a>
+</p>
+<p style="text-align:center;font-size:13.5px;line-height:1.6;margin:-18px 0 30px;"><a href="https://roranote.gumroad.com/l/2027-wall-calendar-mother-of-pearl-western-art" target="_blank" rel="noopener">RoraNote Mother of Pearl 2027 wall calendar on Gumroad: A4 &amp; US Letter, $3.99</a></p>
+
+<h2>What the spring 2027 runway says</h2>
+
+<p>The season's sneakers were plain on purpose. Highsnobiety called the mood "elevated boring." Celine's first sneaker collaboration, with Reebok, put the 1982 Freestyle in pre-scuffed lambskin; Vogue added the little black kick at Celine, Jil Sander and Polo Ralph Lauren.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/02.jpg" alt="white full-grain calfskin, natural grain, soft crease, macro">
+<figcaption>Full-grain keeps its pores. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Full-grain calfskin, top-grain and synthetic</h2>
+
+<p><strong>Full-grain leather</strong> keeps the whole outer grain: strongest, most breathable, and it develops a patina. Common Projects uses buffed calfskin, Koio full-grain Italian calf, Oliver Cabell full-grain Italian leather, Beckett Simonon full-grain calfskin, Thursday full-grain nappa, and Axel Arigato LWG-certified leather.</p>
+
+<p><strong>Top-grain and corrected-grain</strong> are sanded or coated and crease rather than patina; "genuine leather" says it is real leather, not how good it is.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/03.jpg" alt="white rubber cupsole sidewall, real stitching, leather sneaker, macro">
+<figcaption>Real stitching catches a fingernail. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<p><strong>Synthetic uppers</strong>, polyurethane or PVC, do not breathe and peel at the flex point. A 2026 durability review estimated a synthetic, glued shoe at about 11 months of wear at three days a week, against 34 months for full-grain leather on a stitched cupsole.</p>
+
+<h2>Cupsole, cement and resoling</h2>
+
+<p>A cupsole is a pre-formed rubber cup the upper sits inside, attached with adhesive, stitching, or both. A stitched cupsole is strongest: if glue weakens the stitching holds, and a cobbler can often resole it. A cemented sole is glued only and usually not worth resoling.</p>
+
+<p>Thursday says the Premier is cemented and stitched, which stops peeling but does not make it resoleable. Greats says the Royale 2.0 is strobel stitched; Axel Arigato's Clean 90 cupsole is stitched and glued. Crown Northampton uses sidewall stitching and resoles at its factory for $113 including shipping both ways.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/04.jpg" alt="white leather sneakers, stone step, grey wool trousers, morning light">
+<figcaption>Grey wool and white leather agree. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Eight leather court sneakers, price and cost per wear</h2>
+
+<table>
+<tr><th>Sneaker</th><th>Price</th><th>Upper</th><th>Sole and build</th><th>150 / 300 wears</th></tr>
+<tr><td>Thursday Premier Low Top</td><td>$135</td><td>Full-grain nappa</td><td>Rubber, cemented and stitched</td><td>$0.90 / $0.45</td></tr>
+<tr><td>Beckett Simonon Reid</td><td>$179</td><td>Full-grain Italian calfskin</td><td>Natural rubber, stitched</td><td>$1.19 / $0.60</td></tr>
+<tr><td>Oliver Cabell Low 1</td><td>$179.99</td><td>Full-grain Italian leather</td><td>Rubber and EVA</td><td>$1.20 / $0.60</td></tr>
+<tr><td>Greats Royale 2.0</td><td>$199</td><td>Premium leather</td><td>Strobel, rubber</td><td>$1.33 / $0.66</td></tr>
+<tr><td>Koio Capri</td><td>$275</td><td>Full-grain Italian calf</td><td>100% rubber, stitched</td><td>$1.83 / $0.92</td></tr>
+<tr><td>Axel Arigato Clean 90</td><td>$285</td><td>LWG leather</td><td>Rubber cupsole, stitched and glued</td><td>$1.90 / $0.95</td></tr>
+<tr><td>Crown Northampton Harlestone</td><td>$461</td><td>Full-grain box calf</td><td>Sidewall stitched, resolable</td><td>$3.07 / $1.54</td></tr>
+<tr><td>Common Projects Achilles Low</td><td>$565</td><td>Buffed calfskin</td><td>Treaded rubber</td><td>$3.77 / $1.88</td></tr>
+</table>
+<p class="tnote">Prices checked 28 to 31 December 2026: Thursday via Amazon and brand site; Beckett Simonon collection page (a $129 offer on its landing page); Oliver Cabell and Greats, October 2026; Koio list, $233.75 on sale; Axel Arigato at END.; Crown Northampton and Common Projects at SSENSE. Cost per wear: price divided by 150 and 300 wears.</p>
+
+<p>At 150 wears the range is 90 cents to $3.77; at 300 wears, 45 cents to $1.88. The Common Projects costs 4.2 times the Thursday and comes out 4.2 times the cost per wear: the extra $430 buys leather, lining and Italian make, not four times the life.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/05.jpg" alt="heel counter, tan leather lining, white leather sneaker, collar">
+<figcaption>A leather lining outlasts foam. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Fit notes that decide the pair</h2>
+
+<p>Common Projects sells in Italian sizes and runs long. Koio sells whole sizes in D and E wide, and says half-size wearers round down. Oliver Cabell is whole sizes, true to size. Greats says the Royale 2.0 runs half a size large. Thursday says order your normal size and offers a wide option. Beckett Simonon makes the Reid to order, shipping listed for March 2027; Crown Northampton takes 9 to 12 weeks.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/06.jpg" alt="unbranded leather cream jar, cloth, white leather sneaker, slate">
+<figcaption>Condition twice a season. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>The 60-second check before you pay</h2>
+
+<ol>
+<li><strong>Stitching:</strong> a fingernail along the sole line; real stitching catches, moulded stitching stays smooth. Look for double stitching at the toe flex.</li>
+<li><strong>Leather:</strong> press the vamp; fine even creases suggest full-grain, a plastic sheen says coated or synthetic.</li>
+<li><strong>Heel counter and lining:</strong> a heel that folds in two will collapse; leather lining breathes.</li>
+<li><strong>Returns:</strong> Koio $14 plus 5% restocking, Greats $8.95 in 15 days, Oliver Cabell $20.</li>
+</ol>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/07.jpg" alt="white leather sneaker, navy trousers, camel overcoat hem, wooden floor">
+<figcaption>The quietest shoe in the room. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>White, off-white or black</h2>
+
+<p>White leather hides nothing: scuffs, grey marks and a yellowing sole show. A soft off-white or gum sole is more forgiving. The black court shoe is the other Spring 2027 direction and hides creases better. One white pair and one darker cover the year.</p>
+
+<figure>
+<img width="1344" height="756" src="https://soulcompany10.github.io/hanbit-korean/assets/blog/his-spring-sneaker/08.jpg" alt="two pairs leather court sneakers, white and off-white gum sole, bench">
+<figcaption>Two pairs, two jobs. <small>&mdash; image generated for this guide</small></figcaption>
+</figure>
+
+<h2>Questions readers send before spring</h2>
+<dl class="faq">
+<dt>Are expensive leather sneakers worth it?</dt>
+<dd>At 300 wears the $135 Thursday is 45 cents and the $565 Common Projects is $1.88, 4.2 times as much. Pay for leather, lining and fit, not a longer sole life.</dd>
+<dt>Can leather court sneakers be resoled?</dt>
+<dd>Stitched cupsole sneakers can often be resoled by a cobbler; cemented soles usually are not worth it. Crown Northampton runs factory resoling at $113 including shipping.</dd>
+<dt>How do I tell real leather from synthetic?</dt>
+<dd>Full-grain has visible pores and creases softly; synthetic looks plastic, folds sharply on the first try-on and peels at the flex point.</dd>
+</dl>
+
+<aside class="promo">
+<p class="copy">👟 A wardrobe sheet that counts wears, not purchases.</p>
+<p class="items">At <strong>RoraNote</strong> we print the budgeting side of style: a cost-per-wear sheet with a column for the price and a column for the wears, on A4.</p>
+<p class="links"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> &middot; <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a></p>
+<a class="btn" href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">Browse RoraNote &rarr;</a>
+</aside>
+
+<section class="summary">
+<h2>In five lines</h2>
+<ul>
+<li><strong>Trend:</strong> Vogue named the minimalist derby a Spring 2027 trend (Celine, Auralee, Jil Sander); Nordstrom reports a minimal sneaker resurgence.</li>
+<li><strong>Leather:</strong> full-grain calfskin creases softly; synthetic peels at the flex point.</li>
+<li><strong>Build:</strong> a stitched cupsole beats a bonded one; Thursday is cemented and stitched, Crown Northampton offers factory resoling at $113.</li>
+<li><strong>Prices:</strong> Thursday $135, Beckett Simonon $179, Oliver Cabell $179.99, Greats $199, Koio $275, Axel Arigato $285, Crown Northampton $461, Common Projects $565.</li>
+<li><strong>Cost per wear:</strong> at 300 wears, 45 cents to $1.88; at 150 wears, 90 cents to $3.77. Fit: Greats runs half a size large.</li>
+</ul>
+</section>
+
+<footer>Written and checked on 1 January 2027. Sources: brand US sites, 28 to 31 December 2026; Vogue, 20 October 2026; WWD; Highsnobiety; Stridewise; 100wears; Mode Durable. Cost per wear is our arithmetic. The shop above is our own.</footer>
+
+<p style="text-align:center;margin:28px 0;">
+  <a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">
+    <img src="https://soulcompany10.github.io/hanbit-korean/assets/blog/blog-house-ads-2026-12-30/banner6-hisstyle-etsy.png" alt="RoraNote ceramic mugs, 2027 calendars and New Year cards - gift-ready art gifts on Etsy" width="1200" height="360" style="max-width:100%;height:auto;display:block;margin:0 auto;" />
+  </a>
+</p>
+<p style="text-align:center;font-size:13.5px;line-height:1.6;margin:-18px 0 30px;"><a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">RoraNote ceramic mugs, 2027 calendars and New Year cards on Etsy: up to 40% off</a></p>
+<p style="text-align:center;font-size:13.5px;line-height:1.65;margin:12px 0 30px;">RoraNote makes instant-download printable wall art, postcards, calendars, planners and holiday cards (PDF; sizes include A4, A5 and US Letter), plus ceramic mugs. Shop on Etsy at <a href="https://www.etsy.com/shop/RoraNote" target="_blank" rel="noopener">etsy.com/shop/RoraNote</a> and on Gumroad at <a href="https://roranote.gumroad.com/" target="_blank" rel="noopener">roranote.gumroad.com</a>.</p>
+</div></div>
